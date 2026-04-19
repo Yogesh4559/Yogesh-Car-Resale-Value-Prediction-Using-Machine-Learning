@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CarCast India — Car Resale Price Prediction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:      #07090f;
+  --surface: #0d1117;
+  --card:    #111827;
+  --border:  #1e2a3a;
+  --accent:  #ff6b00;
+  --accent2: #4cc9f0;
+  --accent3: #f0a500;
+  --green:   #2bbd6e;
+  --text:    #e8eaf0;
+  --muted:   #6b7a99;
+  --glow:    rgba(255,107,0,0.22);
+  --glow2:   rgba(76,201,240,0.13);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+
+body::before{content:'';position:fixed;inset:0;
+  background-image:linear-gradient(rgba(76,201,240,.025) 1px,transparent 1px),
+  linear-gradient(90deg,rgba(76,201,240,.025) 1px,transparent 1px);
+  background-size:52px 52px;pointer-events:none;z-index:0}
+
+/* ── HEADER ── */
+header{position:sticky;top:0;z-index:100;
+  padding:1rem 2.5rem;display:flex;align-items:center;justify-content:space-between;
+  border-bottom:1px solid var(--border);backdrop-filter:blur(14px);
+  background:rgba(7,9,15,.85)}
+.logo{display:flex;align-items:center;gap:.9rem}
+.logo-hex{width:38px;height:38px;background:var(--accent);
+  clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+.logo h1{font-family:'Bebas Neue',sans-serif;font-size:1.55rem;letter-spacing:.12em}
+.logo h1 span{color:var(--accent)}
+.logo small{font-family:'JetBrains Mono',monospace;font-size:.6rem;color:var(--muted);
+  letter-spacing:.18em;text-transform:uppercase;display:block;margin-top:-3px}
+.hdr-right{display:flex;gap:.65rem;align-items:center;flex-wrap:wrap}
+.badge{padding:.28rem .8rem;border-radius:2px;font-size:.68rem;
+  font-family:'JetBrains Mono',monospace;font-weight:500;letter-spacing:.1em;
+  text-transform:uppercase;border:1px solid;white-space:nowrap}
+.badge-india{border-color:#ff9933;color:#ff9933;background:rgba(255,153,51,.1)}
+.badge-rf{border-color:var(--accent2);color:var(--accent2);background:var(--glow2)}
+.badge-acc{border-color:var(--accent3);color:var(--accent3);background:rgba(240,165,0,.1)}
+
+/* ── HERO ── */
+.hero{position:relative;z-index:1;padding:3.5rem 2rem 2rem;text-align:center}
+.hero h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(2.8rem,6.5vw,5.5rem);
+  line-height:.95;letter-spacing:.04em;margin-bottom:.9rem}
+.hero h2 .outline{color:transparent;-webkit-text-stroke:1px var(--muted)}
+.hero p{color:var(--muted);font-size:1rem;font-weight:300;max-width:520px;
+  margin:0 auto 2rem;line-height:1.75}
+.rupee-badge{display:inline-flex;align-items:center;gap:.5rem;
+  padding:.5rem 1.25rem;background:rgba(255,107,0,.08);
+  border:1px solid rgba(255,107,0,.35);border-radius:2px;
+  font-family:'JetBrains Mono',monospace;font-size:.8rem;color:var(--accent);
+  letter-spacing:.1em;margin-bottom:2rem}
+
+/* ── METRICS STRIP ── */
+.metrics-strip{display:flex;justify-content:center;gap:1.2rem;flex-wrap:wrap;margin-bottom:3rem}
+.metric-chip{display:flex;align-items:center;gap:.6rem;padding:.55rem 1.1rem;
+  background:var(--card);border:1px solid var(--border);border-radius:2px;
+  font-family:'JetBrains Mono',monospace;font-size:.78rem}
+.dot{width:8px;height:8px;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+.metric-val{font-weight:500;color:var(--accent2)}
+
+/* ── MAIN GRID ── */
+.main{position:relative;z-index:1;max-width:1220px;margin:0 auto;
+  padding:0 1.5rem 4rem;display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:start}
+
+/* ── CARD ── */
+.card{background:var(--card);border:1px solid var(--border);border-radius:4px;
+  overflow:hidden;position:relative}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.card-header{padding:1.4rem 1.75rem .9rem;border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between}
+.card-title{font-family:'Bebas Neue',sans-serif;font-size:1.25rem;letter-spacing:.1em}
+.card-sub{font-size:.7rem;color:var(--muted);font-family:'JetBrains Mono',monospace;letter-spacing:.06em}
+.card-body{padding:1.4rem 1.75rem}
+
+/* ── FORM ── */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem}
+.fg{display:flex;flex-direction:column;gap:.4rem}
+.fg.full{grid-column:1/-1}
+label{font-size:.68rem;font-family:'JetBrains Mono',monospace;text-transform:uppercase;
+  letter-spacing:.13em;color:var(--muted)}
+label .req{color:var(--accent);margin-left:2px}
+input,select{width:100%;padding:.7rem .95rem;background:var(--surface);border:1px solid var(--border);
+  border-radius:2px;color:var(--text);font-family:'DM Sans',sans-serif;font-size:.93rem;
+  transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none;outline:none}
+input:focus,select:focus{border-color:var(--accent2);box-shadow:0 0 0 3px rgba(76,201,240,.1)}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='11' height='11' viewBox='0 0 11 11'%3E%3Cpath fill='%236b7a99' d='M5.5 7L1 2.5h9z'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right .9rem center;padding-right:2.4rem;cursor:pointer}
+select option{background:var(--card)}
+
+/* Range slider */
+.range-wrap{display:flex;flex-direction:column;gap:.3rem}
+.range-header{display:flex;justify-content:space-between;align-items:center}
+.range-val{font-family:'JetBrains Mono',monospace;font-size:.82rem;color:var(--accent2);
+  background:var(--surface);padding:.2rem .55rem;border:1px solid var(--border);border-radius:2px}
+input[type=range]{padding:0;height:4px;cursor:pointer;border:none;border-radius:0;
+  background:linear-gradient(to right,var(--accent2) 0%,var(--accent2) var(--pct,30%),var(--border) var(--pct,30%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:15px;height:15px;
+  background:var(--accent2);border-radius:50%;cursor:pointer;box-shadow:0 0 8px var(--accent2)}
+input[type=range]:focus{box-shadow:none}
+
+/* Pills */
+.pill-group{display:flex;gap:.45rem;flex-wrap:wrap}
+.pill{padding:.45rem .9rem;background:var(--surface);border:1px solid var(--border);
+  border-radius:2px;cursor:pointer;font-size:.82rem;font-weight:500;transition:all .15s;user-select:none}
+.pill:hover{border-color:var(--accent2);color:var(--accent2)}
+.pill.active{background:rgba(76,201,240,.12);border-color:var(--accent2);color:var(--accent2)}
+
+/* CNG pill special */
+.pill[data-val="CNG"].active{background:rgba(43,189,110,.12);border-color:var(--green);color:var(--green)}
+.pill[data-val="CNG"]:hover{border-color:var(--green);color:var(--green)}
+.pill[data-val="Electric"].active{background:rgba(76,201,240,.15);border-color:var(--accent2);color:var(--accent2)}
+
+/* Btn */
+.btn-predict{width:100%;padding:1rem;margin-top:1.4rem;background:var(--accent);
+  border:none;border-radius:2px;color:white;font-family:'Bebas Neue',sans-serif;
+  font-size:1.2rem;letter-spacing:.15em;cursor:pointer;position:relative;
+  overflow:hidden;transition:background .2s,transform .1s}
+.btn-predict:hover{background:#e05500}
+.btn-predict:active{transform:scale(.99)}
+.btn-predict.loading{pointer-events:none;opacity:.7}
+.btn-predict::after{content:'';position:absolute;inset:0;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.12),transparent);
+  transform:translateX(-100%);transition:transform .45s}
+.btn-predict:hover::after{transform:translateX(100%)}
+
+/* ── RESULT ── */
+.result-panel{position:sticky;top:76px}
+.result-empty{text-align:center;padding:2.8rem 2rem;color:var(--muted)}
+.result-empty .icon{font-size:3rem;margin-bottom:.8rem;opacity:.28}
+.result-empty p{font-size:.88rem;line-height:1.7}
+.result-data{display:none}
+.result-data.show{display:block}
+.result-empty.hide{display:none}
+
+.price-display{text-align:center;padding:2.2rem 1.75rem 1.2rem;position:relative}
+.price-label{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--muted);margin-bottom:.6rem}
+.price-main-row{display:flex;align-items:baseline;justify-content:center;gap:.3rem}
+.rupee-sym{font-family:'Bebas Neue',sans-serif;font-size:2rem;color:var(--accent);opacity:.75}
+.price-value{font-family:'Bebas Neue',sans-serif;font-size:3.8rem;color:var(--accent);
+  line-height:1;text-shadow:0 0 28px var(--glow);letter-spacing:.02em}
+.price-unit{font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--muted);
+  align-self:flex-end;padding-bottom:.5rem}
+.price-range{font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--muted);margin-top:.4rem}
+.price-range span{color:var(--accent2)}
+.price-inr-raw{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--muted);
+  margin-top:.3rem;letter-spacing:.04em}
+
+.result-details{border-top:1px solid var(--border);padding:1.1rem 1.75rem;display:grid;gap:.65rem}
+.drow{display:flex;justify-content:space-between;align-items:center}
+.dkey{font-size:.74rem;color:var(--muted);font-family:'JetBrains Mono',monospace;letter-spacing:.05em}
+.dval{font-size:.86rem;font-weight:500;color:var(--text)}
+
+.conf-section{padding:1.1rem 1.75rem;border-top:1px solid var(--border)}
+.conf-label{display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;
+  font-size:.7rem;color:var(--muted);margin-bottom:.5rem;letter-spacing:.08em}
+.conf-track{height:4px;background:var(--border);overflow:hidden}
+.conf-fill{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));
+  width:0;transition:width 1.1s ease}
+
+/* ── CHARTS ── */
+.charts-section{position:relative;z-index:1;max-width:1220px;margin:0 auto;padding:0 1.5rem 4rem}
+.sec-header{margin-bottom:2rem}
+.sec-title{font-family:'Bebas Neue',sans-serif;font-size:2rem;letter-spacing:.08em;margin-bottom:.35rem}
+.sec-sub{color:var(--muted);font-size:.86rem;font-weight:300}
+.charts-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.chart-card{background:var(--card);border:1px solid var(--border);border-radius:4px;
+  overflow:hidden;transition:border-color .2s}
+.chart-card:hover{border-color:var(--accent2)}
+.chart-card img{width:100%;display:block}
+.chart-cap{padding:.65rem 1.15rem;font-size:.72rem;font-family:'JetBrains Mono',monospace;
+  color:var(--muted);letter-spacing:.07em;border-top:1px solid var(--border)}
+
+/* ── MODEL COMPARE ── */
+.model-compare{margin-top:1.2rem}
+
+/* ── FOOTER ── */
+footer{position:relative;z-index:1;border-top:1px solid var(--border);padding:1.4rem 2.5rem;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.75rem;
+  color:var(--muted);font-size:.75rem;font-family:'JetBrains Mono',monospace;letter-spacing:.05em}
+footer .fa{color:var(--accent)}
+.tricolor{display:flex;height:3px;width:40px;gap:1px}
+.tc1{flex:1;background:#ff9933}.tc2{flex:1;background:#fff}.tc3{flex:1;background:#138808}
+
+/* ── TOAST ── */
+.toast{position:fixed;bottom:1.75rem;right:1.75rem;background:#1a0a00;
+  border:1px solid var(--accent);color:#ffb380;padding:.9rem 1.4rem;border-radius:2px;
+  font-size:.83rem;z-index:1000;transform:translateY(130%);transition:transform .3s ease;max-width:340px}
+.toast.show{transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:920px){
+  .main{grid-template-columns:1fr}
+  .result-panel{position:static}
+  .charts-grid{grid-template-columns:1fr}
+  header{padding:1rem 1.25rem}
+  .hero{padding:2.5rem 1rem 1.5rem}
+  .main,.charts-section{padding:0 1rem 3rem}
+}
+@media(max-width:520px){
+  .form-grid{grid-template-columns:1fr}
+  .hdr-right .badge:last-child{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">
+    <div class="logo-hex">🚗</div>
+    <div>
+      <h1>CAR<span>CAST</span></h1>
+      <small>India Used Car Predictor</small>
+    </div>
+  </div>
+  <div class="hdr-right">
+    <span class="badge badge-india">🇮🇳 India</span>
+    <span class="badge badge-rf">Random Forest</span>
+    <span class="badge badge-acc">R² {{ "%.1f"|format(metrics.rf_r2 * 100) }}%</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h2>PREDICT YOUR<br><span class="outline">CAR'S VALUE</span></h2>
+  <p>AI-powered resale price prediction for the Indian used car market — trained on 3,000 vehicle records across 25 cities.</p>
+  <div class="rupee-badge">₹ ALL PRICES IN INDIAN RUPEES (INR)</div>
+  <div class="metrics-strip">
+    <div class="metric-chip">
+      <div class="dot" style="background:var(--accent)"></div>
+      <span>Model Accuracy</span>
+      <span class="metric-val">{{ "%.1f"|format(metrics.rf_r2 * 100) }}% R²</span>
+    </div>
+    <div class="metric-chip">
+      <div class="dot" style="background:var(--accent2)"></div>
+      <span>Avg Error</span>
+      <span class="metric-val">₹{{ "{:,.0f}".format(metrics.rf_rmse) }}</span>
+    </div>
+    <div class="metric-chip">
+      <div class="dot" style="background:var(--accent3)"></div>
+      <span>Training Records</span>
+      <span class="metric-val">3,000 Cars</span>
+    </div>
+    <div class="metric-chip">
+      <div class="dot" style="background:var(--green)"></div>
+      <span>Cities Covered</span>
+      <span class="metric-val">25 Indian Cities</span>
+    </div>
+  </div>
+</section>
+
+<!-- MAIN -->
+<div class="main">
+
+  <!-- FORM CARD -->
+  <div class="card">
+    <div class="card-header">
+      <span class="card-title">Vehicle Details</span>
+      <span class="card-sub">ALL PRICES IN ₹ INR</span>
+    </div>
+    <div class="card-body">
+      <div class="form-grid">
+
+        <div class="fg">
+          <label>Brand <span class="req">*</span></label>
+          <select id="brand" onchange="loadModels()">
+            <option value="">Select brand…</option>
+            {% for b in options.Brand | sort %}
+            <option value="{{ b }}">{{ b }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="fg">
+          <label>Model <span class="req">*</span></label>
+          <select id="model_name">
+            <option value="">Select brand first…</option>
+          </select>
+        </div>
+
+        <div class="fg">
+          <label>Manufacturing Year <span class="req">*</span></label>
+          <select id="year">
+            <option value="">Select year…</option>
+            {% for y in range(2024, 2007, -1) %}
+            <option value="{{ y }}">{{ y }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="fg">
+          <label>City / Location <span class="req">*</span></label>
+          <select id="location">
+            <option value="">Select city…</option>
+            {% for loc in options.Location | sort %}
+            <option value="{{ loc }}">{{ loc }}</option>
+            {% endfor %}
+          </select>
+        </div>
+
+        <div class="fg full">
+          <label>Mileage (km) <span class="req">*</span></label>
+          <div class="range-wrap">
+            <div class="range-header">
+              <span style="font-size:.72rem;color:var(--muted)">0 km</span>
+              <span class="range-val" id="mileage-display">40,000 km</span>
+              <span style="font-size:.72rem;color:var(--muted)">1,80,000 km</span>
+            </div>
+            <input type="range" id="mileage" min="0" max="180000" step="1000" value="40000"
+              oninput="updateMileage(this)">
+          </div>
+        </div>
+
+        <div class="fg full">
+          <label>Fuel Type <span class="req">*</span></label>
+          <div class="pill-group" id="fuel-pills">
+            {% for f in options.Fuel_Type %}
+            <div class="pill {% if loop.first %}active{% endif %}"
+                 onclick="selectPill(this,'fuel-pills')" data-val="{{ f }}">{{ f }}</div>
+            {% endfor %}
+          </div>
+        </div>
+
+        <div class="fg full">
+          <label>Transmission <span class="req">*</span></label>
+          <div class="pill-group" id="trans-pills">
+            {% for t in options.Transmission %}
+            <div class="pill {% if loop.first %}active{% endif %}"
+                 onclick="selectPill(this,'trans-pills')" data-val="{{ t }}">{{ t }}</div>
+            {% endfor %}
+          </div>
+        </div>
+
+      </div>
+      <button class="btn-predict" id="predict-btn" onclick="predict()">
+        ⚡ GET RESALE PRICE IN ₹
+      </button>
+    </div>
+  </div>
+
+  <!-- RESULT PANEL -->
+  <div class="result-panel">
+    <div class="card">
+      <div class="card-header">
+        <span class="card-title">Predicted Price</span>
+        <span class="card-sub" id="result-ts">—</span>
+      </div>
+
+      <div class="result-empty" id="result-empty">
+        <div class="icon">🚙</div>
+        <p>Fill in vehicle details and tap <strong style="color:var(--text)">Get Resale Price</strong> to receive an instant AI-powered estimate in Indian Rupees.</p>
+      </div>
+
+      <div class="result-data" id="result-data">
+        <div class="price-display">
+          <div class="price-label">ESTIMATED RESALE VALUE (INR)</div>
+          <div class="price-main-row">
+            <span class="rupee-sym">₹</span>
+            <span class="price-value" id="price-lakhs">0</span>
+            <span class="price-unit">LAKHS</span>
+          </div>
+          <div class="price-range">
+            Range: <span id="price-low-l">0</span>L – <span id="price-high-l">0</span>L
+          </div>
+          <div class="price-inr-raw" id="price-raw">₹0</div>
+        </div>
+
+        <div class="result-details" id="result-details"></div>
+
+        <div class="conf-section">
+          <div class="conf-label">
+            <span>MODEL CONFIDENCE (R²)</span>
+            <span id="conf-pct">{{ "%.1f"|format(metrics.rf_r2 * 100) }}%</span>
+          </div>
+          <div class="conf-track"><div class="conf-fill" id="conf-bar"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Model Comparison -->
+    <div class="card model-compare">
+      <div class="card-header">
+        <span class="card-title">Model Comparison</span>
+        <span class="card-sub">VALIDATION SET</span>
+      </div>
+      <div class="card-body" style="padding:1rem 1.5rem">
+        <div class="drow" style="margin-bottom:.55rem">
+          <span class="dkey">Random Forest R²</span>
+          <span class="dval" style="color:var(--accent2)">{{ "%.1f"|format(metrics.rf_r2 * 100) }}%</span>
+        </div>
+        <div class="drow" style="margin-bottom:.55rem">
+          <span class="dkey">Linear Regression R²</span>
+          <span class="dval" style="color:var(--muted)">{{ "%.1f"|format(metrics.lr_r2 * 100) }}%</span>
+        </div>
+        <div class="drow" style="margin-bottom:.55rem">
+          <span class="dkey">RF RMSE</span>
+          <span class="dval">₹{{ "{:,.0f}".format(metrics.rf_rmse) }}</span>
+        </div>
+        <div class="drow">
+          <span class="dkey">LR RMSE</span>
+          <span class="dval">₹{{ "{:,.0f}".format(metrics.lr_rmse) }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /main -->
+
+<!-- EDA CHARTS -->
+<div class="charts-section">
+  <div class="sec-header">
+    <div class="sec-title">Exploratory Analysis</div>
+    <div class="sec-sub">Market insights from Indian used car data — all values in ₹</div>
+  </div>
+  <div class="charts-grid">
+    <div class="chart-card">
+      <img src="/static/images/price_distribution.png" alt="Price Distribution" loading="lazy"/>
+      <div class="chart-cap">01 — DISTRIBUTION OF SELLING PRICES (₹ LAKHS)</div>
+    </div>
+    <div class="chart-card">
+      <img src="/static/images/price_vs_year.png" alt="Price vs Year" loading="lazy"/>
+      <div class="chart-cap">02 — MEDIAN PRICE BY MANUFACTURING YEAR (₹ LAKHS)</div>
+    </div>
+    <div class="chart-card">
+      <img src="/static/images/price_vs_mileage.png" alt="Price vs Mileage" loading="lazy"/>
+      <div class="chart-cap">03 — PRICE VS MILEAGE, COLOURED BY CAR AGE</div>
+    </div>
+    <div class="chart-card">
+      <img src="/static/images/price_by_brand.png" alt="Price by Brand" loading="lazy"/>
+      <div class="chart-cap">04 — AVERAGE RESALE PRICE BY BRAND (₹ LAKHS)</div>
+    </div>
+    <div class="chart-card">
+      <img src="/static/images/price_by_city.png" alt="Price by City" loading="lazy"/>
+      <div class="chart-cap">05 — AVERAGE RESALE PRICE BY CITY — TOP 15 (₹ LAKHS)</div>
+    </div>
+    <div class="chart-card">
+      <img src="/static/images/feature_importance.png" alt="Feature Importance" loading="lazy"/>
+      <div class="chart-cap">06 — RANDOM FOREST FEATURE IMPORTANCE</div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div style="display:flex;align-items:center;gap:.8rem">
+    <div class="tricolor"><div class="tc1"></div><div class="tc2"></div><div class="tc3"></div></div>
+    <span>Made for <span class="fa">India</span> — CarCast Used Car Prediction System</span>
+  </div>
+  <span>Random Forest · Scikit-learn · Flask · Python</span>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script>
+const MODELS_MAP = {{ models_map | tojson }};
+
+function loadModels() {
+  const brand = document.getElementById('brand').value;
+  const sel   = document.getElementById('model_name');
+  sel.innerHTML = '<option value="">Select model…</option>';
+  (MODELS_MAP[brand] || []).forEach(m => {
+    const o = document.createElement('option');
+    o.value = o.textContent = m;
+    sel.appendChild(o);
+  });
+}
+
+function updateMileage(el) {
+  const v   = parseInt(el.value);
+  const pct = ((v - el.min) / (el.max - el.min) * 100).toFixed(1);
+  el.style.setProperty('--pct', pct + '%');
+  document.getElementById('mileage-display').textContent = v.toLocaleString('en-IN') + ' km';
+}
+
+function selectPill(el, gid) {
+  document.querySelectorAll(`#${gid} .pill`).forEach(p => p.classList.remove('active'));
+  el.classList.add('active');
+}
+function getPill(gid) {
+  const a = document.querySelector(`#${gid} .pill.active`);
+  return a ? a.dataset.val : '';
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 4000);
+}
+
+function fmtInr(n) {
+  return '₹' + Math.round(n).toLocaleString('en-IN');
+}
+function toLakhs(n) {
+  return (n / 100000).toFixed(2);
+}
+
+async function predict() {
+  const brand        = document.getElementById('brand').value;
+  const model_name   = document.getElementById('model_name').value;
+  const year         = document.getElementById('year').value;
+  const mileage      = document.getElementById('mileage').value;
+  const fuel_type    = getPill('fuel-pills');
+  const transmission = getPill('trans-pills');
+  const location     = document.getElementById('location').value;
+
+  if (!brand || !model_name || !year || !location) {
+    showToast('⚠ Please select Brand, Model, Year and City before predicting.');
+    return;
+  }
+
+  const btn = document.getElementById('predict-btn');
+  btn.textContent = '⏳ CALCULATING…';
+  btn.classList.add('loading');
+
+  try {
+    const res  = await fetch('/predict', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({brand, model_name, year, mileage, fuel_type, transmission, location})
+    });
+    const data = await res.json();
+    if (!data.success) throw new Error(data.error);
+
+    document.getElementById('price-lakhs').textContent  = toLakhs(data.price);
+    document.getElementById('price-low-l').textContent  = toLakhs(data.price_low) + 'L';
+    document.getElementById('price-high-l').textContent = toLakhs(data.price_high) + 'L';
+    document.getElementById('price-raw').textContent    = fmtInr(data.price) + ' (exact)';
+
+    document.getElementById('result-details').innerHTML = `
+      <div class="drow"><span class="dkey">BRAND / MODEL</span><span class="dval">${brand} ${model_name}</span></div>
+      <div class="drow"><span class="dkey">YEAR / AGE</span><span class="dval">${year} · ${data.car_age} yrs old</span></div>
+      <div class="drow"><span class="dkey">MILEAGE</span><span class="dval">${parseInt(mileage).toLocaleString('en-IN')} km</span></div>
+      <div class="drow"><span class="dkey">FUEL / TRANS</span><span class="dval">${fuel_type} · ${transmission}</span></div>
+      <div class="drow"><span class="dkey">CITY</span><span class="dval">${location}</span></div>
+      <div class="drow"><span class="dkey">PRICE RANGE</span><span class="dval" style="color:var(--accent2)">${fmtInr(data.price_low)} – ${fmtInr(data.price_high)}</span></div>
+    `;
+
+    const now = new Date();
+    document.getElementById('result-ts').textContent =
+      now.toLocaleTimeString('en-IN', {hour:'2-digit', minute:'2-digit'});
+
+    document.getElementById('result-empty').classList.add('hide');
+    document.getElementById('result-data').classList.add('show');
+
+    setTimeout(() => {
+      document.getElementById('conf-bar').style.width = '{{ "%.1f"|format(metrics.rf_r2 * 100) }}%';
+    }, 200);
+
+  } catch(e) {
+    showToast('❌ Prediction error: ' + e.message);
+  } finally {
+    btn.textContent = '⚡ GET RESALE PRICE IN ₹';
+    btn.classList.remove('loading');
+  }
+}
+
+// Init slider
+updateMileage(document.getElementById('mileage'));
+</script>
+</body>
+</html>

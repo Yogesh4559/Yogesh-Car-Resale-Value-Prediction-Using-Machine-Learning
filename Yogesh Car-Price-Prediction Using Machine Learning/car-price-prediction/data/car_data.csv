@@ -1,0 +1,3001 @@
+Brand,Model,Year,Mileage,Fuel_Type,Transmission,Location,Selling_Price
+Tata,Nexon EV,2020,59886.0,Petrol,Manual,Chandigarh,355000.0
+Maruti Suzuki,Dzire,2013,69820.0,Diesel,Automatic,Mumbai,186000.0
+Audi,A4,2019,90305.0,Petrol,Manual,Mysuru,2187000.0
+Tata,Safari,2019,61886.0,Diesel,Manual,Visakhapatnam,358000.0
+Maruti Suzuki,Ertiga,2009,146699.0,Hybrid,Automatic,Agra,75000.0
+Maruti Suzuki,Alto,2019,125174.0,Diesel,Automatic,Pune,291000.0
+Tata,Harrier,2015,24457.0,Petrol,Automatic,Kolkata,239000.0
+Ford,Aspire,2009,42065.0,Diesel,Automatic,Bengaluru,182000.0
+Hyundai,i10,2021,60591.0,Petrol,Manual,Thiruvananthapuram,487000.0
+Tata,Nano,2020,56214.0,Petrol,Automatic,Surat,424000.0
+Hyundai,Exter,2022,141330.0,Diesel,Automatic,Chandigarh,620000.0
+Maruti Suzuki,Ertiga,2017,109488.0,CNG,Manual,Pune,186000.0
+Tata,Nexon EV,2012,15965.0,Diesel,Manual,Delhi,228000.0
+Volkswagen,Vento,2014,142982.0,Diesel,Manual,Nagpur,216000.0
+Maruti Suzuki,Dzire,2022,55015.0,Diesel,Automatic,Pune,555000.0
+Maruti Suzuki,Ertiga,2020,169899.0,Petrol,Manual,Surat,209000.0
+BMW,X5,2021,114556.0,Diesel,Automatic,Kolkata,2564000.0
+Nissan,GT-R,2017,80766.0,Petrol,Manual,Agra,195000.0
+Mahindra,Bolero,2020,60016.0,Petrol,Manual,Delhi,545000.0
+Hyundai,Verna,2017,132659.0,Electric,Manual,Vadodara,310000.0
+Renault,Kwid,2021,44353.0,Petrol,Automatic,Visakhapatnam,375000.0
+Maruti Suzuki,Celerio,2008,31736.0,Diesel,Manual,Mumbai,120000.0
+BMW,X1,2021,55859.0,Petrol,Automatic,Kolkata,2751000.0
+Hyundai,Venue,2015,111308.0,Hybrid,Manual,Visakhapatnam,242000.0
+Skoda,Rapid,2019,91202.0,Diesel,Automatic,Kolkata,549000.0
+Hyundai,Aura,2010,147483.0,Petrol,Automatic,Pune,80000.0
+Mercedes-Benz,C-Class,2018,13155.0,Petrol,Automatic,Agra,2367000.0
+Hyundai,Aura,2023,112512.0,Diesel,Manual,Visakhapatnam,621000.0
+Nissan,Magnite,2023,179088.0,Petrol,Automatic,Jaipur,555000.0
+Nissan,GT-R,2008,17183.0,Petrol,Manual,Visakhapatnam,100000.0
+Honda,Jazz,2023,,Diesel,Manual,Agra,635000.0
+Kia,Clavis,2010,55108.0,Petrol,Manual,Jaipur,135000.0
+Maruti Suzuki,Celerio,2023,133391.0,Diesel,Manual,Pune,539000.0
+Kia,Clavis,2014,153501.0,Diesel,Automatic,Nagpur,218000.0
+BMW,X1,2009,59045.0,Diesel,Automatic,Chennai,737000.0
+Renault,Kiger,2011,107946.0,Petrol,Automatic,Patna,75000.0
+Hyundai,Venue,2010,168707.0,Hybrid,Manual,Jaipur,77000.0
+Honda,WR-V,2008,129019.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Tata,Zest,2022,159165.0,Diesel,Manual,Delhi,508000.0
+Audi,A6,2022,87074.0,Electric,Automatic,Lucknow,3555000.0
+Renault,Lodgy,2017,155262.0,Petrol,Automatic,Delhi,152000.0
+Maruti Suzuki,Alto,2020,7368.0,Diesel,Automatic,Ahmedabad,472000.0
+Tata,Harrier,2009,,Petrol,Manual,,75000.0
+MG,ZS EV,2013,36024.0,Petrol,Manual,Visakhapatnam,285000.0
+Tata,Nexon EV,2012,8051.0,Diesel,Manual,Coimbatore,188000.0
+Kia,Carnival,2014,78523.0,Hybrid,Manual,Bhopal,241000.0
+Skoda,Superb,2019,108481.0,Petrol,Manual,Nashik,421000.0
+Mahindra,XUV300,2008,71617.0,Diesel,Manual,Chennai,136000.0
+Hyundai,Tucson,2008,139415.0,Diesel,Manual,Pune,75000.0
+Maruti Suzuki,S-Cross,2023,74042.0,Petrol,Manual,Hyderabad,503000.0
+Maruti Suzuki,Alto,2012,48919.0,CNG,Manual,Bhopal,130000.0
+Toyota,Fortuner,2017,103116.0,Petrol,Manual,Bengaluru,481000.0
+Kia,Seltos,2015,14540.0,Petrol,Manual,Surat,301000.0
+Maruti Suzuki,Alto,2015,16938.0,Diesel,Manual,Chennai,271000.0
+Tata,Nexon,2015,74449.0,Petrol,Manual,Madurai,164000.0
+Maruti Suzuki,Dzire,2009,105386.0,Petrol,Manual,Nashik,75000.0
+Maruti Suzuki,Baleno,2010,25358.0,Diesel,Manual,Bengaluru,167000.0
+Maruti Suzuki,Ignis,2012,49425.0,Diesel,Automatic,Hyderabad,220000.0
+Mahindra,XUV700,2008,170983.0,CNG,Automatic,Vadodara,75000.0
+Toyota,Rumion,2016,73450.0,Petrol,Manual,Jaipur,414000.0
+Tata,Safari,2008,84459.0,Hybrid,Automatic,Coimbatore,127000.0
+Mercedes-Benz,GLA,2023,168379.0,Diesel,Automatic,Chandigarh,4179000.0
+Honda,WR-V,2018,92508.0,Electric,Automatic,Bengaluru,427000.0
+Mercedes-Benz,E-Class,2014,93461.0,Diesel,Automatic,Hyderabad,1645000.0
+Audi,A4,2017,6542.0,Diesel,Automatic,Nagpur,2009000.0
+Renault,Lodgy,2020,59693.0,Diesel,Automatic,Chandigarh,393000.0
+Hyundai,Alcazar,2016,137396.0,Petrol,Automatic,Bengaluru,242000.0
+Tata,Altroz,2018,30289.0,Petrol,Manual,Chandigarh,282000.0
+Mahindra,BE 6,2011,149188.0,Diesel,Automatic,Jaipur,166000.0
+Mahindra,Scorpio,2016,38591.0,Petrol,Automatic,Chennai,352000.0
+Audi,Q7,2022,133148.0,Diesel,Automatic,Bhopal,2997000.0
+Kia,EV6,2016,119065.0,Diesel,Automatic,Indore,305000.0
+Toyota,Hilux,2010,155159.0,Petrol,Manual,Nashik,136000.0
+Nissan,GT-R,2015,71203.0,Petrol,Manual,Thiruvananthapuram,166000.0
+Tata,Harrier,2019,163427.0,Hybrid,Automatic,Hyderabad,355000.0
+Kia,Seltos,2012,62043.0,Diesel,Manual,Surat,229000.0
+MG,ZS EV,2010,54407.0,Diesel,Manual,Hyderabad,262000.0
+Ford,Freestyle,2012,6015.0,Diesel,Manual,Chennai,268000.0
+Tata,Zest,2022,25309.0,Electric,Manual,Patna,564000.0
+Hyundai,Alcazar,2013,17763.0,Diesel,Automatic,Patna,287000.0
+Honda,CR-V,2012,9809.0,Petrol,Manual,Lucknow,187000.0
+Hyundai,Grand i10,2021,42744.0,Diesel,Manual,Ahmedabad,490000.0
+Toyota,Fortuner,2013,179197.0,Diesel,Automatic,Delhi,299000.0
+Honda,Elevate,2018,178880.0,Petrol,Manual,Patna,250000.0
+Toyota,Fortuner,2018,58682.0,Petrol,Manual,Pune,541000.0
+Honda,Elevate,2022,159458.0,Electric,Manual,Chandigarh,615000.0
+Skoda,Kushaq,2021,75390.0,CNG,Automatic,Lucknow,620000.0
+BMW,5 Series,2008,24963.0,Diesel,Automatic,Visakhapatnam,687000.0
+Tata,Safari,2022,153216.0,Petrol,Manual,Nashik,390000.0
+Toyota,Hyryder,2011,113215.0,CNG,Manual,Agra,205000.0
+Maruti Suzuki,S-Cross,2010,160026.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Maruti Suzuki,Swift,2012,109680.0,Petrol,Manual,Coimbatore,75000.0
+Renault,Kwid,2017,146560.0,Diesel,Manual,Indore,174000.0
+BMW,X5,2008,100257.0,Electric,Automatic,Bengaluru,684000.0
+Hyundai,Exter,2013,144789.0,Diesel,Automatic,Nashik,162000.0
+Maruti Suzuki,Dzire,2014,141194.0,CNG,Automatic,Indore,117000.0
+Ford,Figo,2010,171926.0,Diesel,Manual,Agra,75000.0
+Ford,Endeavour,2021,,CNG,Automatic,Agra,519000.0
+Skoda,Slavia,2009,31734.0,Diesel,Automatic,,271000.0
+Mahindra,Thar,2017,105776.0,Petrol,Automatic,Hyderabad,387000.0
+Tata,Punch,2012,164096.0,Petrol,Manual,Chennai,75000.0
+Mahindra,Scorpio-N,2014,129040.0,Petrol,Manual,Nashik,201000.0
+Audi,Q8,2009,46427.0,Electric,Automatic,Madurai,817000.0
+Maruti Suzuki,Dzire,2021,58441.0,Diesel,Manual,Indore,408000.0
+Hyundai,Aura,2013,69323.0,Petrol,Automatic,Chandigarh,204000.0
+Renault,Lodgy,2021,25618.0,Petrol,Automatic,Bengaluru,399000.0
+Mahindra,XUV300,2014,145937.0,Petrol,Automatic,Coimbatore,197000.0
+Maruti Suzuki,Ignis,2008,98070.0,Diesel,Automatic,Vadodara,90000.0
+Ford,Aspire,2019,47929.0,Electric,Automatic,Nagpur,450000.0
+Tata,Nexon,2015,172231.0,Petrol,Automatic,Mysuru,145000.0
+Volkswagen,Virtus,2021,91740.0,CNG,Automatic,Hyderabad,644000.0
+Tata,Zest,2016,48303.0,Diesel,Manual,Ahmedabad,275000.0
+Tata,Altroz,2022,154646.0,Petrol,Automatic,Chennai,470000.0
+Kia,Carnival,2014,72506.0,Electric,Automatic,Kolkata,326000.0
+Maruti Suzuki,Swift,2011,30053.0,Diesel,Automatic,Pune,208000.0
+Renault,Kiger,2014,7336.0,Diesel,Automatic,Bengaluru,281000.0
+Tata,Punch,2020,159782.0,Electric,Manual,Indore,346000.0
+Skoda,Slavia,2020,19382.0,Diesel,Automatic,Bengaluru,738000.0
+Renault,Duster,2017,129714.0,CNG,Automatic,,198000.0
+Hyundai,Alcazar,2022,120033.0,Diesel,Automatic,Nagpur,539000.0
+Maruti Suzuki,Swift,2022,96751.0,Electric,Automatic,Madurai,524000.0
+BMW,X7,2017,32632.0,Diesel,Automatic,Jaipur,1888000.0
+BMW,X7,2008,81589.0,Hybrid,Automatic,Hyderabad,654000.0
+BMW,X7,2013,173502.0,Diesel,Automatic,Chandigarh,960000.0
+Tata,Tiago,2016,102945.0,Petrol,Manual,Jaipur,201000.0
+BMW,X7,2009,13666.0,Electric,Automatic,Mumbai,813000.0
+BMW,7 Series,2015,72526.0,Diesel,Automatic,Visakhapatnam,1306000.0
+Honda,Elevate,2017,146467.0,Diesel,Manual,Kochi,308000.0
+Maruti Suzuki,Vitara Brezza,2013,101731.0,Diesel,Automatic,Ahmedabad,155000.0
+Volkswagen,Taigun,2015,98501.0,Petrol,Manual,Patna,243000.0
+Maruti Suzuki,Dzire,2022,164937.0,Diesel,Manual,Mysuru,383000.0
+Maruti Suzuki,Swift,2015,134948.0,Electric,Manual,Nashik,173000.0
+Toyota,Urban Cruiser,2008,110947.0,CNG,Manual,Kochi,137000.0
+Hyundai,Alcazar,2018,68230.0,Petrol,Automatic,Ahmedabad,339000.0
+Toyota,Rumion,2015,69929.0,Petrol,Automatic,Delhi,464000.0
+MG,Gloster,2011,132157.0,Diesel,Manual,Thiruvananthapuram,174000.0
+Toyota,Innova Crysta,2014,156151.0,Diesel,Manual,Chandigarh,325000.0
+MG,Gloster,2018,108145.0,Diesel,Manual,Mumbai,570000.0
+Tata,Nano,2009,143155.0,Electric,Automatic,Delhi,129000.0
+Ford,Figo,2021,173671.0,Diesel,Manual,Patna,410000.0
+Renault,Kwid,2014,28752.0,Diesel,Manual,Mysuru,175000.0
+BMW,5 Series,2014,79532.0,Electric,Automatic,Madurai,1322000.0
+Kia,Sonet,2008,158252.0,Diesel,Automatic,Agra,82000.0
+Maruti Suzuki,Ignis,2022,34402.0,Petrol,Automatic,Ahmedabad,499000.0
+Honda,City,2017,106332.0,Petrol,Manual,Nagpur,276000.0
+Maruti Suzuki,Alto,2010,58276.0,CNG,Manual,Thiruvananthapuram,105000.0
+Renault,Kiger,2013,164841.0,Diesel,Automatic,Nashik,106000.0
+Hyundai,Grand i10,2022,119130.0,CNG,Automatic,Delhi,677000.0
+Maruti Suzuki,Ignis,2017,137596.0,Petrol,Automatic,Jaipur,187000.0
+Renault,Triber,2016,18350.0,CNG,Automatic,Delhi,289000.0
+Hyundai,Creta,2019,56474.0,Petrol,Automatic,Hyderabad,396000.0
+Mercedes-Benz,GLA,2008,62134.0,Diesel,Automatic,Coimbatore,846000.0
+Skoda,Slavia,2013,110423.0,Hybrid,Automatic,Kolkata,307000.0
+Renault,Kwid,2020,164007.0,Diesel,Automatic,Lucknow,276000.0
+Mahindra,Marazzo,2021,173270.0,Diesel,Manual,Thiruvananthapuram,480000.0
+Mahindra,XUV700,2022,56571.0,Diesel,Manual,Pune,805000.0
+Toyota,Hyryder,2010,40435.0,Petrol,Automatic,Surat,246000.0
+Renault,Duster,2014,99071.0,Diesel,Automatic,Patna,171000.0
+Kia,Carens,2017,79859.0,Petrol,Automatic,Mumbai,338000.0
+Nissan,Magnite,2009,149991.0,Petrol,Manual,Delhi,75000.0
+Maruti Suzuki,Wagon R,2019,17984.0,CNG,Automatic,Bhopal,369000.0
+Mahindra,Marazzo,2011,148748.0,Petrol,Manual,Chennai,101000.0
+Hyundai,Grand i10,2009,117573.0,Petrol,Manual,Hyderabad,75000.0
+Mahindra,Scorpio,2016,94431.0,Petrol,Automatic,Bengaluru,371000.0
+Maruti Suzuki,Vitara Brezza,2014,129343.0,Diesel,Automatic,Nagpur,174000.0
+Volkswagen,Virtus,2018,133583.0,CNG,Manual,Visakhapatnam,384000.0
+Maruti Suzuki,Baleno,2016,121953.0,Petrol,Automatic,Jaipur,169000.0
+Maruti Suzuki,Ertiga,2008,51600.0,Diesel,Manual,Delhi,102000.0
+Kia,Sonet,2021,117855.0,CNG,Manual,Delhi,503000.0
+Kia,Seltos,2011,39701.0,Petrol,Automatic,Hyderabad,203000.0
+Maruti Suzuki,Ignis,2010,108320.0,CNG,Automatic,Mumbai,105000.0
+Kia,Carnival,2009,30559.0,Petrol,Automatic,Indore,152000.0
+Kia,Carens,2019,145975.0,CNG,Automatic,Surat,366000.0
+Nissan,Kicks,2020,89082.0,Petrol,Automatic,Delhi,379000.0
+Hyundai,Venue,2015,12314.0,Diesel,Automatic,Bhopal,349000.0
+Renault,Kiger,2020,102624.0,Diesel,Automatic,Thiruvananthapuram,337000.0
+Maruti Suzuki,S-Cross,2016,54138.0,Petrol,Automatic,Nashik,211000.0
+BMW,5 Series,2011,131209.0,Diesel,Automatic,Nagpur,790000.0
+Maruti Suzuki,Swift,2016,170904.0,Petrol,Automatic,Ahmedabad,138000.0
+Skoda,Kodiaq,2010,34257.0,Hybrid,Manual,Jaipur,244000.0
+Mercedes-Benz,A-Class,2013,149579.0,Diesel,Automatic,Visakhapatnam,1219000.0
+Renault,Kwid,2017,14077.0,Petrol,Manual,Chennai,259000.0
+Audi,Q7,2019,82475.0,Diesel,Automatic,Delhi,2271000.0
+MG,Astor,2018,34241.0,Diesel,Manual,Nashik,597000.0
+Mahindra,TUV300,2014,46846.0,Petrol,Manual,Madurai,265000.0
+Toyota,Glanza,2010,102883.0,Electric,Automatic,Thiruvananthapuram,304000.0
+Volkswagen,Tiguan,2010,10626.0,Petrol,Automatic,Chennai,244000.0
+Hyundai,i20,2016,87711.0,Diesel,Manual,Coimbatore,271000.0
+Maruti Suzuki,Ignis,2008,172516.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Maruti Suzuki,Wagon R,2015,49859.0,Petrol,Manual,Delhi,166000.0
+Honda,Elevate,2019,39531.0,Petrol,Manual,Jaipur,373000.0
+Honda,CR-V,2009,59615.0,Petrol,Manual,Ahmedabad,97000.0
+Maruti Suzuki,Baleno,2021,131446.0,Petrol,Automatic,Kolkata,361000.0
+Skoda,Superb,2013,74298.0,Petrol,Manual,Vadodara,237000.0
+Maruti Suzuki,Vitara Brezza,2013,101347.0,Petrol,Automatic,Visakhapatnam,133000.0
+Maruti Suzuki,Swift,2008,117360.0,Petrol,Automatic,Surat,75000.0
+Tata,Punch,2014,55861.0,Electric,Manual,Kochi,265000.0
+Mercedes-Benz,A-Class,2010,137997.0,Electric,Automatic,Jaipur,1000000.0
+Renault,Triber,2019,139461.0,Petrol,Automatic,Visakhapatnam,199000.0
+Nissan,GT-R,2013,164033.0,Diesel,Automatic,Mysuru,125000.0
+Volkswagen,Taigun,2009,77715.0,Diesel,Manual,Nashik,156000.0
+Tata,Tiago,2020,33380.0,Diesel,Manual,Nashik,388000.0
+Maruti Suzuki,Dzire,2013,173484.0,Hybrid,Automatic,Vadodara,110000.0
+Renault,Lodgy,2013,60230.0,Petrol,Manual,Indore,116000.0
+Renault,Lodgy,2015,79131.0,Petrol,Manual,Hyderabad,155000.0
+Maruti Suzuki,Swift,2010,9703.0,Diesel,Automatic,Jaipur,192000.0
+Nissan,Kicks,2011,129677.0,Petrol,Automatic,Pune,91000.0
+Hyundai,Creta,2015,89878.0,Petrol,Automatic,Chennai,266000.0
+Maruti Suzuki,Baleno,2014,31916.0,Petrol,Manual,Hyderabad,160000.0
+Mahindra,Scorpio-N,2014,106459.0,Petrol,Automatic,Mumbai,261000.0
+Tata,Safari,2012,149832.0,Diesel,Manual,Ahmedabad,94000.0
+Hyundai,Aura,2010,38397.0,Petrol,Manual,Nagpur,131000.0
+Maruti Suzuki,Wagon R,2011,84530.0,Diesel,Manual,Coimbatore,102000.0
+Maruti Suzuki,Wagon R,2022,20563.0,Diesel,Automatic,Hyderabad,562000.0
+Ford,Aspire,2018,39707.0,Hybrid,Manual,Kochi,376000.0
+Maruti Suzuki,Swift,2014,137130.0,Petrol,Manual,Kolkata,77000.0
+Honda,WR-V,2017,,Diesel,Automatic,Thiruvananthapuram,256000.0
+Tata,Nano,2014,125030.0,Diesel,Manual,Vadodara,162000.0
+Maruti Suzuki,Alto,2023,6969.0,Diesel,Manual,Lucknow,566000.0
+Volkswagen,Tiguan,2023,18669.0,Hybrid,Manual,Hyderabad,1028000.0
+Audi,Q3,2017,33625.0,Electric,Automatic,Patna,1945000.0
+Maruti Suzuki,Ignis,2021,166731.0,Diesel,Automatic,Chennai,379000.0
+Toyota,Innova Crysta,2017,13125.0,Hybrid,Manual,Mumbai,668000.0
+Mahindra,TUV300,2012,175954.0,Diesel,Automatic,Bengaluru,205000.0
+Mahindra,XUV700,2009,101652.0,Petrol,Automatic,Jaipur,128000.0
+Hyundai,Alcazar,2016,56924.0,Diesel,Automatic,Indore,327000.0
+Tata,Nano,2008,144999.0,Diesel,Manual,Patna,75000.0
+Maruti Suzuki,S-Cross,2009,82576.0,Diesel,Automatic,Delhi,140000.0
+BMW,X5,2017,140832.0,Petrol,Automatic,Coimbatore,1498000.0
+Mahindra,Marazzo,2013,163059.0,Petrol,Manual,Madurai,123000.0
+Toyota,Urban Cruiser,2022,61088.0,Electric,Manual,Bengaluru,1147000.0
+Tata,Harrier,2021,142084.0,Petrol,Manual,Bengaluru,350000.0
+Skoda,Superb,2015,126999.0,Diesel,Automatic,Lucknow,316000.0
+Mahindra,TUV300,2021,119014.0,Petrol,Manual,Coimbatore,545000.0
+Maruti Suzuki,S-Cross,2020,142513.0,Hybrid,Manual,Vadodara,311000.0
+Kia,Carens,2017,93204.0,Diesel,Manual,Nashik,340000.0
+Skoda,Octavia,2015,81153.0,CNG,Automatic,Agra,327000.0
+Hyundai,Tucson,2011,115641.0,CNG,Manual,Vadodara,109000.0
+Maruti Suzuki,Alto,2017,132556.0,Petrol,Automatic,Indore,185000.0
+Kia,Clavis,2023,73388.0,Petrol,Manual,Indore,769000.0
+Hyundai,i10,2021,,Diesel,Automatic,,604000.0
+Mahindra,TUV300,2008,60754.0,Petrol,Automatic,Pune,155000.0
+Tata,Altroz,2020,59253.0,Petrol,Automatic,Bengaluru,397000.0
+Tata,Punch,2016,130926.0,Diesel,Automatic,Bengaluru,263000.0
+Maruti Suzuki,Wagon R,2015,61549.0,Diesel,Manual,Ahmedabad,200000.0
+Tata,Punch,2009,155273.0,Diesel,Automatic,Kolkata,81000.0
+Maruti Suzuki,S-Cross,2011,47828.0,Petrol,Manual,Indore,90000.0
+Mahindra,Scorpio,2023,156175.0,Diesel,Manual,Visakhapatnam,742000.0
+Audi,Q8,2012,,Electric,Automatic,Chennai,1152000.0
+Maruti Suzuki,Ertiga,2023,124968.0,CNG,Automatic,Thiruvananthapuram,547000.0
+Maruti Suzuki,Swift,2014,129481.0,Petrol,Automatic,Jaipur,124000.0
+Tata,Tiago,2021,23073.0,Electric,Manual,Bengaluru,582000.0
+Honda,WR-V,2012,66929.0,Electric,Manual,Coimbatore,247000.0
+Tata,Nexon EV,2017,68133.0,Electric,Automatic,Nagpur,336000.0
+Maruti Suzuki,Wagon R,2010,11721.0,Petrol,Automatic,Mumbai,166000.0
+Mercedes-Benz,E-Class,2016,69309.0,Electric,Automatic,Chennai,2036000.0
+Volkswagen,Tiguan,2011,16138.0,Petrol,Manual,Delhi,215000.0
+Maruti Suzuki,Baleno,2011,152992.0,Hybrid,Manual,Indore,75000.0
+Mahindra,Bolero,2009,60099.0,Petrol,Manual,Kolkata,135000.0
+Tata,Safari,2012,47913.0,Petrol,Manual,Lucknow,143000.0
+Honda,HR-V,2016,173918.0,Petrol,Manual,Chandigarh,194000.0
+Hyundai,Alcazar,2023,128279.0,Diesel,Automatic,Chennai,795000.0
+Honda,WR-V,2020,103723.0,Diesel,Manual,,490000.0
+Mahindra,Thar,2014,31715.0,CNG,Automatic,Mysuru,338000.0
+Maruti Suzuki,Baleno,2021,94818.0,Petrol,Manual,Thiruvananthapuram,334000.0
+Maruti Suzuki,Ertiga,2012,65428.0,CNG,Automatic,Thiruvananthapuram,145000.0
+Maruti Suzuki,Alto,2008,146706.0,CNG,Manual,Thiruvananthapuram,75000.0
+Maruti Suzuki,Alto,2023,169433.0,CNG,Automatic,Ahmedabad,547000.0
+Tata,Zest,2020,122360.0,Petrol,Automatic,Jaipur,380000.0
+Skoda,Slavia,2008,95353.0,Diesel,Automatic,Ahmedabad,182000.0
+Nissan,GT-R,2008,12099.0,Diesel,Manual,Nashik,143000.0
+Kia,Carens,2015,65920.0,Diesel,Manual,Nashik,261000.0
+Maruti Suzuki,Wagon R,2011,93340.0,Petrol,Manual,Ahmedabad,75000.0
+Skoda,Superb,2019,164210.0,Diesel,Automatic,Hyderabad,479000.0
+Mahindra,Scorpio,2022,66063.0,Diesel,Manual,Ahmedabad,715000.0
+Maruti Suzuki,Alto,2021,178672.0,Hybrid,Manual,Jaipur,332000.0
+Tata,Tiago,2019,142050.0,Petrol,Manual,Ahmedabad,284000.0
+Kia,EV6,2009,152977.0,Petrol,Automatic,Indore,75000.0
+Tata,Zest,2016,97949.0,Petrol,Manual,Visakhapatnam,175000.0
+Nissan,GT-R,2012,82794.0,CNG,Manual,Nashik,119000.0
+Toyota,Hilux,2012,20997.0,Diesel,Automatic,Ahmedabad,352000.0
+Maruti Suzuki,Vitara Brezza,2013,48541.0,Petrol,Manual,Surat,139000.0
+MG,Astor,2014,25567.0,Electric,Manual,Coimbatore,414000.0
+Kia,Clavis,2010,86942.0,Diesel,Automatic,Pune,190000.0
+Maruti Suzuki,S-Cross,2023,158728.0,Diesel,Automatic,Coimbatore,477000.0
+Mahindra,BE 6,2009,73056.0,Diesel,Automatic,,195000.0
+Renault,Lodgy,2016,122235.0,Petrol,Automatic,Bengaluru,151000.0
+Volkswagen,Polo,2009,45372.0,Diesel,Automatic,Agra,220000.0
+Mahindra,Thar,2012,87617.0,Petrol,Automatic,Bengaluru,233000.0
+Hyundai,Aura,2012,78445.0,Petrol,Manual,Thiruvananthapuram,121000.0
+Maruti Suzuki,Ignis,2020,151451.0,Diesel,Manual,,270000.0
+Maruti Suzuki,S-Cross,2014,11643.0,Petrol,Manual,Bengaluru,197000.0
+Honda,WR-V,2019,114458.0,Diesel,Manual,Patna,379000.0
+Volkswagen,Vento,2013,18428.0,Diesel,Manual,Bengaluru,292000.0
+Tata,Altroz,2008,170009.0,Petrol,Automatic,Visakhapatnam,75000.0
+Volkswagen,Tiguan,2008,39051.0,Diesel,Manual,Visakhapatnam,161000.0
+MG,Astor,2014,150544.0,Petrol,Automatic,Bhopal,284000.0
+Maruti Suzuki,Swift,2021,142469.0,Petrol,Manual,Mysuru,267000.0
+Mercedes-Benz,E-Class,2010,135349.0,Diesel,Automatic,Chandigarh,959000.0
+Mahindra,XUV300,2011,31201.0,Petrol,Automatic,Bengaluru,263000.0
+Skoda,Kushaq,2013,130736.0,Petrol,Manual,,181000.0
+BMW,3 Series,2011,159324.0,Petrol,Automatic,Vadodara,759000.0
+Hyundai,Exter,2017,168663.0,Diesel,Manual,Bhopal,246000.0
+Maruti Suzuki,Alto,2015,138715.0,Electric,Manual,Kochi,185000.0
+Mahindra,Marazzo,2013,129302.0,Diesel,Manual,Kochi,194000.0
+Nissan,Magnite,2017,138611.0,Petrol,Automatic,Vadodara,223000.0
+Hyundai,Verna,2014,170593.0,Diesel,Manual,Hyderabad,172000.0
+Honda,City,2020,95536.0,Petrol,Manual,Chennai,408000.0
+Ford,EcoSport,2008,,Petrol,Manual,Mumbai,75000.0
+Kia,Sonet,2013,55669.0,CNG,Manual,Kolkata,210000.0
+Toyota,Innova Crysta,2009,126673.0,CNG,Manual,,164000.0
+Hyundai,Exter,2013,35651.0,Hybrid,Automatic,Lucknow,272000.0
+Tata,Tigor,2011,68870.0,Electric,Manual,Bengaluru,184000.0
+Nissan,Kicks,2011,151011.0,Petrol,Manual,Nagpur,75000.0
+Skoda,Octavia,2016,158335.0,Electric,Manual,Delhi,383000.0
+Maruti Suzuki,Alto,2014,93664.0,Petrol,Manual,Kochi,111000.0
+Hyundai,Exter,2015,38243.0,Diesel,Automatic,Jaipur,337000.0
+Tata,Nexon EV,2009,143043.0,Diesel,Manual,Visakhapatnam,75000.0
+Tata,Harrier,2018,9135.0,Petrol,Manual,Kolkata,312000.0
+Nissan,GT-R,2023,25074.0,Diesel,Automatic,Hyderabad,652000.0
+Nissan,GT-R,2018,85685.0,Hybrid,Manual,Nashik,316000.0
+Toyota,Camry,2009,,Hybrid,Automatic,Kolkata,289000.0
+Renault,Kiger,2008,31819.0,CNG,Manual,Agra,83000.0
+Audi,Q5,2020,145659.0,Diesel,Automatic,Kolkata,2486000.0
+Mahindra,TUV300,2012,51305.0,CNG,Manual,Mysuru,202000.0
+Renault,Triber,2021,100648.0,Diesel,Automatic,Thiruvananthapuram,376000.0
+Hyundai,i10,2014,81975.0,Diesel,Automatic,Mysuru,265000.0
+Hyundai,i20,2011,163588.0,Petrol,Manual,Bhopal,75000.0
+Renault,Kwid,2011,33795.0,CNG,Manual,Chennai,131000.0
+Renault,Kwid,2022,60077.0,Petrol,Manual,,373000.0
+Toyota,Hilux,2011,160024.0,CNG,Manual,Pune,192000.0
+Toyota,Hilux,2018,27746.0,Petrol,Manual,Nashik,537000.0
+Hyundai,Tucson,2015,20037.0,Petrol,Automatic,Delhi,312000.0
+Maruti Suzuki,Celerio,2015,66709.0,Petrol,Automatic,Kolkata,190000.0
+BMW,5 Series,2010,160336.0,Hybrid,Automatic,Visakhapatnam,750000.0
+Toyota,Innova Crysta,2019,83610.0,Diesel,Manual,Indore,557000.0
+Maruti Suzuki,Swift,2021,64711.0,Diesel,Manual,Chennai,412000.0
+Hyundai,i10,2011,168834.0,CNG,Automatic,Bengaluru,102000.0
+Tata,Nexon EV,2022,75910.0,Diesel,Automatic,Nashik,530000.0
+Mahindra,XUV700,2012,100998.0,Petrol,Automatic,Thiruvananthapuram,198000.0
+Maruti Suzuki,Ignis,2020,51403.0,CNG,Automatic,Delhi,406000.0
+Kia,EV6,2013,115155.0,Diesel,Automatic,Nagpur,240000.0
+Mahindra,Scorpio-N,2012,94906.0,Diesel,Automatic,Kolkata,235000.0
+Kia,EV6,2011,35795.0,Hybrid,Manual,Surat,211000.0
+Mahindra,TUV300,2008,168399.0,Petrol,Automatic,,75000.0
+Maruti Suzuki,Vitara Brezza,2017,140450.0,Petrol,Manual,Ahmedabad,152000.0
+Mahindra,Thar,2015,78869.0,Diesel,Manual,Delhi,339000.0
+Kia,Seltos,2021,63557.0,Petrol,Manual,Ahmedabad,514000.0
+Skoda,Rapid,2023,148677.0,Petrol,Automatic,Lucknow,875000.0
+Maruti Suzuki,Ignis,2008,38623.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Kia,Carnival,2021,86554.0,Petrol,Manual,Madurai,477000.0
+Mahindra,Scorpio-N,2015,158504.0,Diesel,Automatic,Surat,295000.0
+Ford,Freestyle,2022,71262.0,Diesel,Automatic,Patna,553000.0
+Tata,Tiago,2009,39542.0,Electric,Manual,Ahmedabad,166000.0
+Tata,Altroz,2009,172708.0,Diesel,Automatic,Jaipur,75000.0
+Kia,Carnival,2013,69200.0,Petrol,Manual,Agra,186000.0
+Volkswagen,Tiguan,2013,169226.0,Hybrid,Automatic,Bhopal,220000.0
+Kia,Carnival,2008,72534.0,Petrol,Automatic,Hyderabad,124000.0
+Renault,Kwid,2013,105123.0,Diesel,Manual,Thiruvananthapuram,118000.0
+Hyundai,Tucson,2013,67493.0,Diesel,Automatic,Coimbatore,255000.0
+BMW,X7,2014,87279.0,Diesel,Automatic,Madurai,1223000.0
+Renault,Kwid,2015,106665.0,Petrol,Automatic,Vadodara,132000.0
+Volkswagen,Virtus,2010,122961.0,Diesel,Manual,Kochi,128000.0
+Mahindra,Scorpio,2008,144839.0,Diesel,Automatic,Hyderabad,127000.0
+Kia,EV6,2008,178489.0,Petrol,Automatic,Hyderabad,75000.0
+Maruti Suzuki,S-Cross,2018,12597.0,Electric,Manual,Mysuru,344000.0
+Tata,Tigor,2021,138241.0,Hybrid,Manual,Hyderabad,449000.0
+Honda,WR-V,2016,23800.0,Diesel,Manual,Surat,310000.0
+Audi,Q8,2011,32716.0,Diesel,Automatic,Hyderabad,1025000.0
+Hyundai,Alcazar,2010,117169.0,Petrol,Manual,Mumbai,75000.0
+Tata,Tigor,2019,5138.0,Diesel,Manual,Pune,430000.0
+Audi,Q7,2022,31762.0,Diesel,Automatic,Bengaluru,3985000.0
+Toyota,Innova Crysta,2015,89754.0,Diesel,Manual,Hyderabad,442000.0
+Renault,Kiger,2022,175047.0,Diesel,Manual,Thiruvananthapuram,338000.0
+Maruti Suzuki,Vitara Brezza,2018,31086.0,Diesel,Manual,Hyderabad,347000.0
+Mercedes-Benz,C-Class,2010,130074.0,Petrol,Automatic,Bhopal,880000.0
+Tata,Tiago,2013,,Diesel,Automatic,Vadodara,151000.0
+Tata,Nexon,2010,118613.0,Diesel,Automatic,Kochi,127000.0
+Skoda,Superb,2023,130438.0,Petrol,Manual,Jaipur,917000.0
+Hyundai,Exter,2010,45510.0,Petrol,Manual,Kolkata,140000.0
+Hyundai,Alcazar,2023,104441.0,Diesel,Automatic,Mysuru,744000.0
+Maruti Suzuki,Wagon R,2023,153683.0,Petrol,Automatic,Mumbai,536000.0
+Skoda,Superb,2010,127225.0,Hybrid,Manual,Ahmedabad,150000.0
+Maruti Suzuki,Alto,2016,145836.0,Petrol,Manual,Chennai,135000.0
+MG,Hector,2022,111752.0,Electric,Manual,Bengaluru,920000.0
+Renault,Duster,2021,105318.0,Petrol,Manual,Kolkata,301000.0
+Honda,Amaze,2020,164292.0,Diesel,Manual,Chandigarh,367000.0
+Kia,Sonet,2019,116041.0,Diesel,Manual,Surat,440000.0
+Mahindra,Marazzo,2021,58117.0,Electric,Manual,Nashik,646000.0
+Hyundai,i10,2021,169276.0,Diesel,Manual,Surat,432000.0
+Maruti Suzuki,Swift,2014,143262.0,Diesel,Automatic,Lucknow,136000.0
+Renault,Triber,2019,152309.0,Petrol,Manual,Visakhapatnam,176000.0
+Maruti Suzuki,Ertiga,2015,79763.0,Petrol,Automatic,Nashik,192000.0
+Renault,Kwid,2019,94678.0,Petrol,Manual,Agra,195000.0
+Hyundai,Venue,2008,32990.0,CNG,Manual,Vadodara,117000.0
+Volkswagen,Tiguan,2019,111122.0,Petrol,Manual,Agra,427000.0
+Tata,Tiago,2009,118550.0,Diesel,Automatic,Chandigarh,108000.0
+Audi,Q7,2008,37441.0,Diesel,Automatic,Nashik,776000.0
+Renault,Triber,2022,99230.0,Diesel,Automatic,Thiruvananthapuram,475000.0
+Volkswagen,Polo,2011,116022.0,Petrol,Manual,Agra,127000.0
+Toyota,Fortuner,2008,22508.0,Hybrid,Manual,Mysuru,225000.0
+Mahindra,XUV700,2023,128106.0,Petrol,Automatic,Coimbatore,777000.0
+Kia,EV6,2022,86423.0,Diesel,Manual,Jaipur,710000.0
+Hyundai,Alcazar,2020,62505.0,Petrol,Automatic,Jaipur,470000.0
+Tata,Tigor,2019,52591.0,Petrol,Automatic,Mysuru,338000.0
+Tata,Nano,2008,9213.0,Diesel,Manual,Mysuru,154000.0
+Maruti Suzuki,Wagon R,2013,23199.0,Petrol,Manual,Mumbai,163000.0
+Kia,Clavis,2008,172093.0,Petrol,Manual,Visakhapatnam,75000.0
+Kia,Clavis,2008,156379.0,Diesel,Automatic,Nashik,94000.0
+Audi,Q3,2013,133681.0,Electric,Automatic,Indore,1145000.0
+Maruti Suzuki,Wagon R,2016,45992.0,Diesel,Manual,Nashik,229000.0
+Maruti Suzuki,Wagon R,2011,57870.0,CNG,Manual,Bengaluru,130000.0
+Skoda,Rapid,2015,16308.0,Petrol,Automatic,Mysuru,391000.0
+Mercedes-Benz,E-Class,2019,,Petrol,Automatic,Indore,2501000.0
+Audi,Q7,2015,79707.0,Diesel,Automatic,Kochi,1632000.0
+Hyundai,Aura,2019,82240.0,Diesel,Automatic,Agra,376000.0
+MG,Gloster,2022,12006.0,Petrol,Manual,Madurai,931000.0
+Hyundai,i10,2022,95270.0,Diesel,Automatic,Jaipur,672000.0
+Kia,Seltos,2018,40063.0,Petrol,Manual,Mysuru,393000.0
+Tata,Zest,2012,133557.0,Diesel,Automatic,Hyderabad,161000.0
+Kia,Clavis,2020,72293.0,Petrol,Manual,Delhi,460000.0
+Maruti Suzuki,Swift,2008,52153.0,Petrol,Automatic,Madurai,85000.0
+Toyota,Urban Cruiser,2023,78402.0,Petrol,Manual,Agra,1132000.0
+Maruti Suzuki,Vitara Brezza,2013,129881.0,Petrol,Automatic,Kolkata,114000.0
+Mercedes-Benz,GLC,2018,160892.0,Hybrid,Automatic,Bhopal,2013000.0
+Mahindra,Bolero,2022,157614.0,Petrol,Automatic,Patna,661000.0
+Kia,Seltos,2012,27601.0,Petrol,Automatic,,235000.0
+Toyota,Hyryder,2017,68227.0,CNG,Automatic,Ahmedabad,493000.0
+Mahindra,TUV300,2020,88596.0,Petrol,Manual,Surat,485000.0
+BMW,X1,2008,112096.0,Diesel,Automatic,Pune,699000.0
+BMW,3 Series,2014,156130.0,Diesel,Automatic,Nagpur,1119000.0
+Honda,Amaze,2011,68232.0,Hybrid,Manual,Surat,197000.0
+Volkswagen,Tiguan,2017,96328.0,Petrol,Automatic,Patna,329000.0
+Mahindra,Scorpio-N,2010,54812.0,Petrol,Automatic,,187000.0
+Mahindra,Marazzo,2014,109601.0,Petrol,Automatic,Ahmedabad,269000.0
+Nissan,Kicks,2011,25700.0,Petrol,Manual,Ahmedabad,141000.0
+Hyundai,i10,2018,167627.0,CNG,Manual,Indore,233000.0
+MG,Comet EV,2011,67433.0,Diesel,Automatic,Vadodara,278000.0
+Mahindra,XUV300,2015,179956.0,Petrol,Manual,Hyderabad,201000.0
+Honda,WR-V,2013,39148.0,Hybrid,Manual,Agra,230000.0
+Tata,Safari,2023,43578.0,Electric,Automatic,Mysuru,682000.0
+Toyota,Rumion,2016,162636.0,Diesel,Manual,Surat,369000.0
+Renault,Kiger,2010,,Petrol,Automatic,Agra,75000.0
+Audi,Q8,2012,7708.0,Diesel,Automatic,Ahmedabad,1211000.0
+Renault,Kiger,2009,83077.0,Petrol,Automatic,Jaipur,75000.0
+Tata,Tiago,2022,37920.0,Diesel,Automatic,Thiruvananthapuram,608000.0
+Maruti Suzuki,Swift,2016,100102.0,Petrol,Manual,Vadodara,142000.0
+Skoda,Octavia,2014,38276.0,Petrol,Automatic,Agra,297000.0
+Tata,Punch,2011,47291.0,Electric,Automatic,Thiruvananthapuram,242000.0
+Honda,HR-V,2023,148184.0,Diesel,Manual,Delhi,743000.0
+BMW,3 Series,2010,29618.0,Petrol,Automatic,Visakhapatnam,813000.0
+Ford,Aspire,2015,164034.0,Diesel,Manual,Chandigarh,186000.0
+Mahindra,XUV300,2018,114903.0,Petrol,Automatic,Kolkata,427000.0
+Mercedes-Benz,GLC,2018,6481.0,Petrol,Automatic,Agra,2114000.0
+Nissan,Terrano,2016,132815.0,Petrol,Automatic,Pune,203000.0
+Audi,Q3,2009,58747.0,Petrol,Automatic,Bhopal,690000.0
+Tata,Tigor,2018,152595.0,Electric,Manual,Patna,295000.0
+Honda,Jazz,2008,123639.0,Diesel,Manual,Jaipur,75000.0
+Tata,Tiago,2008,51220.0,CNG,Automatic,Visakhapatnam,119000.0
+Mahindra,KUV100,2020,27931.0,Petrol,Manual,Vadodara,590000.0
+Maruti Suzuki,S-Cross,2008,146633.0,Diesel,Automatic,Kolkata,75000.0
+Hyundai,Grand i10,2016,150328.0,Petrol,Manual,Patna,162000.0
+Mahindra,XUV700,2019,81361.0,Hybrid,Automatic,Kolkata,494000.0
+Maruti Suzuki,Vitara Brezza,2011,73136.0,Diesel,Manual,Mysuru,108000.0
+Kia,Carens,2009,133133.0,Diesel,Manual,,95000.0
+Honda,Jazz,2011,59330.0,CNG,Automatic,Mumbai,196000.0
+Maruti Suzuki,Vitara Brezza,2010,130844.0,Diesel,Automatic,Vadodara,98000.0
+Mahindra,Scorpio,2020,178123.0,Petrol,Manual,Pune,481000.0
+Tata,Zest,2023,160423.0,Hybrid,Manual,Kolkata,539000.0
+Mahindra,Thar,2011,143746.0,Electric,Manual,Thiruvananthapuram,172000.0
+Mahindra,TUV300,2018,,Diesel,Automatic,Chandigarh,475000.0
+Hyundai,Grand i10,2020,98863.0,Petrol,Automatic,Pune,457000.0
+Maruti Suzuki,Swift,2016,26869.0,Petrol,Automatic,Hyderabad,255000.0
+Mahindra,BE 6,2008,91346.0,Petrol,Automatic,Bhopal,125000.0
+Skoda,Superb,2011,143682.0,Diesel,Manual,Surat,165000.0
+Hyundai,Exter,2010,87409.0,Electric,Automatic,Patna,196000.0
+Hyundai,i20,2013,97708.0,Petrol,Automatic,Jaipur,175000.0
+Nissan,Terrano,2019,112237.0,Diesel,Automatic,Ahmedabad,369000.0
+Maruti Suzuki,Baleno,2022,111133.0,Diesel,Manual,Madurai,428000.0
+Mahindra,KUV100,2015,36707.0,Petrol,Automatic,Indore,297000.0
+Mahindra,KUV100,2013,18652.0,Diesel,Automatic,Bhopal,346000.0
+Volkswagen,Taigun,2020,52406.0,Diesel,Automatic,Visakhapatnam,524000.0
+BMW,X1,2015,157297.0,Petrol,Automatic,Nashik,1145000.0
+Nissan,Magnite,2014,138663.0,Hybrid,Manual,Nashik,137000.0
+Kia,Seltos,2008,129116.0,Petrol,Automatic,Jaipur,75000.0
+Kia,Carens,2017,168926.0,Petrol,Manual,Patna,222000.0
+Maruti Suzuki,Ignis,2020,98422.0,Petrol,Automatic,Hyderabad,325000.0
+Mahindra,Scorpio,2014,172527.0,Diesel,Automatic,Thiruvananthapuram,234000.0
+Maruti Suzuki,Swift,2021,112216.0,Diesel,Automatic,Madurai,346000.0
+Toyota,Glanza,2011,34345.0,Petrol,Manual,Jaipur,235000.0
+Hyundai,Verna,2013,49942.0,Diesel,Automatic,Vadodara,250000.0
+Mahindra,Thar,2010,85201.0,Diesel,Manual,Ahmedabad,173000.0
+Mahindra,KUV100,2008,48937.0,Electric,Automatic,Bhopal,226000.0
+Mercedes-Benz,GLA,2023,124639.0,Petrol,Automatic,Patna,4565000.0
+Hyundai,i20,2014,95932.0,Petrol,Automatic,Chennai,194000.0
+Mahindra,XUV300,2018,146727.0,Petrol,Automatic,Bhopal,364000.0
+MG,Hector,2013,19671.0,Diesel,Manual,Jaipur,364000.0
+Mahindra,Thar,2010,123696.0,Diesel,Manual,Surat,136000.0
+Toyota,Fortuner,2010,46153.0,CNG,Manual,Ahmedabad,241000.0
+Audi,Q5,2011,16064.0,Petrol,Automatic,Patna,1016000.0
+Mahindra,BE 6,2020,163018.0,Petrol,Automatic,Chandigarh,486000.0
+Renault,Duster,2018,160195.0,Petrol,Manual,Visakhapatnam,150000.0
+Tata,Harrier,2021,178311.0,Diesel,Automatic,Patna,337000.0
+Maruti Suzuki,Ignis,2011,157711.0,Diesel,Automatic,Jaipur,93000.0
+Skoda,Octavia,2011,25176.0,Diesel,Automatic,Delhi,330000.0
+Maruti Suzuki,Ignis,2022,128099.0,Diesel,Automatic,Kolkata,488000.0
+Honda,Amaze,2011,49516.0,Diesel,Manual,Thiruvananthapuram,185000.0
+Renault,Kiger,2016,176244.0,Diesel,Automatic,Mumbai,166000.0
+Hyundai,i20,2017,54522.0,Diesel,Automatic,Nashik,345000.0
+Renault,Kiger,2013,17226.0,Diesel,Automatic,Chennai,228000.0
+Hyundai,Grand i10,2014,133585.0,Diesel,Automatic,Pune,221000.0
+Audi,Q5,2017,156396.0,Diesel,Automatic,Visakhapatnam,1605000.0
+Hyundai,Venue,2020,156956.0,CNG,Automatic,Delhi,450000.0
+Skoda,Rapid,2015,70901.0,Petrol,Automatic,Vadodara,373000.0
+MG,ZS EV,2015,136040.0,Electric,Automatic,Mysuru,415000.0
+BMW,X5,2022,79842.0,Petrol,Automatic,,3053000.0
+Tata,Nexon,2010,116603.0,Diesel,Automatic,Madurai,123000.0
+Tata,Tigor,2010,169005.0,Electric,Automatic,Nagpur,115000.0
+Maruti Suzuki,S-Cross,2010,91724.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Toyota,Glanza,2018,172361.0,Petrol,Automatic,Lucknow,478000.0
+Ford,Figo,2021,116585.0,Diesel,Automatic,,483000.0
+Mahindra,XUV700,2011,,Diesel,Automatic,Patna,201000.0
+Mercedes-Benz,A-Class,2009,24610.0,Electric,Automatic,Nashik,1046000.0
+Toyota,Rumion,2016,136642.0,Diesel,Manual,Agra,357000.0
+Toyota,Urban Cruiser,2008,154134.0,Diesel,Manual,Ahmedabad,127000.0
+MG,ZS EV,2011,140601.0,Petrol,Manual,Bhopal,140000.0
+Mahindra,Bolero,2021,139327.0,Petrol,Automatic,Surat,528000.0
+BMW,5 Series,2018,29519.0,Diesel,Automatic,Coimbatore,1712000.0
+Mahindra,Scorpio,2023,44350.0,Diesel,Automatic,Bhopal,915000.0
+Audi,Q3,2012,110686.0,Electric,Automatic,Vadodara,1055000.0
+Hyundai,i20,2022,57446.0,Diesel,Automatic,Nashik,671000.0
+Maruti Suzuki,Ertiga,2012,10750.0,CNG,Automatic,Coimbatore,215000.0
+Maruti Suzuki,Baleno,2009,88014.0,Petrol,Manual,Coimbatore,75000.0
+Mercedes-Benz,GLE,2022,155611.0,Hybrid,Automatic,Delhi,3703000.0
+Maruti Suzuki,Ertiga,2015,95221.0,Petrol,Manual,Ahmedabad,148000.0
+Tata,Tiago,2020,21351.0,Petrol,Automatic,Bengaluru,423000.0
+Tata,Nexon EV,2022,20735.0,Petrol,Automatic,Nashik,581000.0
+Honda,Elevate,2012,50541.0,Diesel,Manual,Lucknow,211000.0
+Hyundai,Alcazar,2008,155592.0,Hybrid,Manual,Nashik,75000.0
+Hyundai,Creta,2016,135956.0,Diesel,Automatic,Agra,271000.0
+Ford,Freestyle,2008,106407.0,Electric,Manual,,126000.0
+Mahindra,TUV300,2022,41683.0,Diesel,Automatic,Coimbatore,723000.0
+Skoda,Kushaq,2018,114373.0,Petrol,Automatic,Ahmedabad,423000.0
+Honda,City,2019,6881.0,Diesel,Manual,Nagpur,465000.0
+Tata,Punch,2022,71981.0,Petrol,Manual,Vadodara,461000.0
+Hyundai,Creta,2023,13597.0,Hybrid,Automatic,Kolkata,778000.0
+Tata,Safari,2017,91402.0,Diesel,Automatic,Coimbatore,313000.0
+Maruti Suzuki,Ignis,2022,97446.0,CNG,Manual,Thiruvananthapuram,396000.0
+Maruti Suzuki,S-Cross,2009,46235.0,Diesel,Manual,Visakhapatnam,112000.0
+Tata,Nexon,2015,108751.0,Electric,Automatic,Kochi,280000.0
+BMW,X7,2018,118892.0,Diesel,Automatic,Patna,1785000.0
+Volkswagen,Polo,2021,175591.0,Petrol,Automatic,Kochi,494000.0
+Maruti Suzuki,Wagon R,2023,84414.0,Diesel,Automatic,Patna,599000.0
+Kia,Carens,2014,179463.0,Petrol,Automatic,Visakhapatnam,174000.0
+Audi,Q5,2010,51922.0,Petrol,Automatic,Mumbai,955000.0
+Skoda,Rapid,2016,23074.0,Petrol,Automatic,Coimbatore,404000.0
+Volkswagen,Taigun,2022,,Petrol,Automatic,Chennai,812000.0
+BMW,7 Series,2013,18233.0,Petrol,Automatic,Kolkata,1156000.0
+Skoda,Superb,2010,159455.0,Petrol,Manual,Patna,75000.0
+Toyota,Glanza,2008,14221.0,Petrol,Manual,Chandigarh,199000.0
+Honda,WR-V,2011,49757.0,Petrol,Automatic,Patna,157000.0
+Renault,Kwid,2011,43134.0,Diesel,Manual,Nagpur,122000.0
+Tata,Nexon,2017,17497.0,Electric,Automatic,Bhopal,361000.0
+Tata,Tiago,2013,128802.0,Petrol,Automatic,Jaipur,123000.0
+Tata,Nano,2022,10698.0,Diesel,Automatic,Vadodara,642000.0
+Volkswagen,Vento,2010,13002.0,CNG,Automatic,Vadodara,218000.0
+Maruti Suzuki,Ignis,2012,37299.0,Petrol,Automatic,Indore,168000.0
+BMW,X7,2023,72766.0,Petrol,Automatic,Bhopal,3339000.0
+Tata,Nano,2011,76088.0,Petrol,Automatic,Visakhapatnam,130000.0
+Hyundai,Aura,2017,24309.0,Diesel,Automatic,Visakhapatnam,388000.0
+Tata,Punch,2008,,Petrol,Manual,Bhopal,75000.0
+Maruti Suzuki,Dzire,2013,50927.0,Diesel,Manual,Nashik,170000.0
+Mercedes-Benz,GLA,2018,75204.0,Petrol,Automatic,Hyderabad,2315000.0
+Maruti Suzuki,Vitara Brezza,2020,81996.0,CNG,Automatic,Jaipur,364000.0
+Honda,Jazz,2019,175091.0,CNG,Automatic,Coimbatore,365000.0
+Honda,CR-V,2013,112227.0,Petrol,Automatic,Jaipur,170000.0
+Maruti Suzuki,Alto,2016,120584.0,Petrol,Automatic,Nashik,174000.0
+Maruti Suzuki,S-Cross,2013,170289.0,Diesel,Manual,Thiruvananthapuram,80000.0
+Skoda,Kodiaq,2022,125592.0,Diesel,Manual,Patna,768000.0
+Tata,Punch,2010,47222.0,Electric,Automatic,Ahmedabad,220000.0
+Mahindra,XUV300,2015,145347.0,Diesel,Manual,Kolkata,259000.0
+Honda,HR-V,2012,153441.0,Petrol,Automatic,Visakhapatnam,122000.0
+Tata,Nano,2021,63829.0,Petrol,Manual,Surat,407000.0
+Skoda,Kushaq,2010,94424.0,Petrol,Automatic,Delhi,183000.0
+MG,Comet EV,2020,131278.0,Hybrid,Manual,Madurai,625000.0
+Kia,Clavis,2012,175863.0,Petrol,Manual,Indore,75000.0
+MG,Gloster,2020,119527.0,Electric,Manual,Surat,630000.0
+Audi,A4,2014,55113.0,Petrol,Automatic,Ahmedabad,1352000.0
+Tata,Safari,2021,80209.0,Diesel,Automatic,Kolkata,471000.0
+Volkswagen,Taigun,2021,60468.0,CNG,Manual,Nashik,629000.0
+Mahindra,Bolero,2020,98078.0,Petrol,Automatic,Kolkata,531000.0
+Kia,Carens,2017,73207.0,Petrol,Manual,Vadodara,282000.0
+Audi,Q5,2022,63819.0,Diesel,Automatic,Patna,3372000.0
+Skoda,Kodiaq,2008,25435.0,Diesel,Manual,Mysuru,207000.0
+Maruti Suzuki,Ertiga,2021,,Petrol,Manual,Patna,297000.0
+Nissan,Magnite,2022,40699.0,Petrol,Manual,Nashik,443000.0
+Mahindra,TUV300,2017,71253.0,Petrol,Manual,Lucknow,321000.0
+Maruti Suzuki,Dzire,2011,113297.0,Petrol,Automatic,Delhi,98000.0
+Tata,Nexon,2023,10695.0,Electric,Manual,Mumbai,723000.0
+Maruti Suzuki,Swift,2010,55705.0,Petrol,Automatic,,112000.0
+Skoda,Octavia,2019,168515.0,Diesel,Manual,Surat,421000.0
+Kia,Clavis,2022,159599.0,Petrol,Manual,Coimbatore,519000.0
+Tata,Tiago,2012,30095.0,Petrol,Manual,Hyderabad,146000.0
+Toyota,Camry,2021,98846.0,Petrol,Automatic,Bhopal,780000.0
+Volkswagen,Tiguan,2010,74518.0,Diesel,Automatic,Bengaluru,213000.0
+Hyundai,Tucson,2018,159934.0,Diesel,Automatic,Visakhapatnam,303000.0
+Mahindra,XUV700,2012,112445.0,Diesel,Manual,Bengaluru,218000.0
+Hyundai,Venue,2020,133867.0,Petrol,Manual,Mysuru,319000.0
+Maruti Suzuki,Vitara Brezza,2013,93302.0,CNG,Automatic,Indore,158000.0
+Tata,Tiago,2014,159237.0,Diesel,Automatic,Madurai,154000.0
+Maruti Suzuki,S-Cross,2016,58865.0,Petrol,Manual,Pune,191000.0
+Volkswagen,Tiguan,2020,105766.0,Hybrid,Automatic,Chandigarh,565000.0
+Mahindra,XUV700,2019,95071.0,Diesel,Automatic,Patna,432000.0
+Mahindra,Scorpio-N,2008,108306.0,Petrol,Automatic,Nashik,107000.0
+Hyundai,i20,2008,88291.0,Diesel,Automatic,Chennai,149000.0
+Honda,WR-V,2019,146842.0,Hybrid,Automatic,Madurai,423000.0
+Tata,Zest,2018,20216.0,Diesel,Automatic,Mysuru,386000.0
+Mahindra,KUV100,2019,119456.0,Diesel,Manual,Lucknow,456000.0
+Volkswagen,Vento,2022,34092.0,Petrol,Automatic,Mysuru,794000.0
+Maruti Suzuki,Ignis,2023,48169.0,Electric,Manual,Agra,587000.0
+Maruti Suzuki,Ignis,2009,158263.0,Diesel,Automatic,Visakhapatnam,75000.0
+Renault,Kiger,2009,31270.0,Hybrid,Manual,Agra,133000.0
+Honda,CR-V,2014,152735.0,Petrol,Manual,Thiruvananthapuram,138000.0
+Tata,Zest,2019,142207.0,Electric,Manual,Kolkata,345000.0
+Renault,Duster,2015,73312.0,CNG,Automatic,Chennai,205000.0
+Hyundai,Tucson,2011,81436.0,Petrol,Manual,Ahmedabad,106000.0
+Renault,Kwid,2020,84558.0,Petrol,Manual,,276000.0
+BMW,5 Series,2012,179188.0,Diesel,Automatic,Visakhapatnam,864000.0
+Nissan,Magnite,2022,149738.0,Diesel,Manual,Patna,377000.0
+MG,Comet EV,2018,48298.0,Diesel,Manual,Hyderabad,576000.0
+Tata,Tigor,2019,89698.0,Diesel,Manual,Agra,299000.0
+Maruti Suzuki,Ertiga,2022,55519.0,Diesel,Automatic,Madurai,547000.0
+Honda,City,2022,162753.0,Petrol,Manual,Thiruvananthapuram,531000.0
+Renault,Lodgy,2023,139066.0,Diesel,Manual,Chennai,495000.0
+Renault,Lodgy,2011,84526.0,Diesel,Automatic,Bengaluru,133000.0
+Skoda,Slavia,2019,153955.0,Diesel,Automatic,Visakhapatnam,466000.0
+Hyundai,Exter,2017,22241.0,Petrol,Manual,Bhopal,293000.0
+Skoda,Superb,2023,68014.0,Diesel,Manual,Chandigarh,939000.0
+Toyota,Glanza,2018,65197.0,Diesel,Automatic,Mumbai,622000.0
+Tata,Zest,2019,148687.0,Electric,Manual,Visakhapatnam,331000.0
+Mahindra,TUV300,2019,78369.0,Diesel,Manual,Kolkata,537000.0
+Maruti Suzuki,Celerio,2023,96404.0,CNG,Manual,Agra,544000.0
+Toyota,Hyryder,2008,84878.0,Petrol,Manual,Nagpur,133000.0
+Skoda,Octavia,2019,87666.0,Petrol,Automatic,Indore,502000.0
+Maruti Suzuki,Dzire,2021,156899.0,Petrol,Manual,Patna,281000.0
+Nissan,Kicks,2015,118880.0,Petrol,Automatic,Chandigarh,173000.0
+Mahindra,BE 6,2013,16350.0,Electric,Automatic,Agra,386000.0
+Maruti Suzuki,S-Cross,2016,5390.0,Diesel,Manual,Bhopal,253000.0
+Maruti Suzuki,Wagon R,2019,14121.0,Diesel,Manual,Bengaluru,341000.0
+Kia,Clavis,2009,116048.0,Petrol,Manual,Delhi,75000.0
+Kia,Carnival,2018,53785.0,Diesel,Automatic,Bhopal,420000.0
+Honda,HR-V,2023,141109.0,Diesel,Automatic,Bhopal,660000.0
+Mahindra,Bolero,2009,118753.0,Petrol,Automatic,Thiruvananthapuram,111000.0
+Audi,A6,2020,142605.0,Diesel,Automatic,Kolkata,2569000.0
+Mahindra,XUV300,2021,45696.0,Diesel,Automatic,Lucknow,713000.0
+Maruti Suzuki,Ignis,2013,54556.0,CNG,Manual,Coimbatore,135000.0
+Mahindra,Bolero,2014,140028.0,Petrol,Automatic,Coimbatore,237000.0
+Tata,Tigor,2017,54056.0,Petrol,Automatic,Coimbatore,305000.0
+Honda,City,2009,175588.0,Diesel,Automatic,Vadodara,89000.0
+Skoda,Rapid,2012,80318.0,CNG,Manual,Bhopal,209000.0
+Maruti Suzuki,Swift,2016,112449.0,CNG,Automatic,Surat,213000.0
+Hyundai,Aura,2018,82606.0,Diesel,Manual,,314000.0
+Volkswagen,Tiguan,2022,16781.0,Petrol,Manual,Coimbatore,727000.0
+Tata,Altroz,2017,13531.0,Diesel,Manual,Indore,292000.0
+Honda,CR-V,2010,58051.0,Hybrid,Manual,Nagpur,155000.0
+Maruti Suzuki,Ignis,2013,49439.0,Diesel,Manual,Patna,177000.0
+Ford,EcoSport,2016,169145.0,Hybrid,Automatic,Coimbatore,261000.0
+Renault,Duster,2016,107166.0,Diesel,Automatic,Madurai,184000.0
+BMW,X1,2021,55971.0,Diesel,Automatic,Kochi,2396000.0
+Tata,Nano,2015,85863.0,Diesel,Manual,Visakhapatnam,228000.0
+Maruti Suzuki,S-Cross,2015,84823.0,Petrol,Manual,Vadodara,136000.0
+Maruti Suzuki,Vitara Brezza,2009,128246.0,Diesel,Manual,Kochi,75000.0
+BMW,X7,2020,100345.0,Diesel,Automatic,Indore,2462000.0
+Hyundai,Venue,2020,14943.0,Diesel,Automatic,Jaipur,538000.0
+Maruti Suzuki,Dzire,2009,156990.0,CNG,Automatic,Chennai,75000.0
+Maruti Suzuki,S-Cross,2010,149993.0,Diesel,Automatic,Delhi,88000.0
+Honda,Elevate,2023,25923.0,Petrol,Manual,Surat,837000.0
+Nissan,GT-R,2012,76576.0,Petrol,Manual,Jaipur,108000.0
+Mahindra,Marazzo,2023,104485.0,Diesel,Automatic,Surat,843000.0
+Mahindra,Marazzo,2018,157364.0,Petrol,Automatic,Coimbatore,326000.0
+Tata,Harrier,2023,34320.0,Diesel,Automatic,Thiruvananthapuram,730000.0
+Honda,CR-V,2008,19678.0,Petrol,Manual,Visakhapatnam,121000.0
+Kia,Seltos,2017,105485.0,Petrol,Automatic,Madurai,286000.0
+Honda,Jazz,2014,137450.0,Petrol,Automatic,Chennai,194000.0
+Mahindra,Thar,2021,27499.0,Petrol,Automatic,,619000.0
+Nissan,Kicks,2020,61344.0,Petrol,Manual,Bhopal,312000.0
+Maruti Suzuki,Celerio,2014,125209.0,Diesel,Automatic,Mumbai,183000.0
+Maruti Suzuki,Ignis,2023,88434.0,Diesel,Automatic,Pune,635000.0
+Honda,WR-V,2020,166096.0,Petrol,Automatic,Indore,365000.0
+Hyundai,i20,2023,78870.0,Diesel,Automatic,Delhi,838000.0
+Skoda,Octavia,2020,171412.0,Hybrid,Automatic,Bengaluru,574000.0
+Nissan,GT-R,2022,,Petrol,Manual,Jaipur,548000.0
+Maruti Suzuki,Alto,2015,17940.0,Petrol,Automatic,Coimbatore,208000.0
+Kia,Clavis,2015,153246.0,Hybrid,Automatic,Pune,301000.0
+Tata,Safari,2012,22118.0,Petrol,Manual,Agra,138000.0
+Hyundai,i10,2020,100865.0,Diesel,Automatic,Pune,463000.0
+Maruti Suzuki,Vitara Brezza,2011,161863.0,Petrol,Manual,Hyderabad,75000.0
+Hyundai,Exter,2016,65430.0,Petrol,Automatic,Agra,253000.0
+Toyota,Urban Cruiser,2014,36186.0,Petrol,Manual,Patna,307000.0
+Hyundai,Grand i10,2010,6577.0,Petrol,Automatic,Patna,193000.0
+Volkswagen,Polo,2013,70431.0,Electric,Automatic,Kochi,321000.0
+Kia,Carnival,2017,86010.0,Petrol,Manual,Mumbai,298000.0
+Mahindra,XUV300,2013,96319.0,Diesel,Automatic,Pune,304000.0
+Tata,Altroz,2016,107272.0,CNG,Manual,Ahmedabad,224000.0
+Maruti Suzuki,Celerio,2014,55906.0,CNG,Manual,Bhopal,149000.0
+MG,Comet EV,2008,39980.0,Petrol,Manual,Jaipur,166000.0
+Audi,Q3,2011,125494.0,Electric,Automatic,Delhi,1125000.0
+Tata,Nexon,2019,133023.0,Petrol,Manual,Visakhapatnam,276000.0
+Maruti Suzuki,Vitara Brezza,2018,109718.0,Diesel,Manual,Kochi,234000.0
+Mercedes-Benz,C-Class,2009,146215.0,Diesel,Automatic,Visakhapatnam,799000.0
+Tata,Nano,2020,159721.0,Diesel,Automatic,Kochi,363000.0
+Kia,Clavis,2021,58639.0,Diesel,Manual,Mysuru,588000.0
+Kia,EV6,2012,20804.0,CNG,Automatic,Thiruvananthapuram,273000.0
+Toyota,Glanza,2008,67287.0,Diesel,Manual,Nashik,179000.0
+Honda,HR-V,2016,93388.0,Electric,Manual,Hyderabad,312000.0
+Hyundai,Tucson,2017,135744.0,Petrol,Automatic,Mumbai,305000.0
+Volkswagen,Tiguan,2013,48258.0,CNG,Automatic,Nagpur,264000.0
+Renault,Duster,2011,73689.0,Diesel,Automatic,Madurai,134000.0
+Volkswagen,Virtus,2013,10583.0,Petrol,Manual,Mumbai,257000.0
+Tata,Harrier,2013,76792.0,CNG,Automatic,Hyderabad,215000.0
+Skoda,Kodiaq,2010,138881.0,Diesel,Automatic,Mumbai,193000.0
+Audi,Q8,2013,131457.0,Electric,Automatic,Chennai,1384000.0
+Hyundai,Aura,2021,109186.0,Petrol,Manual,Indore,441000.0
+Tata,Nexon EV,2018,34511.0,Hybrid,Manual,Chennai,373000.0
+Hyundai,Venue,2022,107072.0,Petrol,Manual,Nashik,517000.0
+Audi,Q8,2020,77104.0,Petrol,Automatic,Lucknow,2276000.0
+Hyundai,i20,2013,124181.0,Petrol,Automatic,Nashik,142000.0
+Toyota,Glanza,2016,176947.0,Electric,Manual,Mumbai,473000.0
+Kia,Carens,2008,21562.0,Petrol,Automatic,Chennai,158000.0
+Ford,Endeavour,2023,85859.0,CNG,Manual,Chennai,656000.0
+Skoda,Kushaq,2012,24782.0,Petrol,Manual,Coimbatore,236000.0
+Kia,Carnival,2009,,Petrol,Manual,Kochi,76000.0
+Volkswagen,Virtus,2008,54589.0,Diesel,Manual,Indore,148000.0
+Mahindra,Marazzo,2014,10529.0,Hybrid,Automatic,Surat,366000.0
+Maruti Suzuki,Ertiga,2023,174178.0,Diesel,Manual,Agra,488000.0
+Kia,Clavis,2014,90711.0,Diesel,Automatic,Nagpur,275000.0
+Toyota,Innova Crysta,2016,81290.0,Electric,Automatic,Kochi,534000.0
+Toyota,Hilux,2014,122769.0,CNG,Automatic,Pune,357000.0
+Hyundai,i20,2017,135674.0,Petrol,Automatic,Indore,261000.0
+Renault,Kiger,2019,157049.0,Petrol,Manual,Mumbai,186000.0
+Hyundai,Venue,2023,5992.0,Petrol,Automatic,Madurai,715000.0
+Tata,Nexon EV,2015,115957.0,Diesel,Manual,Vadodara,202000.0
+Tata,Nexon EV,2016,24267.0,Petrol,Automatic,Patna,273000.0
+Renault,Lodgy,2012,83518.0,Petrol,Automatic,Vadodara,116000.0
+Tata,Harrier,2008,56272.0,Electric,Manual,Nagpur,160000.0
+Volkswagen,Taigun,2019,82004.0,Diesel,Manual,Indore,504000.0
+Maruti Suzuki,S-Cross,2016,47137.0,Hybrid,Manual,Nagpur,241000.0
+Tata,Zest,2010,166771.0,Diesel,Manual,Chennai,75000.0
+Skoda,Octavia,2010,110315.0,Diesel,Manual,Thiruvananthapuram,165000.0
+Maruti Suzuki,Vitara Brezza,2021,145416.0,Petrol,Manual,Patna,261000.0
+Honda,HR-V,2019,16397.0,Diesel,Automatic,Bhopal,455000.0
+Maruti Suzuki,Ertiga,2008,58785.0,Diesel,Manual,Agra,98000.0
+Renault,Kiger,2009,16549.0,CNG,Manual,Patna,109000.0
+Hyundai,Creta,2019,162977.0,Petrol,Manual,Thiruvananthapuram,255000.0
+Audi,Q7,2014,11447.0,Petrol,Automatic,Mumbai,1535000.0
+Volkswagen,Vento,2023,37355.0,Diesel,Manual,Nagpur,922000.0
+Maruti Suzuki,Alto,2013,8089.0,CNG,Automatic,Coimbatore,209000.0
+Hyundai,Verna,2013,105435.0,Petrol,Automatic,Thiruvananthapuram,180000.0
+Hyundai,Verna,2017,5534.0,Diesel,Automatic,Thiruvananthapuram,376000.0
+Hyundai,Tucson,2015,111311.0,Diesel,Manual,Lucknow,240000.0
+Renault,Duster,2013,5363.0,Petrol,Manual,Nashik,159000.0
+Maruti Suzuki,Dzire,2008,110227.0,Diesel,Manual,Pune,75000.0
+Honda,WR-V,2009,138316.0,Electric,Automatic,Chandigarh,162000.0
+Hyundai,Verna,2018,123206.0,Diesel,Manual,Agra,302000.0
+Tata,Tigor,2011,165212.0,Petrol,Automatic,Visakhapatnam,75000.0
+Kia,Clavis,2009,,Diesel,Manual,Mysuru,133000.0
+BMW,X7,2016,18440.0,Electric,Automatic,Kolkata,1591000.0
+Ford,Endeavour,2013,88600.0,Diesel,Manual,Chandigarh,177000.0
+Audi,Q8,2012,175040.0,Diesel,Automatic,Pune,992000.0
+Maruti Suzuki,S-Cross,2018,,Diesel,Manual,Agra,221000.0
+Maruti Suzuki,Baleno,2016,46139.0,CNG,Manual,Ahmedabad,203000.0
+Mahindra,XUV300,2009,83353.0,Diesel,Manual,Indore,145000.0
+Honda,Elevate,2009,130549.0,Diesel,Automatic,Vadodara,116000.0
+Mahindra,Scorpio,2018,119881.0,Diesel,Manual,Bengaluru,428000.0
+Ford,Endeavour,2012,26341.0,Petrol,Manual,Chandigarh,168000.0
+Maruti Suzuki,Baleno,2012,83840.0,Petrol,Manual,Ahmedabad,84000.0
+Maruti Suzuki,Dzire,2020,65282.0,Electric,Automatic,Coimbatore,417000.0
+Ford,Aspire,2009,42860.0,Electric,Automatic,Pune,218000.0
+Honda,WR-V,2016,48790.0,Diesel,Manual,Hyderabad,353000.0
+Hyundai,Creta,2022,59633.0,Electric,Automatic,Vadodara,704000.0
+Tata,Tiago,2012,65101.0,Petrol,Automatic,Chennai,181000.0
+Audi,Q7,2023,125044.0,Diesel,Automatic,Surat,3882000.0
+Mercedes-Benz,S-Class,2020,111750.0,Electric,Automatic,Bengaluru,2917000.0
+Maruti Suzuki,S-Cross,2012,162403.0,Diesel,Automatic,Jaipur,98000.0
+MG,Comet EV,2009,136949.0,Electric,Automatic,Mumbai,241000.0
+Tata,Zest,2013,104508.0,Petrol,Automatic,Chennai,167000.0
+Audi,Q3,2016,93741.0,Petrol,Automatic,Indore,1529000.0
+Tata,Tiago,2022,74521.0,Electric,Automatic,Bhopal,568000.0
+Skoda,Superb,2016,120260.0,Petrol,Automatic,Thiruvananthapuram,318000.0
+Tata,Nano,2021,79499.0,Petrol,Manual,Jaipur,377000.0
+BMW,X3,2012,24177.0,Petrol,Automatic,Chennai,1032000.0
+Maruti Suzuki,Dzire,2021,26673.0,Petrol,Automatic,Mysuru,415000.0
+Mahindra,Scorpio,2018,116560.0,Diesel,Manual,Bengaluru,446000.0
+Toyota,Rumion,2022,112422.0,Hybrid,Manual,Indore,897000.0
+BMW,X3,2017,171991.0,Diesel,Automatic,Agra,1531000.0
+Mahindra,Bolero,2010,102493.0,Petrol,Automatic,Patna,141000.0
+Maruti Suzuki,Ertiga,2012,44619.0,Petrol,Automatic,Coimbatore,153000.0
+Maruti Suzuki,Wagon R,2012,20504.0,CNG,Automatic,Kochi,200000.0
+Maruti Suzuki,Alto,2011,85691.0,Diesel,Manual,Chandigarh,105000.0
+Tata,Harrier,2009,44236.0,Hybrid,Manual,Nashik,132000.0
+Nissan,Kicks,2017,71917.0,Diesel,Manual,Chandigarh,291000.0
+Toyota,Hilux,2012,6168.0,Petrol,Manual,Hyderabad,315000.0
+Mercedes-Benz,GLC,2022,146458.0,Diesel,Automatic,Bengaluru,4059000.0
+Honda,Jazz,2008,86515.0,Diesel,Automatic,Lucknow,149000.0
+Mahindra,Scorpio-N,2021,139515.0,Diesel,Automatic,,547000.0
+Mahindra,KUV100,2016,76260.0,Petrol,Automatic,Chandigarh,318000.0
+Honda,City,2015,96288.0,Diesel,Manual,Surat,242000.0
+Maruti Suzuki,Wagon R,2015,29502.0,Electric,Manual,Bhopal,262000.0
+BMW,3 Series,2020,67785.0,Electric,Automatic,Chandigarh,2238000.0
+Audi,Q5,2016,161688.0,Diesel,Automatic,Indore,1664000.0
+Hyundai,Creta,2012,145021.0,Diesel,Manual,Pune,120000.0
+Audi,Q7,2021,155231.0,Petrol,Automatic,Jaipur,2656000.0
+Maruti Suzuki,Dzire,2019,116825.0,CNG,Automatic,Patna,242000.0
+Nissan,GT-R,2019,98448.0,Petrol,Manual,Indore,261000.0
+Skoda,Slavia,2019,41160.0,Petrol,Manual,Thiruvananthapuram,488000.0
+Maruti Suzuki,Ertiga,2019,100377.0,Hybrid,Automatic,Bhopal,339000.0
+Maruti Suzuki,Baleno,2019,162255.0,Electric,Automatic,Mysuru,293000.0
+Maruti Suzuki,Ignis,2018,126544.0,Petrol,Automatic,Nagpur,221000.0
+Kia,Clavis,2011,41307.0,CNG,Manual,Agra,165000.0
+Hyundai,Grand i10,2020,97837.0,Petrol,Manual,Nashik,366000.0
+Tata,Zest,2012,174579.0,Petrol,Automatic,Kochi,75000.0
+Skoda,Kodiaq,2019,19457.0,Petrol,Automatic,Patna,564000.0
+Honda,HR-V,2014,70185.0,Diesel,Automatic,Kolkata,272000.0
+Tata,Punch,2009,147692.0,Petrol,Automatic,Kochi,75000.0
+Maruti Suzuki,Swift,2014,80020.0,CNG,Manual,Vadodara,152000.0
+Hyundai,Verna,2012,33552.0,Petrol,Manual,Surat,189000.0
+Mercedes-Benz,GLC,2011,94080.0,Petrol,Automatic,Hyderabad,1057000.0
+Kia,Carens,2011,95925.0,Petrol,Automatic,Nagpur,143000.0
+Hyundai,i20,2016,106121.0,Diesel,Manual,Agra,230000.0
+Ford,Figo,2014,128714.0,CNG,Automatic,Delhi,229000.0
+Ford,Freestyle,2016,114236.0,Diesel,Automatic,,268000.0
+Volkswagen,Tiguan,2010,42122.0,Petrol,Automatic,Vadodara,212000.0
+Honda,Amaze,2011,48169.0,Petrol,Manual,Delhi,161000.0
+Tata,Nano,2022,48539.0,Petrol,Manual,Agra,492000.0
+Hyundai,Venue,2020,59362.0,Diesel,Automatic,Nagpur,501000.0
+Maruti Suzuki,Swift,2020,162255.0,Diesel,Manual,Hyderabad,301000.0
+Hyundai,Creta,2013,14589.0,CNG,Manual,Thiruvananthapuram,216000.0
+Hyundai,Creta,2014,109672.0,Petrol,Manual,Bhopal,164000.0
+Kia,Seltos,2023,101058.0,Diesel,Automatic,Hyderabad,922000.0
+Toyota,Glanza,2021,139457.0,Petrol,Manual,Surat,639000.0
+Hyundai,Venue,2012,161635.0,Hybrid,Manual,Mumbai,130000.0
+Honda,CR-V,2013,42500.0,Diesel,Manual,Chandigarh,256000.0
+Honda,Jazz,2008,137965.0,Diesel,Automatic,Madurai,109000.0
+Audi,Q3,2011,9042.0,Diesel,Automatic,Indore,956000.0
+Toyota,Rumion,2008,66720.0,Diesel,Manual,Madurai,179000.0
+MG,Gloster,2020,104273.0,Electric,Manual,Hyderabad,739000.0
+Mercedes-Benz,E-Class,2019,52779.0,Electric,Automatic,Mysuru,2752000.0
+Audi,Q7,2021,76356.0,Diesel,Automatic,Thiruvananthapuram,2685000.0
+Tata,Nexon,2023,117036.0,Electric,Automatic,Delhi,726000.0
+Mahindra,XUV300,2009,48162.0,Diesel,Automatic,Kolkata,203000.0
+Mercedes-Benz,C-Class,2012,131150.0,Petrol,Automatic,Kolkata,1247000.0
+Volkswagen,Virtus,2015,176065.0,Diesel,Manual,Nagpur,229000.0
+Maruti Suzuki,S-Cross,2017,166564.0,Petrol,Manual,Mysuru,118000.0
+Maruti Suzuki,Ertiga,2016,74351.0,Diesel,Manual,Bhopal,196000.0
+Audi,A4,2016,8320.0,Hybrid,Automatic,Vadodara,1665000.0
+MG,Comet EV,2012,49678.0,Diesel,Manual,Lucknow,262000.0
+Toyota,Camry,2018,112648.0,Diesel,Manual,,482000.0
+MG,Comet EV,2017,169404.0,Petrol,Automatic,Mumbai,444000.0
+Toyota,Urban Cruiser,2014,14583.0,Diesel,Manual,Visakhapatnam,435000.0
+Maruti Suzuki,Ignis,2022,9141.0,Petrol,Manual,Nashik,465000.0
+BMW,3 Series,2015,64902.0,Diesel,Automatic,Lucknow,1475000.0
+Maruti Suzuki,Swift,2010,133949.0,Petrol,Automatic,Indore,75000.0
+Volkswagen,Taigun,2011,153778.0,Petrol,Automatic,Hyderabad,132000.0
+Hyundai,Aura,2009,86110.0,Petrol,Automatic,Pune,110000.0
+Nissan,Magnite,2023,37334.0,Electric,Manual,Mumbai,794000.0
+Mahindra,Bolero,2023,10147.0,Petrol,Manual,Surat,869000.0
+Maruti Suzuki,Ignis,2014,63959.0,Diesel,Manual,Chandigarh,169000.0
+Toyota,Urban Cruiser,2012,68668.0,Petrol,Automatic,Bengaluru,327000.0
+Tata,Nano,2009,105417.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Maruti Suzuki,S-Cross,2012,67224.0,Diesel,Manual,Bhopal,134000.0
+Tata,Harrier,2011,25655.0,Diesel,Automatic,Nagpur,196000.0
+Maruti Suzuki,Dzire,2011,6537.0,Petrol,Automatic,Chandigarh,182000.0
+Mahindra,Marazzo,2021,94846.0,Petrol,Automatic,Coimbatore,627000.0
+Mercedes-Benz,C-Class,2012,62705.0,Diesel,Automatic,Jaipur,1337000.0
+Hyundai,Creta,2021,157472.0,Petrol,Automatic,Indore,426000.0
+Hyundai,Creta,2016,172856.0,CNG,Automatic,Coimbatore,237000.0
+Ford,Endeavour,2023,31028.0,Electric,Manual,Lucknow,836000.0
+Audi,Q8,2020,,Diesel,Automatic,,2683000.0
+Kia,EV6,2012,20733.0,Hybrid,Automatic,Hyderabad,284000.0
+Hyundai,Creta,2019,167434.0,Petrol,Manual,Agra,263000.0
+Mahindra,Bolero,2016,153620.0,Hybrid,Automatic,Pune,332000.0
+Maruti Suzuki,Ignis,2019,77255.0,Diesel,Manual,Coimbatore,285000.0
+Mahindra,BE 6,2019,5767.0,Petrol,Manual,Vadodara,514000.0
+Maruti Suzuki,Vitara Brezza,2013,45502.0,Hybrid,Manual,Delhi,211000.0
+Mahindra,BE 6,2008,48723.0,Diesel,Manual,Patna,164000.0
+Maruti Suzuki,Alto,2015,43445.0,CNG,Manual,Coimbatore,183000.0
+Volkswagen,Virtus,2021,14479.0,Petrol,Automatic,Mumbai,754000.0
+Ford,Freestyle,2018,142934.0,Diesel,Automatic,Ahmedabad,352000.0
+Mahindra,Thar,2023,77361.0,Diesel,Manual,Pune,997000.0
+Hyundai,Alcazar,2014,123623.0,Petrol,Manual,Coimbatore,132000.0
+Honda,CR-V,2013,171862.0,Petrol,Manual,Surat,88000.0
+Renault,Lodgy,2021,172055.0,Hybrid,Manual,Surat,283000.0
+Honda,City,2013,163253.0,Diesel,Automatic,Kochi,183000.0
+Kia,Sonet,2008,39550.0,CNG,Manual,Kolkata,136000.0
+Mercedes-Benz,S-Class,2013,120631.0,Petrol,Automatic,Pune,1333000.0
+Hyundai,Alcazar,2018,96656.0,Diesel,Automatic,Indore,393000.0
+Mercedes-Benz,GLC,2013,154634.0,Hybrid,Automatic,Lucknow,1233000.0
+Honda,Jazz,2009,75246.0,Petrol,Automatic,Jaipur,122000.0
+Renault,Lodgy,2008,85986.0,Petrol,Manual,Kochi,75000.0
+Mahindra,Scorpio-N,2010,38123.0,Diesel,Manual,Madurai,190000.0
+Hyundai,Aura,2016,109143.0,Petrol,Automatic,Lucknow,237000.0
+Hyundai,Creta,2013,6906.0,Petrol,Manual,Ahmedabad,233000.0
+Honda,City,2012,127357.0,Petrol,Automatic,Kochi,154000.0
+Mahindra,BE 6,2018,132173.0,Diesel,Manual,Nashik,416000.0
+BMW,5 Series,2011,149258.0,Electric,Automatic,Coimbatore,882000.0
+Audi,Q7,2016,88028.0,Petrol,Automatic,Madurai,1564000.0
+Audi,Q8,2021,10796.0,Hybrid,Manual,Chandigarh,2720000.0
+Maruti Suzuki,Ignis,2018,73322.0,Diesel,Automatic,Mumbai,300000.0
+Kia,Carens,2011,28806.0,Diesel,Manual,Kolkata,232000.0
+Hyundai,i10,2016,92362.0,Diesel,Automatic,Chennai,299000.0
+Honda,City,2010,98789.0,Diesel,Manual,Hyderabad,125000.0
+Maruti Suzuki,Wagon R,2011,170278.0,Diesel,Automatic,Hyderabad,76000.0
+Kia,EV6,2023,70867.0,CNG,Automatic,Surat,762000.0
+Maruti Suzuki,Celerio,2023,48822.0,Petrol,Automatic,Coimbatore,520000.0
+Toyota,Glanza,2023,153465.0,Petrol,Automatic,Indore,987000.0
+Renault,Triber,2008,156697.0,Petrol,Manual,Pune,75000.0
+Mahindra,BE 6,2009,92580.0,CNG,Automatic,Nashik,142000.0
+Hyundai,Alcazar,2016,163698.0,Petrol,Manual,Patna,165000.0
+Skoda,Slavia,2009,78366.0,Petrol,Automatic,Nagpur,164000.0
+Mercedes-Benz,S-Class,2008,99533.0,Diesel,Automatic,Delhi,860000.0
+Audi,Q7,2018,159841.0,Petrol,Automatic,Patna,1888000.0
+Kia,EV6,2010,164472.0,Hybrid,Manual,Thiruvananthapuram,91000.0
+Hyundai,Exter,2018,104976.0,Petrol,Manual,Thiruvananthapuram,301000.0
+Tata,Nexon,2012,104525.0,Electric,Manual,Surat,186000.0
+Hyundai,Venue,2014,122369.0,Petrol,Manual,Vadodara,140000.0
+Kia,EV6,2023,139585.0,Petrol,Automatic,Bhopal,757000.0
+Tata,Tiago,2009,123637.0,Electric,Manual,Kochi,110000.0
+Maruti Suzuki,Vitara Brezza,2017,98650.0,Petrol,Manual,Thiruvananthapuram,192000.0
+Ford,Aspire,2021,83422.0,Petrol,Manual,Chandigarh,441000.0
+Volkswagen,Vento,2018,133921.0,Petrol,Manual,Coimbatore,338000.0
+Mercedes-Benz,GLA,2018,35297.0,Diesel,Automatic,Chandigarh,2178000.0
+Nissan,Magnite,2009,122174.0,Petrol,Manual,Kochi,75000.0
+Maruti Suzuki,Dzire,2012,133411.0,Petrol,Automatic,Madurai,84000.0
+Maruti Suzuki,Vitara Brezza,2012,8771.0,Petrol,Manual,Visakhapatnam,140000.0
+Hyundai,Exter,2016,37376.0,Diesel,Automatic,Chandigarh,339000.0
+Mahindra,Scorpio,2023,32472.0,Petrol,Automatic,Madurai,807000.0
+Nissan,GT-R,2020,136841.0,Diesel,Manual,Indore,283000.0
+Audi,Q5,2021,108376.0,Diesel,Automatic,Nagpur,2627000.0
+Maruti Suzuki,Celerio,2015,162541.0,Hybrid,Manual,Mumbai,147000.0
+Maruti Suzuki,Baleno,2019,26323.0,Hybrid,Automatic,Agra,332000.0
+Nissan,Terrano,2013,,Diesel,Automatic,Delhi,143000.0
+Tata,Nexon EV,2015,89085.0,CNG,Manual,Surat,208000.0
+Maruti Suzuki,Baleno,2021,155630.0,Petrol,Automatic,Indore,293000.0
+Mahindra,Marazzo,2021,51950.0,Petrol,Automatic,Nagpur,552000.0
+Tata,Nano,2014,116259.0,Diesel,Manual,Hyderabad,170000.0
+Ford,Aspire,2018,,CNG,Automatic,,383000.0
+Kia,Sonet,2016,133303.0,Diesel,Manual,Chandigarh,290000.0
+Renault,Duster,2016,20762.0,Petrol,Manual,Pune,191000.0
+Mahindra,Thar,2010,68230.0,Diesel,Automatic,Thiruvananthapuram,230000.0
+Mahindra,KUV100,2010,109292.0,Diesel,Automatic,Jaipur,168000.0
+Ford,Figo,2015,166771.0,Electric,Manual,Mumbai,240000.0
+Honda,HR-V,2015,19779.0,CNG,Manual,Chennai,324000.0
+Honda,Jazz,2008,159099.0,Diesel,Manual,Chennai,75000.0
+Kia,Sonet,2009,123920.0,Diesel,Automatic,Vadodara,142000.0
+Audi,A6,2016,143562.0,Diesel,Automatic,Nashik,1460000.0
+Renault,Kiger,2010,,Petrol,Manual,Nagpur,75000.0
+Tata,Nexon,2008,107062.0,CNG,Manual,Nagpur,75000.0
+Mercedes-Benz,A-Class,2020,169244.0,Petrol,Automatic,Thiruvananthapuram,2787000.0
+Tata,Tiago,2016,126070.0,Diesel,Automatic,Nagpur,228000.0
+Renault,Triber,2016,132152.0,Diesel,Manual,Agra,146000.0
+Hyundai,Alcazar,2015,106735.0,Petrol,Manual,Chennai,187000.0
+Hyundai,Grand i10,2022,,CNG,Automatic,Bengaluru,560000.0
+Renault,Triber,2020,37959.0,Diesel,Manual,Pune,363000.0
+BMW,5 Series,2015,30032.0,Electric,Automatic,Jaipur,1374000.0
+Ford,Aspire,2008,142345.0,Diesel,Manual,Surat,75000.0
+Toyota,Hyryder,2022,16539.0,Diesel,Manual,Lucknow,1056000.0
+BMW,X1,2016,104318.0,Diesel,Automatic,Thiruvananthapuram,1349000.0
+Maruti Suzuki,Ignis,2010,62442.0,Diesel,Automatic,Indore,148000.0
+Volkswagen,Tiguan,2014,53113.0,Petrol,Manual,Mysuru,263000.0
+Renault,Triber,2019,,Diesel,Automatic,Bhopal,232000.0
+Kia,Clavis,2020,43931.0,Petrol,Automatic,Bhopal,477000.0
+Tata,Tigor,2020,75248.0,Petrol,Manual,Bengaluru,399000.0
+Tata,Nano,2014,,Electric,Automatic,Agra,217000.0
+Nissan,GT-R,2010,31853.0,Diesel,Manual,Vadodara,161000.0
+Volkswagen,Vento,2011,63453.0,Petrol,Manual,Madurai,150000.0
+Honda,WR-V,2012,56990.0,Hybrid,Automatic,Jaipur,260000.0
+Renault,Kiger,2011,73274.0,Diesel,Manual,Nagpur,118000.0
+Mahindra,KUV100,2019,141225.0,Hybrid,Manual,Kochi,435000.0
+BMW,X7,2013,54112.0,Petrol,Automatic,Delhi,1290000.0
+Renault,Kwid,2018,20187.0,CNG,Manual,Kochi,264000.0
+Mercedes-Benz,GLA,2014,76327.0,Diesel,Automatic,Lucknow,1502000.0
+Toyota,Urban Cruiser,2012,177903.0,Diesel,Automatic,Mysuru,242000.0
+Tata,Safari,2022,74893.0,Diesel,Automatic,Bhopal,531000.0
+Mahindra,Scorpio,2008,146707.0,Petrol,Manual,,75000.0
+Audi,Q7,2011,50591.0,Petrol,Automatic,Nashik,1026000.0
+Hyundai,i20,2014,120577.0,Petrol,Manual,Vadodara,157000.0
+Skoda,Rapid,2020,104862.0,Diesel,Manual,Chandigarh,612000.0
+Ford,Figo,2022,12869.0,Diesel,Manual,Surat,655000.0
+Volkswagen,Virtus,2018,86948.0,Hybrid,Automatic,Mumbai,554000.0
+Renault,Duster,2010,10062.0,Petrol,Automatic,Kolkata,139000.0
+Maruti Suzuki,Vitara Brezza,2020,176545.0,Electric,Automatic,Pune,347000.0
+Maruti Suzuki,Baleno,2010,105025.0,CNG,Automatic,Kolkata,94000.0
+Kia,Seltos,2008,177224.0,Petrol,Automatic,Chandigarh,75000.0
+Tata,Tigor,2011,55227.0,Electric,Automatic,Delhi,240000.0
+Maruti Suzuki,Alto,2012,12065.0,Diesel,Automatic,Thiruvananthapuram,212000.0
+Toyota,Urban Cruiser,2011,96141.0,Petrol,Automatic,Visakhapatnam,223000.0
+Volkswagen,Virtus,2008,85141.0,CNG,Manual,Vadodara,115000.0
+BMW,X3,2020,39523.0,Diesel,Automatic,Ahmedabad,2619000.0
+Volkswagen,Virtus,2017,,Petrol,Manual,Mysuru,283000.0
+Hyundai,i10,2023,133845.0,Diesel,Automatic,Vadodara,705000.0
+Tata,Nexon,2015,146488.0,Diesel,Manual,Thiruvananthapuram,173000.0
+Kia,Sonet,2017,163058.0,CNG,Automatic,Kolkata,287000.0
+Maruti Suzuki,Ignis,2020,120492.0,Diesel,Manual,Kolkata,320000.0
+Honda,HR-V,2017,49999.0,Petrol,Manual,Chandigarh,329000.0
+Skoda,Rapid,2019,144565.0,Petrol,Manual,Bengaluru,452000.0
+Volkswagen,Taigun,2011,137659.0,Electric,Automatic,Chennai,213000.0
+Mahindra,Marazzo,2020,66416.0,Diesel,Automatic,Lucknow,610000.0
+Kia,Carnival,2015,,Petrol,Automatic,Madurai,245000.0
+Renault,Triber,2009,125902.0,CNG,Manual,Indore,75000.0
+Hyundai,Creta,2018,143905.0,Petrol,Manual,Pune,259000.0
+Honda,City,2010,172809.0,Diesel,Automatic,Thiruvananthapuram,110000.0
+Tata,Punch,2011,16345.0,Petrol,Manual,Chennai,162000.0
+Hyundai,Exter,2019,115284.0,CNG,Manual,Vadodara,325000.0
+Nissan,Terrano,2010,30762.0,Diesel,Manual,Madurai,143000.0
+Hyundai,Verna,2011,139330.0,Petrol,Automatic,Lucknow,107000.0
+Honda,Amaze,2010,5055.0,Petrol,Automatic,Lucknow,207000.0
+Tata,Nano,2013,21493.0,Electric,Manual,Patna,232000.0
+Hyundai,Grand i10,2016,103408.0,Petrol,Manual,Mysuru,194000.0
+Maruti Suzuki,Ertiga,2023,5370.0,CNG,Automatic,Hyderabad,602000.0
+Honda,Elevate,2021,69839.0,CNG,Manual,Chennai,475000.0
+Maruti Suzuki,S-Cross,2015,178559.0,Diesel,Automatic,Bengaluru,144000.0
+Nissan,GT-R,2009,106551.0,Diesel,Automatic,Chennai,119000.0
+Ford,Endeavour,2008,20401.0,Diesel,Automatic,Thiruvananthapuram,204000.0
+Renault,Triber,2013,40135.0,Diesel,Manual,Jaipur,183000.0
+Maruti Suzuki,Vitara Brezza,2014,30761.0,Petrol,Manual,Jaipur,155000.0
+Maruti Suzuki,Baleno,2016,106437.0,Diesel,Automatic,Nagpur,209000.0
+Hyundai,Tucson,2019,50771.0,CNG,Manual,Bhopal,343000.0
+Tata,Zest,2017,170542.0,Diesel,Automatic,Kochi,246000.0
+Hyundai,Grand i10,2017,86238.0,Electric,Automatic,Jaipur,389000.0
+Mahindra,BE 6,2013,80603.0,Petrol,Automatic,Chennai,239000.0
+Hyundai,Alcazar,2023,99826.0,Diesel,Manual,Patna,613000.0
+Hyundai,Verna,2020,105474.0,Diesel,Manual,Patna,381000.0
+Tata,Tigor,2013,45477.0,CNG,Automatic,Patna,203000.0
+Maruti Suzuki,Alto,2013,,Diesel,Automatic,Agra,178000.0
+Mercedes-Benz,E-Class,2021,90269.0,Petrol,Automatic,Kolkata,3181000.0
+Maruti Suzuki,Swift,2012,38351.0,CNG,Manual,Bhopal,134000.0
+Mercedes-Benz,A-Class,2009,130074.0,Petrol,Automatic,Indore,761000.0
+Honda,Amaze,2016,101433.0,Diesel,Manual,Lucknow,265000.0
+MG,Gloster,2020,56644.0,Petrol,Manual,Kolkata,691000.0
+BMW,X5,2010,39629.0,Diesel,Automatic,Madurai,847000.0
+Tata,Nexon EV,2013,123104.0,Electric,Manual,Chandigarh,169000.0
+Renault,Kwid,2009,14921.0,Petrol,Manual,Bhopal,88000.0
+Volkswagen,Vento,2015,,Diesel,Manual,Jaipur,365000.0
+Renault,Lodgy,2016,64072.0,Petrol,Manual,Jaipur,180000.0
+Maruti Suzuki,Vitara Brezza,2019,20916.0,Petrol,Manual,Patna,287000.0
+BMW,5 Series,2011,101494.0,Diesel,Automatic,Nagpur,917000.0
+Maruti Suzuki,Baleno,2021,98464.0,CNG,Automatic,Chandigarh,400000.0
+Volkswagen,Polo,2011,151320.0,CNG,Manual,Nagpur,113000.0
+Audi,Q3,2011,122026.0,Petrol,Automatic,Thiruvananthapuram,893000.0
+BMW,7 Series,2022,106291.0,Petrol,Automatic,Bhopal,2967000.0
+Honda,CR-V,2020,106448.0,Diesel,Automatic,Bengaluru,521000.0
+Tata,Altroz,2019,139418.0,Electric,Manual,Vadodara,323000.0
+Volkswagen,Vento,2021,161629.0,CNG,Automatic,Surat,574000.0
+Maruti Suzuki,Swift,2008,146463.0,Diesel,Automatic,Surat,75000.0
+Hyundai,Exter,2011,75658.0,CNG,Automatic,Coimbatore,167000.0
+Hyundai,i20,2010,61565.0,Hybrid,Automatic,Chennai,220000.0
+Mahindra,Marazzo,2021,119476.0,Diesel,Manual,Indore,567000.0
+Maruti Suzuki,Celerio,2016,153395.0,Petrol,Manual,Madurai,107000.0
+Maruti Suzuki,Dzire,2009,112157.0,Diesel,Manual,Visakhapatnam,75000.0
+Mahindra,XUV300,2014,17120.0,Petrol,Manual,Ahmedabad,319000.0
+Hyundai,Venue,2010,26605.0,Electric,Automatic,Mysuru,256000.0
+BMW,3 Series,2014,67784.0,Petrol,Automatic,Agra,1212000.0
+Tata,Safari,2022,85758.0,CNG,Manual,Coimbatore,445000.0
+Maruti Suzuki,S-Cross,2009,94110.0,Petrol,Manual,Nashik,75000.0
+Maruti Suzuki,Alto,2008,139693.0,CNG,Automatic,Bengaluru,75000.0
+Honda,CR-V,2022,133938.0,Hybrid,Manual,Coimbatore,545000.0
+Toyota,Fortuner,2011,107547.0,Diesel,Automatic,Jaipur,290000.0
+Audi,Q7,2022,134560.0,Diesel,Automatic,Coimbatore,3021000.0
+Mercedes-Benz,GLA,2016,130555.0,Diesel,Automatic,Patna,1700000.0
+MG,Hector,2010,160794.0,Petrol,Manual,Nashik,110000.0
+Mahindra,Scorpio,2017,151776.0,Petrol,Manual,Bhopal,276000.0
+Toyota,Rumion,2014,164815.0,Petrol,Automatic,Mumbai,310000.0
+Maruti Suzuki,Ertiga,2011,5909.0,Diesel,Manual,Thiruvananthapuram,174000.0
+Toyota,Innova Crysta,2017,66264.0,Petrol,Automatic,Pune,520000.0
+Mahindra,Thar,2015,174708.0,Diesel,Manual,Vadodara,211000.0
+Audi,A4,2011,102919.0,Petrol,Automatic,Chennai,1006000.0
+MG,ZS EV,2022,173678.0,Hybrid,Manual,Patna,834000.0
+Audi,Q8,2011,157606.0,Petrol,Automatic,Pune,1014000.0
+Mahindra,XUV300,2014,92793.0,Petrol,Manual,Madurai,238000.0
+Skoda,Rapid,2014,34545.0,Electric,Manual,Nashik,375000.0
+Nissan,Kicks,2017,6245.0,Petrol,Manual,Chennai,277000.0
+Mercedes-Benz,GLA,2009,175821.0,Diesel,Manual,Pune,887000.0
+Hyundai,Alcazar,2016,12436.0,Diesel,Manual,Delhi,362000.0
+Maruti Suzuki,Ignis,2010,131839.0,Diesel,Manual,Kolkata,75000.0
+Toyota,Urban Cruiser,2022,48988.0,CNG,Automatic,Mysuru,952000.0
+Tata,Punch,2011,159468.0,Electric,Manual,Visakhapatnam,111000.0
+Renault,Kwid,2023,113154.0,CNG,Manual,Thiruvananthapuram,438000.0
+Hyundai,Verna,2010,5148.0,Petrol,Automatic,Chandigarh,200000.0
+Mahindra,Bolero,2017,14795.0,Petrol,Manual,Coimbatore,392000.0
+Mahindra,Thar,2022,16009.0,Petrol,Manual,Agra,766000.0
+Maruti Suzuki,Baleno,2013,92228.0,CNG,Manual,Bhopal,105000.0
+Volkswagen,Vento,2010,66358.0,Diesel,Manual,Pune,208000.0
+Hyundai,Alcazar,2022,92238.0,Petrol,Automatic,Chandigarh,582000.0
+Maruti Suzuki,Celerio,2013,87600.0,Petrol,Manual,Bengaluru,100000.0
+Maruti Suzuki,Ignis,2022,115189.0,Petrol,Manual,Surat,421000.0
+Audi,A4,2017,144011.0,Electric,Automatic,Patna,1590000.0
+Mahindra,BE 6,2016,155714.0,Diesel,Automatic,,316000.0
+Mahindra,Scorpio-N,2021,20167.0,Petrol,Manual,Bhopal,563000.0
+Maruti Suzuki,Ertiga,2022,140374.0,CNG,Automatic,Chennai,479000.0
+Hyundai,Venue,2018,137669.0,Petrol,Manual,Patna,260000.0
+Mahindra,KUV100,2008,140797.0,Petrol,Automatic,Kolkata,77000.0
+Hyundai,Creta,2011,95751.0,CNG,Manual,Indore,110000.0
+Maruti Suzuki,S-Cross,2023,71249.0,Diesel,Manual,Kochi,600000.0
+Audi,A4,2013,179104.0,Petrol,Automatic,Surat,1057000.0
+Kia,Seltos,2023,5432.0,Diesel,Manual,,917000.0
+Kia,Seltos,2016,70792.0,Hybrid,Manual,Lucknow,324000.0
+Tata,Harrier,2016,39743.0,Diesel,Manual,Patna,282000.0
+Maruti Suzuki,Alto,2009,149938.0,Diesel,Manual,Agra,75000.0
+Mahindra,Scorpio,2023,,Petrol,Automatic,Nashik,881000.0
+Honda,Amaze,2008,16351.0,Petrol,Manual,Jaipur,125000.0
+Renault,Kiger,2018,148573.0,Diesel,Manual,Lucknow,173000.0
+Honda,City,2018,148074.0,Petrol,Automatic,Thiruvananthapuram,324000.0
+BMW,X3,2014,,Diesel,Automatic,Bhopal,1163000.0
+Mahindra,Thar,2016,6509.0,Diesel,Automatic,Mysuru,433000.0
+Toyota,Glanza,2011,6359.0,Hybrid,Manual,Bhopal,322000.0
+Maruti Suzuki,S-Cross,2013,,Petrol,Automatic,Vadodara,173000.0
+Hyundai,Exter,2013,149980.0,Diesel,Manual,Jaipur,153000.0
+Toyota,Urban Cruiser,2015,43314.0,Petrol,Manual,Lucknow,357000.0
+Tata,Safari,2014,171866.0,Diesel,Automatic,Surat,167000.0
+Honda,Amaze,2018,58024.0,Hybrid,Manual,Nagpur,382000.0
+Toyota,Camry,2023,79877.0,Diesel,Manual,Nagpur,1007000.0
+Maruti Suzuki,S-Cross,2013,14834.0,Petrol,Automatic,Patna,171000.0
+Mahindra,XUV300,2018,79723.0,Diesel,Manual,Bengaluru,421000.0
+Maruti Suzuki,Alto,2014,,Diesel,Manual,,164000.0
+Ford,Figo,2020,150707.0,Diesel,Manual,Lucknow,352000.0
+Toyota,Urban Cruiser,2010,178748.0,Diesel,Automatic,Bengaluru,177000.0
+Nissan,Terrano,2009,7176.0,Petrol,Manual,Delhi,131000.0
+Ford,Figo,2012,142682.0,Petrol,Manual,Agra,83000.0
+Maruti Suzuki,Baleno,2018,56616.0,Diesel,Automatic,Mysuru,328000.0
+Maruti Suzuki,Wagon R,2018,178790.0,CNG,Manual,Thiruvananthapuram,171000.0
+Kia,Carens,2022,55934.0,Petrol,Manual,Delhi,656000.0
+Mahindra,Scorpio,2016,110338.0,Electric,Automatic,,415000.0
+MG,Astor,2013,162088.0,Electric,Manual,Chennai,302000.0
+Kia,Clavis,2008,159316.0,Diesel,Manual,Visakhapatnam,75000.0
+Mahindra,XUV700,2011,9001.0,Diesel,Manual,Patna,232000.0
+Toyota,Innova Crysta,2015,28671.0,CNG,Automatic,Delhi,525000.0
+Renault,Duster,2009,88551.0,Diesel,Manual,Vadodara,79000.0
+Mercedes-Benz,GLA,2011,17419.0,Hybrid,Automatic,Mumbai,1335000.0
+Hyundai,i20,2011,67502.0,CNG,Automatic,Mysuru,164000.0
+Hyundai,Alcazar,2015,22790.0,Diesel,Manual,,292000.0
+Volkswagen,Polo,2010,107395.0,Diesel,Automatic,Chandigarh,206000.0
+Mercedes-Benz,A-Class,2010,30825.0,Petrol,Automatic,Chennai,1022000.0
+Hyundai,Tucson,2010,151222.0,Diesel,Automatic,Mysuru,117000.0
+Skoda,Kushaq,2015,81772.0,Petrol,Automatic,Jaipur,352000.0
+Mahindra,TUV300,2017,137828.0,Diesel,Manual,Kolkata,380000.0
+Honda,HR-V,2010,,CNG,Manual,Bengaluru,79000.0
+Toyota,Glanza,2020,58251.0,Diesel,Automatic,Mysuru,658000.0
+Toyota,Rumion,2008,38822.0,Petrol,Manual,Nashik,180000.0
+Hyundai,Venue,2009,16219.0,Petrol,Automatic,Vadodara,149000.0
+Maruti Suzuki,Alto,2008,118135.0,Petrol,Manual,Chandigarh,75000.0
+Kia,Seltos,2020,128911.0,Diesel,Manual,Bhopal,397000.0
+Hyundai,Alcazar,2012,61911.0,Hybrid,Automatic,Kochi,252000.0
+Tata,Zest,2016,35020.0,CNG,Manual,Nashik,261000.0
+BMW,5 Series,2020,120640.0,Petrol,Automatic,Pune,2268000.0
+Hyundai,Tucson,2022,114935.0,CNG,Manual,Agra,473000.0
+Toyota,Urban Cruiser,2008,49772.0,Petrol,Automatic,Agra,173000.0
+Renault,Kwid,2016,90205.0,Petrol,Manual,Kochi,146000.0
+Maruti Suzuki,Alto,2020,55192.0,Petrol,Automatic,Vadodara,359000.0
+Maruti Suzuki,Baleno,2020,108356.0,Diesel,Automatic,Nashik,374000.0
+Maruti Suzuki,Ertiga,2023,,Diesel,Manual,Mysuru,551000.0
+Tata,Harrier,2023,111359.0,Petrol,Manual,Kochi,617000.0
+Volkswagen,Polo,2019,76939.0,Diesel,Manual,Thiruvananthapuram,492000.0
+Maruti Suzuki,Celerio,2022,11212.0,Petrol,Automatic,Patna,433000.0
+Renault,Triber,2023,15532.0,Diesel,Manual,Indore,531000.0
+Audi,A6,2015,141611.0,Diesel,Automatic,Lucknow,1328000.0
+Maruti Suzuki,Dzire,2010,131406.0,Diesel,Manual,Bengaluru,75000.0
+Volkswagen,Taigun,2018,134851.0,Diesel,Automatic,Kolkata,455000.0
+Maruti Suzuki,Dzire,2011,91158.0,Diesel,Manual,Chennai,115000.0
+Tata,Tiago,2020,177704.0,Electric,Automatic,Hyderabad,392000.0
+Maruti Suzuki,Alto,2010,42763.0,Petrol,Manual,Chandigarh,89000.0
+Mahindra,KUV100,2017,134188.0,Petrol,Automatic,,329000.0
+Audi,A6,2019,172207.0,Diesel,Automatic,Mysuru,1991000.0
+Mahindra,Scorpio,2014,125938.0,Petrol,Automatic,Ahmedabad,234000.0
+Tata,Punch,2012,24924.0,CNG,Manual,Chandigarh,183000.0
+Maruti Suzuki,S-Cross,2022,102911.0,Diesel,Automatic,Chandigarh,448000.0
+Volkswagen,Vento,2017,83784.0,Petrol,Automatic,Bengaluru,373000.0
+Mahindra,Scorpio,2017,104644.0,Petrol,Automatic,Nagpur,381000.0
+Hyundai,Exter,2020,100018.0,Hybrid,Manual,Agra,435000.0
+Ford,Freestyle,2022,25566.0,Diesel,Manual,Mysuru,599000.0
+Tata,Altroz,2017,26604.0,Electric,Manual,Pune,405000.0
+Toyota,Urban Cruiser,2016,122419.0,Electric,Manual,Indore,427000.0
+BMW,X5,2012,22152.0,Petrol,Automatic,Chandigarh,1045000.0
+Mercedes-Benz,C-Class,2010,111565.0,Petrol,Automatic,Kolkata,906000.0
+Maruti Suzuki,Celerio,2012,98608.0,Petrol,Manual,Lucknow,75000.0
+Renault,Triber,2019,157418.0,Petrol,Automatic,Agra,199000.0
+Mahindra,XUV300,2018,68355.0,Electric,Automatic,Mumbai,568000.0
+Tata,Nexon,2009,177905.0,Diesel,Automatic,Mysuru,75000.0
+Tata,Nano,2011,111520.0,Petrol,Manual,Bhopal,75000.0
+Nissan,Terrano,2022,148360.0,Diesel,Automatic,Delhi,494000.0
+Ford,Figo,2017,59796.0,Petrol,Automatic,Delhi,371000.0
+Hyundai,Venue,2023,33460.0,Petrol,Automatic,Bengaluru,761000.0
+MG,Astor,2018,165449.0,Diesel,Manual,Lucknow,408000.0
+Hyundai,Aura,2022,50647.0,Petrol,Automatic,Lucknow,580000.0
+Audi,A6,2009,19481.0,Diesel,Manual,Bengaluru,942000.0
+Maruti Suzuki,Ignis,2015,91928.0,CNG,Manual,Mumbai,170000.0
+Hyundai,i10,2011,155405.0,Diesel,Manual,Kolkata,97000.0
+Honda,CR-V,2013,7978.0,Petrol,Automatic,Bhopal,251000.0
+Honda,City,2016,127778.0,Petrol,Automatic,Nashik,248000.0
+Nissan,Kicks,2016,6995.0,Petrol,Manual,Indore,232000.0
+Skoda,Slavia,2022,78643.0,Hybrid,Manual,Chennai,896000.0
+Tata,Nexon EV,2013,89106.0,Diesel,Automatic,Delhi,219000.0
+Volkswagen,Vento,2014,97508.0,Petrol,Manual,Visakhapatnam,237000.0
+Maruti Suzuki,Ertiga,2010,103384.0,Diesel,Manual,Bengaluru,90000.0
+Maruti Suzuki,Alto,2021,150763.0,Petrol,Automatic,Hyderabad,300000.0
+Mahindra,Thar,2022,112461.0,Diesel,Manual,Indore,706000.0
+BMW,3 Series,2008,,Petrol,Automatic,,709000.0
+Mercedes-Benz,A-Class,2009,,Petrol,Automatic,Chandigarh,796000.0
+Nissan,Terrano,2023,163145.0,Petrol,Manual,Pune,550000.0
+Tata,Tiago,2014,75467.0,Petrol,Manual,Coimbatore,141000.0
+Mahindra,BE 6,2012,165477.0,Petrol,Manual,Chandigarh,102000.0
+BMW,3 Series,2016,102780.0,Diesel,Automatic,Jaipur,1422000.0
+Hyundai,Exter,2023,56667.0,Petrol,Automatic,Lucknow,693000.0
+Toyota,Rumion,2016,167717.0,Electric,Automatic,Mysuru,445000.0
+Audi,Q3,2023,129338.0,Petrol,Automatic,Bengaluru,4530000.0
+Tata,Nexon,2017,107391.0,Diesel,Manual,Agra,257000.0
+Maruti Suzuki,Baleno,2016,19925.0,CNG,Manual,Bengaluru,256000.0
+Mahindra,Scorpio-N,2009,179981.0,Diesel,Automatic,Mysuru,105000.0
+Ford,Aspire,2017,71920.0,Diesel,Manual,Visakhapatnam,280000.0
+Skoda,Kodiaq,2018,103303.0,Diesel,Manual,Coimbatore,413000.0
+Skoda,Kodiaq,2010,87001.0,CNG,Manual,Vadodara,180000.0
+Audi,A6,2009,135546.0,Petrol,Automatic,Chennai,692000.0
+Nissan,Terrano,2013,21978.0,Diesel,Automatic,Agra,237000.0
+Skoda,Superb,2013,141327.0,Diesel,Manual,Bengaluru,253000.0
+Maruti Suzuki,Alto,2021,89730.0,Hybrid,Manual,Thiruvananthapuram,369000.0
+Tata,Nexon,2011,148190.0,Petrol,Automatic,Mumbai,75000.0
+Tata,Nano,2013,140009.0,Diesel,Automatic,Indore,169000.0
+Tata,Nano,2009,91984.0,Diesel,Manual,Bhopal,90000.0
+Ford,Aspire,2013,23325.0,Diesel,Automatic,Surat,304000.0
+Kia,Carens,2010,137915.0,Petrol,Manual,Lucknow,75000.0
+MG,ZS EV,2019,108235.0,Hybrid,Manual,Pune,553000.0
+Toyota,Fortuner,2021,67457.0,Diesel,Manual,Bhopal,752000.0
+Tata,Harrier,2014,76240.0,Petrol,Manual,Chandigarh,153000.0
+Toyota,Glanza,2014,150512.0,Petrol,Manual,Bengaluru,257000.0
+Mercedes-Benz,A-Class,2011,123066.0,Diesel,Automatic,Mumbai,1268000.0
+Tata,Punch,2012,134466.0,Diesel,Automatic,,150000.0
+Nissan,Magnite,2017,27076.0,Petrol,Automatic,Chandigarh,310000.0
+Maruti Suzuki,Celerio,2018,59078.0,Petrol,Manual,Indore,253000.0
+Maruti Suzuki,Celerio,2010,163387.0,Diesel,Manual,Delhi,75000.0
+Skoda,Slavia,2010,39017.0,Diesel,Manual,Agra,208000.0
+Tata,Altroz,2022,69829.0,Hybrid,Automatic,Delhi,640000.0
+Hyundai,Verna,2014,139011.0,Petrol,Manual,Agra,134000.0
+Maruti Suzuki,Ignis,2022,62014.0,Petrol,Manual,Agra,398000.0
+Audi,A4,2020,179012.0,Petrol,Automatic,Lucknow,2510000.0
+Maruti Suzuki,S-Cross,2008,130813.0,Diesel,Automatic,Bhopal,75000.0
+Honda,Elevate,2018,88108.0,Petrol,Automatic,Surat,356000.0
+Mercedes-Benz,C-Class,2009,6894.0,Electric,Automatic,Lucknow,1061000.0
+Nissan,GT-R,2008,87643.0,Diesel,Automatic,Bhopal,114000.0
+BMW,X5,2013,128425.0,Petrol,Automatic,Pune,1010000.0
+Honda,Jazz,2018,164829.0,Petrol,Manual,Kolkata,271000.0
+Tata,Tigor,2018,176076.0,Petrol,Manual,Bengaluru,197000.0
+Toyota,Fortuner,2020,67781.0,Diesel,Manual,Mysuru,708000.0
+Maruti Suzuki,Dzire,2011,78686.0,Petrol,Manual,Kochi,85000.0
+Maruti Suzuki,Swift,2015,96782.0,Petrol,Manual,Agra,128000.0
+Mahindra,Thar,2022,173521.0,Diesel,Manual,Pune,729000.0
+Maruti Suzuki,S-Cross,2021,19026.0,Petrol,Automatic,Pune,450000.0
+Maruti Suzuki,Celerio,2022,73232.0,Petrol,Manual,,464000.0
+Nissan,Terrano,2013,120313.0,CNG,Manual,Chandigarh,99000.0
+Maruti Suzuki,Wagon R,2017,22939.0,Diesel,Manual,Kochi,288000.0
+MG,ZS EV,2010,78596.0,CNG,Manual,Ahmedabad,176000.0
+Mahindra,KUV100,2022,16268.0,Diesel,Automatic,Coimbatore,883000.0
+Volkswagen,Taigun,2010,29918.0,Hybrid,Automatic,Lucknow,272000.0
+Mercedes-Benz,GLE,2014,33546.0,Petrol,Automatic,Nashik,1351000.0
+Maruti Suzuki,Ignis,2021,133279.0,Diesel,Automatic,Ahmedabad,354000.0
+Toyota,Hyryder,2019,,Electric,Manual,Bengaluru,621000.0
+Mahindra,XUV300,2020,56369.0,Petrol,Manual,Kochi,491000.0
+Tata,Tigor,2016,179297.0,Petrol,Manual,Madurai,111000.0
+Maruti Suzuki,Swift,2022,28086.0,Petrol,Manual,Kolkata,483000.0
+MG,Astor,2011,99024.0,Diesel,Manual,Lucknow,208000.0
+Hyundai,Tucson,2020,161218.0,Hybrid,Automatic,Agra,387000.0
+Maruti Suzuki,Wagon R,2012,29741.0,Diesel,Automatic,Jaipur,190000.0
+Maruti Suzuki,Alto,2022,,Diesel,Automatic,Agra,390000.0
+Maruti Suzuki,Celerio,2010,89390.0,Petrol,Manual,Ahmedabad,75000.0
+Maruti Suzuki,Swift,2021,6950.0,Hybrid,Manual,Mysuru,440000.0
+Maruti Suzuki,Ertiga,2020,143117.0,Hybrid,Automatic,Vadodara,346000.0
+Renault,Kiger,2020,159519.0,Hybrid,Manual,Bhopal,268000.0
+Honda,Amaze,2021,69230.0,CNG,Manual,Visakhapatnam,450000.0
+Maruti Suzuki,Swift,2011,7347.0,Diesel,Automatic,Indore,221000.0
+Nissan,GT-R,2023,145138.0,Diesel,Manual,Bhopal,522000.0
+Toyota,Fortuner,2022,92493.0,Petrol,Automatic,Bengaluru,883000.0
+Nissan,Magnite,2022,80783.0,CNG,Automatic,Agra,457000.0
+Mahindra,Bolero,2022,164950.0,Petrol,Manual,Thiruvananthapuram,584000.0
+Honda,City,2021,149525.0,Petrol,Manual,Ahmedabad,413000.0
+Nissan,Magnite,2022,143482.0,Electric,Automatic,Nashik,531000.0
+Hyundai,Exter,2008,179735.0,Diesel,Automatic,Ahmedabad,75000.0
+Kia,Clavis,2018,56444.0,Diesel,Manual,Thiruvananthapuram,387000.0
+Maruti Suzuki,Swift,2019,,Diesel,Manual,Bhopal,317000.0
+Renault,Triber,2013,35048.0,Petrol,Manual,Thiruvananthapuram,129000.0
+Maruti Suzuki,Celerio,2022,153131.0,Petrol,Manual,Surat,379000.0
+Maruti Suzuki,S-Cross,2019,7419.0,CNG,Automatic,Ahmedabad,409000.0
+Hyundai,Creta,2011,142559.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Kia,Clavis,2023,8017.0,Petrol,Automatic,,750000.0
+Honda,Elevate,2015,139268.0,Petrol,Automatic,Patna,208000.0
+Renault,Lodgy,2019,,Diesel,Manual,Agra,295000.0
+Maruti Suzuki,Ertiga,2012,67085.0,Diesel,Manual,Pune,145000.0
+Skoda,Slavia,2015,51104.0,Petrol,Manual,Pune,330000.0
+Honda,Amaze,2022,36323.0,CNG,Manual,Nagpur,673000.0
+Honda,CR-V,2013,8869.0,Diesel,Manual,Vadodara,265000.0
+Skoda,Kodiaq,2014,174180.0,Hybrid,Automatic,Coimbatore,261000.0
+Maruti Suzuki,S-Cross,2019,110935.0,Petrol,Manual,,217000.0
+Toyota,Urban Cruiser,2022,80720.0,Diesel,Automatic,Thiruvananthapuram,916000.0
+Maruti Suzuki,Alto,2012,32268.0,Petrol,Automatic,Madurai,158000.0
+Maruti Suzuki,Baleno,2021,176714.0,Petrol,Automatic,Kochi,277000.0
+Tata,Tiago,2019,70049.0,Electric,Automatic,Kochi,410000.0
+Mahindra,Marazzo,2014,163497.0,Diesel,Manual,Jaipur,202000.0
+Maruti Suzuki,Vitara Brezza,2011,37599.0,Diesel,Manual,Surat,150000.0
+Tata,Punch,2008,59766.0,Electric,Automatic,Thiruvananthapuram,167000.0
+Mahindra,KUV100,2022,9791.0,Petrol,Manual,Agra,688000.0
+Mahindra,XUV700,2017,95045.0,Hybrid,Automatic,Nagpur,376000.0
+Maruti Suzuki,Wagon R,2020,,Diesel,Automatic,Madurai,296000.0
+MG,Comet EV,2016,134851.0,Diesel,Manual,Pune,366000.0
+Nissan,Kicks,2023,41845.0,CNG,Automatic,Delhi,683000.0
+Honda,HR-V,2017,46722.0,Diesel,Manual,,339000.0
+Kia,Sonet,2015,96951.0,Diesel,Manual,Pune,285000.0
+Volkswagen,Vento,2019,165811.0,Petrol,Manual,Nagpur,364000.0
+Nissan,Kicks,2023,74385.0,Diesel,Automatic,Surat,575000.0
+Nissan,Terrano,2015,101205.0,Petrol,Manual,Lucknow,148000.0
+Maruti Suzuki,Dzire,2019,45985.0,Diesel,Manual,Lucknow,291000.0
+Maruti Suzuki,S-Cross,2010,147491.0,Diesel,Manual,Patna,75000.0
+Skoda,Superb,2023,71446.0,Petrol,Automatic,Patna,882000.0
+Maruti Suzuki,Wagon R,2014,44713.0,Diesel,Automatic,Chennai,229000.0
+Maruti Suzuki,S-Cross,2013,133331.0,Diesel,Manual,Delhi,116000.0
+Skoda,Rapid,2013,168947.0,Electric,Automatic,Hyderabad,299000.0
+Hyundai,Tucson,2009,179443.0,Diesel,Manual,Mumbai,75000.0
+Ford,EcoSport,2019,169348.0,Electric,Automatic,Hyderabad,431000.0
+Renault,Duster,2008,162981.0,CNG,Automatic,Coimbatore,75000.0
+Hyundai,Aura,2019,17300.0,CNG,Manual,Ahmedabad,473000.0
+Hyundai,Creta,2016,128916.0,Petrol,Manual,Thiruvananthapuram,188000.0
+Hyundai,Verna,2019,175815.0,Petrol,Manual,Agra,243000.0
+Maruti Suzuki,Baleno,2019,50028.0,Diesel,Automatic,Mysuru,339000.0
+Hyundai,Venue,2015,161629.0,Diesel,Manual,Bhopal,188000.0
+Hyundai,Grand i10,2017,142877.0,Diesel,Manual,Thiruvananthapuram,253000.0
+Maruti Suzuki,Wagon R,2022,11630.0,Petrol,Manual,Mysuru,478000.0
+Tata,Tigor,2016,20021.0,Electric,Manual,Ahmedabad,362000.0
+Tata,Tigor,2020,165786.0,Diesel,Manual,Indore,324000.0
+Maruti Suzuki,S-Cross,2012,,Diesel,Automatic,Patna,133000.0
+Tata,Nexon EV,2009,127323.0,Diesel,Manual,Indore,75000.0
+Kia,Clavis,2019,54713.0,Diesel,Automatic,Mysuru,471000.0
+Volkswagen,Vento,2019,33460.0,Petrol,Automatic,Pune,522000.0
+Toyota,Urban Cruiser,2011,8060.0,Petrol,Automatic,Indore,289000.0
+Maruti Suzuki,Vitara Brezza,2013,19551.0,Diesel,Manual,Ahmedabad,197000.0
+Tata,Punch,2015,125288.0,Petrol,Manual,Thiruvananthapuram,146000.0
+Kia,Carens,2014,42823.0,Petrol,Automatic,Nashik,284000.0
+Tata,Harrier,2011,21508.0,Petrol,Manual,Agra,127000.0
+Kia,Clavis,2016,114599.0,Petrol,Manual,Thiruvananthapuram,241000.0
+Maruti Suzuki,Celerio,2019,135509.0,Hybrid,Manual,Nagpur,263000.0
+Maruti Suzuki,Ertiga,2018,110209.0,Diesel,Automatic,Ahmedabad,297000.0
+MG,Astor,2019,145668.0,Diesel,Automatic,Nashik,519000.0
+Maruti Suzuki,Ertiga,2018,75202.0,Petrol,Manual,Madurai,219000.0
+Hyundai,i20,2020,35552.0,Electric,Manual,Chennai,520000.0
+Maruti Suzuki,Vitara Brezza,2019,30816.0,Petrol,Manual,Indore,284000.0
+Maruti Suzuki,Celerio,2023,168819.0,Diesel,Manual,Pune,460000.0
+Mercedes-Benz,A-Class,2014,144192.0,Electric,Automatic,Mumbai,1707000.0
+Honda,Jazz,2021,16805.0,Petrol,Manual,Ahmedabad,533000.0
+Hyundai,Exter,2021,100365.0,Petrol,Automatic,Lucknow,427000.0
+Audi,Q5,2008,47923.0,Electric,Automatic,Bhopal,795000.0
+Kia,Carnival,2008,38529.0,Diesel,Automatic,Nashik,180000.0
+Maruti Suzuki,Alto,2014,11021.0,Diesel,Automatic,Kolkata,241000.0
+Nissan,GT-R,2008,69033.0,Diesel,Manual,Coimbatore,99000.0
+BMW,X5,2014,145466.0,Electric,Automatic,Mysuru,1206000.0
+Hyundai,Alcazar,2015,161837.0,CNG,Manual,Hyderabad,174000.0
+Hyundai,Aura,2014,46723.0,Diesel,Manual,Indore,218000.0
+Kia,Carens,2008,60030.0,Diesel,Manual,Bhopal,122000.0
+Honda,City,2013,165275.0,Diesel,Manual,Chennai,154000.0
+Toyota,Urban Cruiser,2020,76880.0,Diesel,Manual,Agra,679000.0
+Tata,Safari,2019,8679.0,Diesel,Manual,Kochi,419000.0
+Toyota,Urban Cruiser,2014,19235.0,Petrol,Automatic,,409000.0
+Tata,Tiago,2017,100711.0,Petrol,Manual,Hyderabad,239000.0
+Ford,EcoSport,2023,54648.0,Diesel,Manual,Agra,717000.0
+Hyundai,i20,2016,98778.0,Electric,Manual,Chennai,334000.0
+Honda,Elevate,2021,36126.0,Petrol,Automatic,Lucknow,537000.0
+Tata,Zest,2018,5056.0,Diesel,Manual,Mumbai,439000.0
+Mahindra,XUV700,2011,25505.0,Diesel,Manual,Mysuru,233000.0
+Tata,Punch,2008,112157.0,Diesel,Automatic,Surat,94000.0
+Mahindra,XUV700,2009,54323.0,Petrol,Manual,Jaipur,136000.0
+Mercedes-Benz,E-Class,2015,71697.0,Diesel,Manual,Bhopal,1529000.0
+Honda,City,2012,104173.0,Petrol,Manual,Nashik,135000.0
+Ford,Aspire,2023,165230.0,Petrol,Manual,Kolkata,568000.0
+Maruti Suzuki,Baleno,2008,141666.0,Petrol,Automatic,Hyderabad,75000.0
+Renault,Duster,2014,,Petrol,Manual,Chennai,141000.0
+Tata,Nexon,2022,38593.0,Petrol,Manual,Surat,570000.0
+Hyundai,Tucson,2015,179737.0,Diesel,Automatic,Thiruvananthapuram,201000.0
+Nissan,GT-R,2016,32898.0,Diesel,Automatic,Nashik,297000.0
+Maruti Suzuki,Ertiga,2017,64030.0,Petrol,Automatic,Kolkata,266000.0
+Mahindra,TUV300,2020,5246.0,Diesel,Manual,Kochi,603000.0
+Tata,Nexon EV,2021,140467.0,Diesel,Automatic,Chandigarh,403000.0
+Tata,Nexon,2014,123943.0,Electric,Automatic,Chennai,248000.0
+Renault,Duster,2008,113611.0,Diesel,Automatic,Hyderabad,78000.0
+Honda,Jazz,2017,112761.0,Diesel,Automatic,Bhopal,321000.0
+Hyundai,Tucson,2017,149535.0,Petrol,Manual,Kolkata,218000.0
+Mahindra,XUV700,2014,60152.0,Diesel,Manual,Lucknow,287000.0
+Maruti Suzuki,S-Cross,2022,136332.0,Diesel,Manual,Agra,425000.0
+Toyota,Glanza,2021,143279.0,Hybrid,Automatic,Patna,776000.0
+Maruti Suzuki,Swift,2020,117099.0,Diesel,Manual,Pune,336000.0
+Toyota,Urban Cruiser,2010,131372.0,Diesel,Automatic,Indore,193000.0
+Mahindra,TUV300,2013,38719.0,Diesel,Automatic,Mumbai,321000.0
+Tata,Nexon,2016,142727.0,Diesel,Automatic,Indore,239000.0
+Mahindra,KUV100,2018,66687.0,Diesel,Manual,Coimbatore,437000.0
+Mahindra,Marazzo,2011,119679.0,Diesel,Manual,Bhopal,146000.0
+Renault,Kiger,2010,51539.0,Electric,Automatic,Mysuru,169000.0
+Mahindra,KUV100,2015,34986.0,Petrol,Automatic,Chandigarh,354000.0
+Kia,EV6,2008,15956.0,CNG,Manual,Vadodara,151000.0
+Kia,EV6,2018,6832.0,Diesel,Manual,Agra,465000.0
+Mahindra,BE 6,2015,43311.0,Diesel,Manual,Kolkata,321000.0
+Mahindra,XUV700,2020,121770.0,Diesel,Manual,Indore,534000.0
+Mahindra,XUV300,2012,102805.0,CNG,Manual,Agra,180000.0
+Nissan,Magnite,2022,13733.0,Diesel,Manual,Chandigarh,605000.0
+Hyundai,Grand i10,2014,147350.0,Petrol,Manual,Delhi,145000.0
+Skoda,Slavia,2012,94407.0,Petrol,Automatic,Nagpur,230000.0
+Hyundai,Tucson,2015,7179.0,Diesel,Manual,Bengaluru,359000.0
+Nissan,GT-R,2013,21740.0,CNG,Automatic,Bhopal,228000.0
+Toyota,Urban Cruiser,2019,52671.0,Diesel,Automatic,Lucknow,730000.0
+Mahindra,Scorpio,2012,157398.0,Electric,Automatic,Mysuru,239000.0
+Mercedes-Benz,GLE,2008,167842.0,Petrol,Automatic,Ahmedabad,752000.0
+Kia,Clavis,2008,113806.0,Petrol,Manual,Madurai,75000.0
+Kia,Sonet,2011,79420.0,CNG,Manual,Madurai,156000.0
+Renault,Triber,2018,139997.0,Diesel,Manual,Bhopal,179000.0
+Mercedes-Benz,S-Class,2010,76942.0,Diesel,Automatic,Kochi,1050000.0
+Volkswagen,Taigun,2018,33287.0,Petrol,Automatic,Agra,415000.0
+Honda,Elevate,2021,146879.0,Diesel,Manual,Agra,420000.0
+Honda,City,2016,63548.0,CNG,Manual,Mysuru,273000.0
+Nissan,Magnite,2017,178620.0,CNG,Manual,Jaipur,170000.0
+Renault,Kiger,2014,37596.0,Petrol,Manual,Vadodara,155000.0
+Skoda,Slavia,2023,33767.0,Diesel,Automatic,Bhopal,918000.0
+Skoda,Octavia,2019,32690.0,Petrol,Automatic,Chandigarh,547000.0
+Maruti Suzuki,Ignis,2014,103112.0,Diesel,Automatic,Pune,207000.0
+Hyundai,Aura,2009,51022.0,Electric,Automatic,Thiruvananthapuram,204000.0
+Renault,Kwid,2021,160546.0,Diesel,Manual,Mysuru,248000.0
+Renault,Kiger,2010,80675.0,Petrol,Manual,Patna,75000.0
+Hyundai,Grand i10,2012,56030.0,Petrol,Automatic,Kolkata,176000.0
+Maruti Suzuki,Ertiga,2020,117175.0,Diesel,Manual,Surat,308000.0
+Kia,Carens,2015,52046.0,Diesel,Manual,Mumbai,356000.0
+Skoda,Superb,2012,143907.0,Diesel,Automatic,Bhopal,231000.0
+Hyundai,i10,2016,36440.0,Petrol,Automatic,Bhopal,281000.0
+Maruti Suzuki,Vitara Brezza,2009,126677.0,Petrol,Manual,,75000.0
+Audi,A6,2009,60476.0,Diesel,Automatic,Nagpur,829000.0
+Maruti Suzuki,Celerio,2019,164996.0,Petrol,Automatic,Lucknow,230000.0
+Tata,Zest,2017,133404.0,Electric,Manual,Bengaluru,308000.0
+Mercedes-Benz,GLC,2020,109451.0,Diesel,Automatic,Hyderabad,2938000.0
+Renault,Kwid,2014,12274.0,Diesel,Manual,Bhopal,183000.0
+Tata,Zest,2022,159562.0,Petrol,Manual,Vadodara,440000.0
+Maruti Suzuki,Swift,2021,165966.0,Petrol,Manual,Visakhapatnam,260000.0
+Maruti Suzuki,Wagon R,2020,90211.0,Diesel,Manual,Hyderabad,315000.0
+Mahindra,Scorpio-N,2012,68226.0,Hybrid,Automatic,Kochi,279000.0
+Mercedes-Benz,GLA,2014,134101.0,Petrol,Automatic,Kochi,1319000.0
+Mercedes-Benz,GLA,2009,152326.0,Diesel,Automatic,Patna,786000.0
+Renault,Kwid,2013,,Diesel,Automatic,Lucknow,143000.0
+Hyundai,Aura,2019,154068.0,Hybrid,Manual,Coimbatore,327000.0
+Renault,Triber,2021,157755.0,Petrol,Manual,Surat,222000.0
+Honda,Elevate,2022,162670.0,Diesel,Manual,Bhopal,525000.0
+Tata,Harrier,2019,6214.0,Petrol,Manual,Hyderabad,382000.0
+Mercedes-Benz,GLA,2008,161610.0,Diesel,Automatic,Kochi,715000.0
+Toyota,Urban Cruiser,2021,16881.0,Diesel,Automatic,Hyderabad,966000.0
+Honda,WR-V,2012,174821.0,Petrol,Manual,Coimbatore,75000.0
+Mahindra,XUV700,2008,170386.0,Petrol,Manual,Nashik,75000.0
+Tata,Harrier,2022,106584.0,Petrol,Automatic,Lucknow,482000.0
+Tata,Tigor,2020,14745.0,Petrol,Manual,Mysuru,384000.0
+Volkswagen,Tiguan,2017,110025.0,Petrol,Automatic,Ahmedabad,382000.0
+Maruti Suzuki,S-Cross,2012,163525.0,Petrol,Manual,Lucknow,75000.0
+Skoda,Slavia,2013,92329.0,Diesel,Automatic,Pune,328000.0
+Kia,Sonet,2014,30968.0,Petrol,Automatic,Surat,261000.0
+Audi,A4,2012,144325.0,Petrol,Automatic,Kolkata,1032000.0
+Hyundai,Verna,2023,8192.0,Petrol,Automatic,Surat,822000.0
+Mahindra,Scorpio,2018,86219.0,Hybrid,Automatic,Surat,492000.0
+Hyundai,Alcazar,2017,18890.0,Electric,Manual,Hyderabad,417000.0
+Maruti Suzuki,Celerio,2015,47000.0,Petrol,Manual,Ahmedabad,174000.0
+Toyota,Hyryder,2010,124004.0,Diesel,Manual,Thiruvananthapuram,205000.0
+Mahindra,XUV300,2015,29281.0,Electric,Manual,Indore,390000.0
+MG,Comet EV,2016,153515.0,Petrol,Manual,Delhi,355000.0
+Maruti Suzuki,Swift,2019,168282.0,Diesel,Automatic,Chandigarh,275000.0
+Mahindra,Bolero,2015,139273.0,Diesel,Automatic,Indore,288000.0
+Tata,Nexon,2011,164224.0,Electric,Automatic,Nagpur,137000.0
+Hyundai,Verna,2008,47903.0,Petrol,Automatic,Patna,115000.0
+Volkswagen,Vento,2010,122426.0,Diesel,Manual,Ahmedabad,139000.0
+Hyundai,Alcazar,2012,99835.0,Diesel,Automatic,Visakhapatnam,189000.0
+Audi,Q5,2008,53365.0,Diesel,Automatic,Lucknow,702000.0
+Toyota,Hyryder,2015,56897.0,Diesel,Manual,Surat,440000.0
+Maruti Suzuki,Ignis,2018,41365.0,Diesel,Automatic,Surat,349000.0
+Maruti Suzuki,S-Cross,2019,55151.0,Diesel,Manual,Agra,301000.0
+Hyundai,Tucson,2013,162970.0,Diesel,Manual,Kochi,136000.0
+Tata,Nexon EV,2013,82123.0,Electric,Automatic,Coimbatore,230000.0
+Renault,Lodgy,2016,176206.0,Petrol,Manual,Coimbatore,77000.0
+Volkswagen,Virtus,2013,90195.0,Petrol,Automatic,Chandigarh,222000.0
+Honda,City,2018,13584.0,Diesel,Automatic,Coimbatore,438000.0
+MG,Comet EV,2011,21738.0,Electric,Manual,Ahmedabad,307000.0
+Mahindra,Thar,2014,31014.0,Diesel,Automatic,Kochi,347000.0
+Honda,City,2012,109875.0,Diesel,Automatic,Jaipur,199000.0
+Volkswagen,Virtus,2012,165794.0,Diesel,Manual,,146000.0
+Kia,Sonet,2023,90548.0,Diesel,Automatic,Jaipur,903000.0
+Toyota,Rumion,2010,142037.0,Petrol,Manual,Jaipur,142000.0
+Kia,Sonet,2010,157566.0,Diesel,Automatic,Pune,134000.0
+Maruti Suzuki,Baleno,2015,51815.0,CNG,Automatic,Lucknow,201000.0
+Kia,Sonet,2011,112598.0,CNG,Manual,Lucknow,139000.0
+Audi,Q3,2009,178497.0,Diesel,Automatic,Coimbatore,654000.0
+Hyundai,i20,2012,146929.0,Petrol,Manual,Mysuru,86000.0
+Hyundai,Venue,2023,170938.0,Hybrid,Manual,,667000.0
+Maruti Suzuki,Swift,2012,49112.0,Petrol,Automatic,Jaipur,151000.0
+Toyota,Hilux,2017,49788.0,Diesel,Automatic,Coimbatore,547000.0
+Maruti Suzuki,Celerio,2022,61950.0,Petrol,Manual,Kolkata,447000.0
+Toyota,Fortuner,2021,93552.0,Diesel,Manual,Hyderabad,870000.0
+Maruti Suzuki,S-Cross,2009,,Diesel,Manual,Chandigarh,75000.0
+Kia,EV6,2017,101032.0,Diesel,Manual,Vadodara,335000.0
+Tata,Tigor,2023,152239.0,CNG,Automatic,Chandigarh,640000.0
+Hyundai,Alcazar,2023,,Petrol,Automatic,,771000.0
+Renault,Lodgy,2017,,Petrol,Automatic,Jaipur,164000.0
+Mahindra,Thar,2019,154748.0,Petrol,Automatic,Agra,432000.0
+Toyota,Hilux,2011,147303.0,Petrol,Manual,Vadodara,168000.0
+Mahindra,BE 6,2009,97693.0,Petrol,Manual,Coimbatore,96000.0
+Hyundai,Tucson,2008,96815.0,Diesel,Manual,Chennai,89000.0
+Mahindra,Scorpio,2016,160183.0,CNG,Manual,Bengaluru,264000.0
+Maruti Suzuki,Ertiga,2022,12897.0,Diesel,Automatic,Agra,545000.0
+Mercedes-Benz,A-Class,2023,,Diesel,Automatic,Vadodara,4254000.0
+Tata,Punch,2009,103075.0,Diesel,Manual,Kochi,91000.0
+Tata,Tiago,2017,12771.0,Petrol,Automatic,Vadodara,338000.0
+Toyota,Urban Cruiser,2010,58740.0,Diesel,Manual,Kochi,249000.0
+Kia,EV6,2012,43886.0,Diesel,Manual,Mumbai,223000.0
+Audi,A6,2022,55406.0,Diesel,Automatic,Jaipur,3465000.0
+MG,Astor,2011,118431.0,CNG,Manual,Visakhapatnam,195000.0
+Honda,Jazz,2023,130614.0,Diesel,Manual,Nagpur,643000.0
+Honda,City,2017,114934.0,Petrol,Automatic,Kolkata,330000.0
+Mercedes-Benz,A-Class,2020,169711.0,Diesel,Automatic,Pune,2694000.0
+Honda,Jazz,2010,174118.0,Petrol,Automatic,Nagpur,75000.0
+Volkswagen,Taigun,2013,133131.0,Electric,Manual,Patna,230000.0
+Maruti Suzuki,Vitara Brezza,2015,66477.0,Petrol,Manual,Thiruvananthapuram,146000.0
+Maruti Suzuki,Celerio,2019,170750.0,Petrol,Automatic,Mumbai,230000.0
+Honda,HR-V,2013,129920.0,Hybrid,Automatic,Patna,220000.0
+Mercedes-Benz,GLC,2018,161228.0,Diesel,Automatic,Chennai,2337000.0
+Audi,A4,2010,142901.0,Diesel,Automatic,Ahmedabad,852000.0
+Maruti Suzuki,Dzire,2011,166615.0,Diesel,Automatic,Surat,80000.0
+Kia,Sonet,2017,147645.0,Electric,Manual,Mumbai,381000.0
+Maruti Suzuki,Baleno,2015,143458.0,Diesel,Manual,Indore,144000.0
+Volkswagen,Taigun,2022,15386.0,CNG,Automatic,Surat,769000.0
+Audi,Q5,2009,71330.0,Petrol,Automatic,Pune,831000.0
+Kia,Clavis,2013,33365.0,Diesel,Manual,Kolkata,278000.0
+Hyundai,Exter,2014,176955.0,CNG,Automatic,Coimbatore,153000.0
+Honda,City,2008,87641.0,Diesel,Manual,Visakhapatnam,103000.0
+Hyundai,Grand i10,2013,169334.0,Diesel,Automatic,Visakhapatnam,160000.0
+Mahindra,Thar,2021,77534.0,Diesel,Manual,Indore,550000.0
+Maruti Suzuki,Vitara Brezza,2018,147239.0,Diesel,Manual,Thiruvananthapuram,199000.0
+Nissan,GT-R,2018,139526.0,CNG,Manual,Indore,229000.0
+Honda,WR-V,2023,143822.0,Petrol,Automatic,Kochi,710000.0
+Maruti Suzuki,Alto,2016,120613.0,Diesel,Automatic,Vadodara,215000.0
+Maruti Suzuki,Vitara Brezza,2015,10302.0,Petrol,Automatic,Hyderabad,266000.0
+Skoda,Superb,2015,93771.0,CNG,Manual,Thiruvananthapuram,290000.0
+Maruti Suzuki,Celerio,2019,13660.0,Petrol,Manual,Bhopal,325000.0
+MG,Gloster,2020,99182.0,Diesel,Manual,Kochi,689000.0
+Maruti Suzuki,Alto,2022,84232.0,Diesel,Manual,Mumbai,493000.0
+Maruti Suzuki,Ignis,2020,85989.0,CNG,Manual,,314000.0
+Mahindra,KUV100,2015,146295.0,Diesel,Manual,Pune,288000.0
+Tata,Safari,2010,35755.0,Petrol,Automatic,Agra,137000.0
+Maruti Suzuki,Celerio,2011,147127.0,Electric,Automatic,Thiruvananthapuram,141000.0
+Hyundai,Verna,2009,123194.0,Petrol,Manual,Madurai,75000.0
+Maruti Suzuki,Ignis,2015,171026.0,Petrol,Manual,Bhopal,75000.0
+Audi,Q8,2022,19407.0,Diesel,Automatic,Pune,3851000.0
+Toyota,Camry,2011,48168.0,Petrol,Manual,Kochi,230000.0
+Nissan,GT-R,2013,70308.0,Diesel,Automatic,Mumbai,206000.0
+Hyundai,Grand i10,2012,152748.0,CNG,Manual,Ahmedabad,105000.0
+Honda,Jazz,2020,,CNG,Manual,Vadodara,397000.0
+Hyundai,Grand i10,2010,26662.0,Petrol,Automatic,Jaipur,192000.0
+Maruti Suzuki,Baleno,2012,97404.0,Petrol,Automatic,Coimbatore,99000.0
+Honda,Elevate,2021,142930.0,Petrol,Automatic,Nashik,471000.0
+Toyota,Innova Crysta,2018,127181.0,Petrol,Manual,Visakhapatnam,458000.0
+Tata,Zest,2010,64332.0,Diesel,Manual,Hyderabad,141000.0
+Maruti Suzuki,Wagon R,2008,13539.0,Petrol,Manual,Bhopal,95000.0
+MG,Comet EV,2008,134240.0,Diesel,Manual,Ahmedabad,127000.0
+Maruti Suzuki,Vitara Brezza,2018,35028.0,Petrol,Automatic,Coimbatore,309000.0
+Kia,EV6,2013,47597.0,Diesel,Automatic,Pune,281000.0
+Tata,Zest,2009,99524.0,Petrol,Manual,Nagpur,75000.0
+Toyota,Urban Cruiser,2019,6617.0,Electric,Manual,Jaipur,707000.0
+Mercedes-Benz,E-Class,2015,67708.0,Petrol,Automatic,Chennai,1633000.0
+Mercedes-Benz,C-Class,2013,96257.0,Petrol,Automatic,Pune,1310000.0
+Kia,Sonet,2021,30465.0,Petrol,Automatic,Surat,544000.0
+Skoda,Octavia,2021,17875.0,Petrol,Manual,Visakhapatnam,683000.0
+Audi,A4,2017,143736.0,Electric,Automatic,Mumbai,1826000.0
+Kia,EV6,2008,94142.0,Petrol,Automatic,Visakhapatnam,101000.0
+Maruti Suzuki,Vitara Brezza,2013,115373.0,Diesel,Automatic,Kolkata,170000.0
+Mercedes-Benz,C-Class,2008,74001.0,Diesel,Automatic,Agra,822000.0
+Maruti Suzuki,Swift,2013,12038.0,Petrol,Automatic,Indore,197000.0
+Maruti Suzuki,Alto,2017,25875.0,Diesel,Automatic,Mumbai,325000.0
+Ford,Freestyle,2022,89335.0,Hybrid,Automatic,Thiruvananthapuram,670000.0
+Nissan,Magnite,2012,174361.0,Diesel,Manual,Thiruvananthapuram,75000.0
+Kia,Seltos,2013,121779.0,Petrol,Manual,Agra,155000.0
+Maruti Suzuki,Ertiga,2019,62941.0,Diesel,Manual,Madurai,322000.0
+Skoda,Slavia,2008,,Electric,Automatic,Bengaluru,197000.0
+Maruti Suzuki,Alto,2018,148266.0,Diesel,Automatic,Pune,249000.0
+Skoda,Kodiaq,2020,9595.0,CNG,Manual,Madurai,586000.0
+Nissan,GT-R,2016,24405.0,Hybrid,Automatic,Madurai,324000.0
+Tata,Zest,2018,140971.0,Electric,Automatic,Pune,358000.0
+Tata,Nexon EV,2015,88805.0,Diesel,Automatic,Pune,256000.0
+Audi,A6,2019,166878.0,Electric,Automatic,Chandigarh,2466000.0
+Mahindra,KUV100,2020,149296.0,Diesel,Manual,Surat,489000.0
+Audi,Q8,2010,21375.0,Petrol,Automatic,Indore,808000.0
+Mahindra,Scorpio-N,2016,45274.0,Diesel,Automatic,Chandigarh,400000.0
+Kia,EV6,2016,136506.0,Diesel,Manual,Pune,254000.0
+Ford,Endeavour,2015,175665.0,Diesel,Manual,Coimbatore,161000.0
+Maruti Suzuki,Alto,2023,146668.0,Diesel,Manual,Delhi,542000.0
+Honda,HR-V,2018,101368.0,Petrol,Automatic,Bengaluru,357000.0
+Skoda,Slavia,2016,22974.0,Diesel,Manual,Thiruvananthapuram,387000.0
+Kia,Carens,2016,155694.0,Diesel,Automatic,Chennai,302000.0
+Volkswagen,Vento,2019,48815.0,Diesel,Automatic,Indore,522000.0
+Mahindra,XUV700,2010,152330.0,Diesel,Automatic,Coimbatore,134000.0
+Honda,HR-V,2009,71332.0,Diesel,Manual,Bhopal,118000.0
+Mercedes-Benz,GLA,2012,10285.0,Diesel,Automatic,Coimbatore,1327000.0
+BMW,X1,2022,42822.0,Electric,Automatic,Thiruvananthapuram,2905000.0
+Mahindra,Bolero,2010,158405.0,Diesel,Automatic,Nashik,143000.0
+Maruti Suzuki,Baleno,2008,52963.0,Petrol,Automatic,Kochi,88000.0
+Hyundai,i10,2016,161659.0,Diesel,Manual,Jaipur,206000.0
+Hyundai,Aura,2021,57474.0,Petrol,Manual,,456000.0
+Mahindra,KUV100,2011,58790.0,Petrol,Automatic,Chennai,194000.0
+Toyota,Camry,2017,157363.0,Petrol,Manual,Patna,404000.0
+Mahindra,Bolero,2010,,Diesel,Manual,Agra,135000.0
+Hyundai,Grand i10,2009,17857.0,Diesel,Manual,Bengaluru,198000.0
+Tata,Harrier,2022,23300.0,Petrol,Manual,,534000.0
+Nissan,Terrano,2018,39404.0,Petrol,Manual,Hyderabad,320000.0
+Nissan,GT-R,2009,76074.0,Petrol,Manual,Bengaluru,75000.0
+Maruti Suzuki,Ertiga,2017,113304.0,Diesel,Manual,Mysuru,207000.0
+Kia,Carens,2023,109132.0,Petrol,Automatic,,830000.0
+Volkswagen,Polo,2011,139464.0,CNG,Manual,Kochi,140000.0
+Hyundai,Creta,2013,,CNG,Automatic,Coimbatore,153000.0
+Mercedes-Benz,GLC,2017,26230.0,Diesel,Automatic,Agra,2186000.0
+Mahindra,BE 6,2015,40865.0,Diesel,Manual,Nagpur,357000.0
+Mahindra,TUV300,2014,137783.0,Petrol,Automatic,Lucknow,203000.0
+BMW,X1,2015,21220.0,Petrol,Manual,Patna,1338000.0
+Nissan,GT-R,2019,127790.0,Petrol,Manual,Ahmedabad,273000.0
+Hyundai,Venue,2008,41719.0,Petrol,Manual,Mysuru,101000.0
+Tata,Punch,2019,92745.0,Electric,Automatic,Nagpur,365000.0
+Maruti Suzuki,Ertiga,2019,17803.0,Diesel,Manual,Bengaluru,407000.0
+Maruti Suzuki,Wagon R,2010,118005.0,Diesel,Manual,Mumbai,79000.0
+Tata,Nano,2013,97529.0,Electric,Manual,Kochi,195000.0
+Mercedes-Benz,GLE,2022,74407.0,Diesel,Automatic,Kochi,3849000.0
+Nissan,Terrano,2015,162985.0,Diesel,Automatic,Ahmedabad,178000.0
+Maruti Suzuki,Baleno,2019,174770.0,Petrol,Manual,Kochi,197000.0
+Mahindra,Thar,2008,105364.0,Petrol,Automatic,Visakhapatnam,98000.0
+Toyota,Hilux,2019,176451.0,Petrol,Manual,Pune,502000.0
+Renault,Triber,2017,133668.0,Petrol,Automatic,Bhopal,155000.0
+Volkswagen,Tiguan,2012,65263.0,Petrol,Automatic,Thiruvananthapuram,210000.0
+Skoda,Rapid,2008,147712.0,Diesel,Automatic,Kolkata,133000.0
+Renault,Lodgy,2022,16467.0,Petrol,Manual,Delhi,447000.0
+Volkswagen,Tiguan,2019,64817.0,Hybrid,Manual,Nagpur,533000.0
+Renault,Kwid,2013,97969.0,Petrol,Automatic,Nagpur,121000.0
+Kia,Seltos,2020,112071.0,Diesel,Automatic,Hyderabad,493000.0
+Toyota,Hilux,2014,20675.0,Diesel,Automatic,Nagpur,420000.0
+Kia,Carnival,2017,31465.0,Petrol,Manual,Coimbatore,346000.0
+Skoda,Superb,2017,84637.0,Diesel,Automatic,Hyderabad,518000.0
+Renault,Duster,2017,109417.0,Petrol,Automatic,Bengaluru,188000.0
+Renault,Kwid,2011,21442.0,CNG,Manual,Surat,125000.0
+Maruti Suzuki,Dzire,2012,11641.0,Diesel,Manual,Nagpur,183000.0
+Tata,Tiago,2015,83183.0,Electric,Manual,Chennai,269000.0
+Maruti Suzuki,Ertiga,2014,99593.0,Petrol,Manual,Indore,106000.0
+Toyota,Hyryder,2012,54855.0,Petrol,Automatic,Madurai,293000.0
+Kia,Clavis,2009,48319.0,Petrol,Automatic,Patna,146000.0
+MG,ZS EV,2010,168217.0,Diesel,Automatic,Surat,173000.0
+Renault,Kwid,2014,61289.0,Diesel,Manual,Lucknow,176000.0
+Mahindra,Bolero,2020,109946.0,Petrol,Manual,Kochi,493000.0
+Kia,EV6,2010,17818.0,Petrol,Automatic,Vadodara,182000.0
+Ford,Endeavour,2021,64314.0,Diesel,Manual,Mysuru,469000.0
+Kia,Sonet,2010,92110.0,CNG,Automatic,Agra,154000.0
+Skoda,Kushaq,2013,171916.0,Diesel,Manual,Jaipur,211000.0
+Hyundai,Exter,2016,174470.0,Diesel,Manual,Kochi,188000.0
+Maruti Suzuki,Baleno,2021,20389.0,Petrol,Manual,Kochi,381000.0
+Maruti Suzuki,Ertiga,2017,84968.0,Petrol,Manual,Kolkata,180000.0
+Hyundai,Exter,2018,30727.0,Petrol,Automatic,Pune,430000.0
+Mahindra,BE 6,2012,170384.0,Hybrid,Automatic,Madurai,203000.0
+MG,Astor,2010,174290.0,Petrol,Manual,Agra,97000.0
+BMW,X5,2017,114097.0,Electric,Automatic,Nagpur,1626000.0
+Volkswagen,Vento,2022,51666.0,Diesel,Automatic,Kochi,751000.0
+Tata,Punch,2018,157018.0,CNG,Automatic,Patna,245000.0
+Mercedes-Benz,GLE,2011,171811.0,Diesel,Automatic,Nagpur,1022000.0
+Nissan,Magnite,2017,90981.0,Electric,Manual,Ahmedabad,299000.0
+Hyundai,Venue,2012,85730.0,CNG,Manual,Ahmedabad,165000.0
+Tata,Safari,2022,103980.0,Electric,Automatic,Chandigarh,638000.0
+Kia,Carnival,2022,13382.0,Electric,Automatic,,827000.0
+Toyota,Innova Crysta,2018,52801.0,Hybrid,Manual,Mysuru,617000.0
+BMW,X3,2020,10631.0,Petrol,Automatic,Lucknow,2089000.0
+Toyota,Innova Crysta,2019,160586.0,Petrol,Automatic,Thiruvananthapuram,540000.0
+Maruti Suzuki,Ertiga,2010,143923.0,Petrol,Manual,Chennai,75000.0
+Skoda,Kushaq,2021,117413.0,Electric,Automatic,Coimbatore,703000.0
+Renault,Lodgy,2015,91120.0,Diesel,Manual,Mumbai,177000.0
+Skoda,Rapid,2009,88420.0,CNG,Manual,Chennai,152000.0
+Mahindra,Scorpio,2014,117673.0,Petrol,Manual,Vadodara,195000.0
+Renault,Lodgy,2022,90745.0,Petrol,Manual,Kochi,380000.0
+Kia,Carens,2011,166874.0,Petrol,Manual,Mumbai,75000.0
+Mahindra,TUV300,2014,162341.0,CNG,Automatic,Surat,218000.0
+Tata,Nano,2020,143997.0,Diesel,Automatic,Bengaluru,363000.0
+Volkswagen,Polo,2020,102158.0,Diesel,Manual,Jaipur,494000.0
+Kia,EV6,2021,160655.0,Diesel,Automatic,Hyderabad,519000.0
+Nissan,Kicks,2014,81830.0,Petrol,Manual,Kolkata,146000.0
+Maruti Suzuki,Baleno,2008,150327.0,Diesel,Automatic,Bhopal,75000.0
+Mahindra,Scorpio-N,2019,9920.0,Diesel,Manual,Bhopal,545000.0
+Hyundai,Verna,2012,55235.0,Petrol,Automatic,Chandigarh,205000.0
+Tata,Zest,2021,111885.0,Electric,Manual,Chennai,449000.0
+Toyota,Hilux,2022,115996.0,Petrol,Automatic,Mumbai,953000.0
+Skoda,Kodiaq,2014,42851.0,Petrol,Manual,Patna,283000.0
+Maruti Suzuki,Ignis,2019,35194.0,Diesel,Automatic,Mysuru,336000.0
+Volkswagen,Vento,2010,45751.0,Petrol,Automatic,Indore,173000.0
+Mercedes-Benz,GLE,2023,149493.0,Petrol,Automatic,Coimbatore,4259000.0
+Honda,City,2012,85946.0,Diesel,Manual,Bhopal,179000.0
+Hyundai,Aura,2021,145521.0,Diesel,Automatic,Lucknow,508000.0
+Toyota,Rumion,2021,170278.0,Diesel,Automatic,Jaipur,722000.0
+Tata,Safari,2022,41509.0,CNG,Automatic,,593000.0
+Tata,Tiago,2012,5903.0,Petrol,Automatic,Chennai,226000.0
+Skoda,Octavia,2011,170836.0,Diesel,Automatic,Hyderabad,201000.0
+BMW,X1,2015,92388.0,Hybrid,Automatic,Bhopal,1201000.0
+Hyundai,Alcazar,2020,112418.0,Diesel,Automatic,Patna,415000.0
+Mahindra,Scorpio,2020,70841.0,Electric,Manual,Nashik,569000.0
+Renault,Kiger,2013,143012.0,Diesel,Automatic,Nashik,121000.0
+Maruti Suzuki,Dzire,2010,104054.0,Diesel,Automatic,Hyderabad,122000.0
+Hyundai,Verna,2021,136583.0,Diesel,Manual,,433000.0
+Audi,Q3,2021,23477.0,Diesel,Automatic,Kolkata,3261000.0
+Honda,HR-V,2014,98566.0,Petrol,Manual,Thiruvananthapuram,191000.0
+Hyundai,Verna,2015,47864.0,Diesel,Manual,Chandigarh,291000.0
+Nissan,Terrano,2020,20797.0,Petrol,Manual,Bhopal,325000.0
+Honda,HR-V,2014,126754.0,Diesel,Manual,Surat,188000.0
+Volkswagen,Vento,2021,114681.0,Diesel,Automatic,Chandigarh,635000.0
+Hyundai,Aura,2014,66331.0,Petrol,Automatic,Kochi,218000.0
+BMW,5 Series,2015,6908.0,Electric,Automatic,Madurai,1377000.0
+MG,Hector,2013,14280.0,Diesel,Manual,Mumbai,380000.0
+Maruti Suzuki,Alto,2016,154481.0,Petrol,Automatic,Patna,127000.0
+Maruti Suzuki,Wagon R,2023,133807.0,Petrol,Automatic,Lucknow,522000.0
+Toyota,Rumion,2012,168674.0,Diesel,Automatic,Patna,212000.0
+Renault,Kwid,2016,,Diesel,Manual,Mumbai,194000.0
+Maruti Suzuki,Vitara Brezza,2010,122632.0,CNG,Automatic,Bhopal,75000.0
+Honda,Amaze,2018,95042.0,Petrol,Manual,Bhopal,300000.0
+Nissan,GT-R,2010,24072.0,Diesel,Automatic,Delhi,208000.0
+Renault,Triber,2008,35399.0,Diesel,Automatic,Indore,127000.0
+Maruti Suzuki,Ertiga,2022,49345.0,Petrol,Manual,Nashik,407000.0
+Volkswagen,Taigun,2022,174421.0,Petrol,Manual,Bhopal,560000.0
+Honda,Amaze,2017,67244.0,Petrol,Manual,Coimbatore,319000.0
+Renault,Triber,2019,176713.0,Petrol,Manual,Mumbai,156000.0
+Renault,Kwid,2015,135364.0,Diesel,Manual,Bengaluru,150000.0
+Tata,Tigor,2019,29009.0,Diesel,Automatic,Surat,402000.0
+Volkswagen,Taigun,2014,25860.0,CNG,Automatic,Surat,330000.0
+MG,Astor,2011,176150.0,Diesel,Manual,Hyderabad,179000.0
+Ford,Endeavour,2021,97995.0,Petrol,Manual,Kolkata,437000.0
+Tata,Altroz,2016,152818.0,Electric,Manual,Delhi,254000.0
+Hyundai,Grand i10,2013,113417.0,Diesel,Automatic,Nashik,209000.0
+Tata,Tiago,2016,14840.0,Diesel,Automatic,Agra,312000.0
+Tata,Punch,2012,114554.0,Petrol,Manual,Hyderabad,90000.0
+MG,Comet EV,2014,40416.0,Petrol,Automatic,Vadodara,332000.0
+Toyota,Rumion,2016,139756.0,Hybrid,Manual,Visakhapatnam,392000.0
+Tata,Harrier,2020,75366.0,Petrol,Manual,Chennai,375000.0
+Tata,Zest,2022,70552.0,Petrol,Automatic,Thiruvananthapuram,489000.0
+Ford,Endeavour,2011,124746.0,Diesel,Automatic,Jaipur,145000.0
+Honda,HR-V,2019,105965.0,CNG,Automatic,,401000.0
+Kia,Carnival,2015,39142.0,Petrol,Manual,Bengaluru,283000.0
+Volkswagen,Tiguan,2017,41660.0,Hybrid,Automatic,Nashik,422000.0
+Tata,Safari,2008,22809.0,Diesel,Automatic,Nagpur,185000.0
+Tata,Tiago,2022,75069.0,Electric,Automatic,Mysuru,548000.0
+Tata,Altroz,2014,143241.0,Electric,Manual,Mumbai,208000.0
+Toyota,Rumion,2014,37419.0,Electric,Manual,Nashik,442000.0
+Kia,Sonet,2009,58952.0,Diesel,Manual,Kochi,166000.0
+Kia,Seltos,2008,122419.0,Petrol,Automatic,Lucknow,75000.0
+Tata,Punch,2017,23179.0,Diesel,Automatic,Coimbatore,364000.0
+MG,Gloster,2014,51025.0,Diesel,Manual,Indore,352000.0
+Maruti Suzuki,Alto,2013,80033.0,Diesel,Automatic,Patna,184000.0
+Mahindra,Marazzo,2016,140204.0,Petrol,Manual,Kochi,252000.0
+Tata,Nano,2010,164964.0,Petrol,Manual,Mysuru,75000.0
+Honda,HR-V,2022,40886.0,CNG,Manual,Thiruvananthapuram,657000.0
+Tata,Safari,2021,166570.0,Electric,Automatic,Agra,401000.0
+Kia,Sonet,2021,145377.0,Petrol,Automatic,Pune,511000.0
+Hyundai,Grand i10,2018,14879.0,Diesel,Automatic,Ahmedabad,432000.0
+Hyundai,Grand i10,2023,117529.0,Petrol,Manual,Lucknow,660000.0
+Tata,Nexon EV,2016,21490.0,Electric,Automatic,Mumbai,408000.0
+Mercedes-Benz,GLA,2010,118437.0,Electric,Automatic,Thiruvananthapuram,1052000.0
+Skoda,Superb,2013,71775.0,Petrol,Manual,Pune,268000.0
+Maruti Suzuki,Celerio,2008,32326.0,Petrol,Manual,Agra,75000.0
+Maruti Suzuki,Ertiga,2009,140455.0,Petrol,Manual,Chennai,75000.0
+BMW,X7,2015,171730.0,Diesel,Automatic,Kolkata,1361000.0
+Toyota,Camry,2017,104152.0,Hybrid,Automatic,Chennai,541000.0
+Renault,Triber,2022,65262.0,Petrol,Manual,Lucknow,412000.0
+Tata,Harrier,2020,124006.0,Hybrid,Manual,Patna,327000.0
+Ford,Freestyle,2019,16002.0,Petrol,Manual,Jaipur,388000.0
+Renault,Kwid,2010,29194.0,Petrol,Manual,Nagpur,86000.0
+BMW,5 Series,2009,61333.0,Diesel,Automatic,Mysuru,735000.0
+Hyundai,Creta,2009,121744.0,Petrol,Automatic,Visakhapatnam,75000.0
+Volkswagen,Polo,2014,75333.0,Diesel,Manual,Coimbatore,263000.0
+Ford,Aspire,2016,63326.0,Petrol,Manual,Pune,246000.0
+Audi,Q7,2019,150058.0,Hybrid,Automatic,Patna,2213000.0
+Tata,Tiago,2009,102079.0,Petrol,Manual,Nashik,75000.0
+Kia,Sonet,2023,125650.0,Petrol,Automatic,Agra,673000.0
+Kia,Carens,2011,110977.0,Petrol,Manual,Delhi,130000.0
+Hyundai,Aura,2008,119186.0,Diesel,Manual,Mumbai,85000.0
+BMW,X1,2011,168148.0,Electric,Automatic,Kochi,963000.0
+Mahindra,Thar,2008,125640.0,Hybrid,Automatic,Kolkata,137000.0
+Maruti Suzuki,Baleno,2014,148775.0,Diesel,Automatic,Patna,145000.0
+Hyundai,Alcazar,2016,93768.0,CNG,Automatic,Bhopal,295000.0
+Kia,Carens,2014,164914.0,Diesel,Manual,Chandigarh,189000.0
+Renault,Kiger,2022,21208.0,Petrol,Manual,Madurai,396000.0
+Hyundai,Exter,2022,163345.0,Petrol,Manual,,502000.0
+Hyundai,i10,2008,57499.0,Diesel,Automatic,Coimbatore,168000.0
+Honda,Elevate,2019,11472.0,CNG,Automatic,Surat,508000.0
+Honda,City,2019,85799.0,Petrol,Automatic,Indore,433000.0
+Skoda,Kushaq,2021,33887.0,Diesel,Manual,Bengaluru,691000.0
+Renault,Kiger,2011,144333.0,Electric,Manual,Nashik,86000.0
+Hyundai,Creta,2020,15663.0,Petrol,Automatic,Agra,444000.0
+BMW,7 Series,2018,51627.0,Diesel,Automatic,Bhopal,1756000.0
+Tata,Altroz,2021,35694.0,Petrol,Manual,Mysuru,441000.0
+Skoda,Kodiaq,2017,82661.0,Diesel,Automatic,Pune,439000.0
+Maruti Suzuki,Celerio,2017,110887.0,CNG,Automatic,Patna,236000.0
+Maruti Suzuki,Alto,2022,144741.0,Hybrid,Manual,Agra,426000.0
+Nissan,Kicks,2011,100825.0,Petrol,Automatic,Surat,110000.0
+Hyundai,i10,2020,96005.0,Diesel,Automatic,Surat,471000.0
+Skoda,Slavia,2009,63260.0,Diesel,Manual,Visakhapatnam,177000.0
+Maruti Suzuki,Ertiga,2019,103746.0,CNG,Manual,Chennai,252000.0
+Maruti Suzuki,Ignis,2019,158222.0,Diesel,Manual,Nagpur,219000.0
+Hyundai,Venue,2017,39593.0,Petrol,Manual,Thiruvananthapuram,274000.0
+Skoda,Slavia,2019,78356.0,Diesel,Automatic,Delhi,647000.0
+Renault,Kiger,2017,56940.0,Petrol,Manual,Surat,216000.0
+Audi,Q5,2013,163638.0,Petrol,Automatic,Hyderabad,1276000.0
+Renault,Lodgy,2023,69057.0,Hybrid,Automatic,Kochi,632000.0
+Hyundai,Creta,2021,134980.0,Petrol,Manual,Kolkata,455000.0
+Hyundai,Aura,2022,167352.0,Petrol,Manual,Nagpur,447000.0
+Renault,Kwid,2023,143231.0,Petrol,Manual,Vadodara,394000.0
+Skoda,Octavia,2020,82001.0,Electric,Manual,Nagpur,575000.0
+Hyundai,Grand i10,2011,111598.0,Petrol,Manual,Jaipur,91000.0
+Renault,Triber,2023,176612.0,Petrol,Automatic,Madurai,448000.0
+Ford,Freestyle,2017,160955.0,Petrol,Manual,Mumbai,209000.0
+Honda,Jazz,2023,55775.0,CNG,Manual,Coimbatore,712000.0
+Volkswagen,Polo,2009,110921.0,Diesel,Manual,Agra,131000.0
+Mahindra,XUV300,2011,157220.0,Petrol,Manual,Thiruvananthapuram,83000.0
+Kia,Clavis,2012,93636.0,Petrol,Manual,Nashik,152000.0
+Mercedes-Benz,A-Class,2018,55300.0,Hybrid,Manual,Indore,2442000.0
+Maruti Suzuki,Celerio,2023,61550.0,Electric,Manual,Kochi,637000.0
+Maruti Suzuki,Wagon R,2008,43233.0,Petrol,Manual,Delhi,78000.0
+Kia,Carnival,2020,135560.0,CNG,Manual,Mysuru,444000.0
+Hyundai,i10,2023,102686.0,Electric,Automatic,Madurai,731000.0
+Renault,Lodgy,2020,8051.0,Diesel,Automatic,Madurai,354000.0
+Tata,Punch,2010,140793.0,Petrol,Automatic,Chennai,75000.0
+Nissan,GT-R,2018,122771.0,Diesel,Manual,Delhi,256000.0
+Toyota,Rumion,2023,107605.0,Diesel,Automatic,Delhi,1353000.0
+Toyota,Fortuner,2012,142022.0,Diesel,Manual,Indore,248000.0
+Renault,Kiger,2019,27880.0,Petrol,Automatic,Bengaluru,363000.0
+Skoda,Octavia,2010,74192.0,Electric,Manual,Chandigarh,230000.0
+Audi,Q8,2014,54029.0,Petrol,Automatic,Kochi,1303000.0
+Mahindra,Marazzo,2019,,Diesel,Automatic,Kochi,452000.0
+Honda,City,2014,98565.0,Petrol,Automatic,Kochi,199000.0
+Maruti Suzuki,Wagon R,2017,134068.0,Diesel,Automatic,Jaipur,222000.0
+Volkswagen,Tiguan,2010,109472.0,CNG,Automatic,Madurai,165000.0
+Mahindra,XUV700,2008,,Diesel,Automatic,Ahmedabad,174000.0
+Ford,Figo,2012,122545.0,Hybrid,Automatic,Chennai,211000.0
+Renault,Kwid,2009,93876.0,Diesel,Automatic,Lucknow,109000.0
+Volkswagen,Taigun,2013,114588.0,Hybrid,Manual,Chennai,258000.0
+Hyundai,Tucson,2010,162364.0,Diesel,Automatic,Vadodara,101000.0
+Hyundai,Exter,2008,162306.0,Petrol,Automatic,Kolkata,75000.0
+Maruti Suzuki,Dzire,2016,77553.0,Diesel,Automatic,Lucknow,230000.0
+Mahindra,TUV300,2017,38087.0,Diesel,Automatic,Patna,446000.0
+Mahindra,Marazzo,2014,161405.0,Petrol,Manual,Ahmedabad,160000.0
+Tata,Harrier,2017,92409.0,Electric,Manual,Chennai,338000.0
+Honda,Elevate,2012,26747.0,Petrol,Manual,Agra,164000.0
+Tata,Nexon EV,2023,38241.0,Diesel,Manual,Surat,675000.0
+Skoda,Kushaq,2012,,Petrol,Manual,Thiruvananthapuram,265000.0
+Renault,Kwid,2014,42555.0,Diesel,Automatic,Jaipur,207000.0
+Mercedes-Benz,C-Class,2020,156243.0,Diesel,Automatic,Bengaluru,2748000.0
+Hyundai,Aura,2018,20015.0,Petrol,Automatic,Chennai,449000.0
+Nissan,Terrano,2020,178441.0,Petrol,Automatic,Chandigarh,281000.0
+Audi,Q3,2015,68560.0,Diesel,Automatic,Lucknow,1564000.0
+Maruti Suzuki,Ignis,2013,73285.0,Petrol,Manual,Indore,110000.0
+Skoda,Kushaq,2008,15960.0,Petrol,Automatic,Agra,205000.0
+Maruti Suzuki,Vitara Brezza,2016,52452.0,Hybrid,Automatic,Madurai,293000.0
+Tata,Nexon EV,2011,148375.0,CNG,Manual,Nagpur,75000.0
+Kia,Seltos,2022,111918.0,Petrol,Automatic,Chennai,680000.0
+Hyundai,Tucson,2020,20583.0,Diesel,Manual,Chennai,512000.0
+Kia,EV6,2016,167187.0,Petrol,Automatic,Patna,207000.0
+Skoda,Kushaq,2008,101576.0,Petrol,Automatic,Lucknow,116000.0
+BMW,5 Series,2016,65308.0,Petrol,Automatic,Visakhapatnam,1569000.0
+MG,Hector,2018,86271.0,Diesel,Manual,Nashik,526000.0
+Toyota,Urban Cruiser,2014,127603.0,Diesel,Automatic,Bengaluru,365000.0
+Tata,Nexon,2018,91217.0,Electric,Manual,Thiruvananthapuram,366000.0
+Renault,Kiger,2009,58106.0,Hybrid,Manual,Chandigarh,105000.0
+Tata,Punch,2022,21225.0,Petrol,Manual,Visakhapatnam,536000.0
+Maruti Suzuki,Vitara Brezza,2017,165262.0,CNG,Manual,Mysuru,145000.0
+Maruti Suzuki,Ertiga,2020,170961.0,Electric,Automatic,Hyderabad,389000.0
+Nissan,Kicks,2015,6607.0,Petrol,Automatic,Bengaluru,284000.0
+Toyota,Camry,2014,121832.0,Petrol,Manual,Visakhapatnam,259000.0
+Renault,Kwid,2022,6783.0,Diesel,Manual,Pune,549000.0
+Tata,Altroz,2010,129158.0,Electric,Manual,Kochi,128000.0
+Maruti Suzuki,Ignis,2009,98558.0,CNG,Manual,Madurai,75000.0
+Kia,EV6,2009,148269.0,Petrol,Manual,Lucknow,75000.0
+Tata,Tiago,2022,20624.0,Diesel,Manual,Ahmedabad,623000.0
+Mahindra,Scorpio-N,2018,151708.0,Petrol,Manual,Hyderabad,339000.0
+BMW,X7,2017,88133.0,Diesel,Automatic,Visakhapatnam,1774000.0
+Tata,Zest,2016,103171.0,Diesel,Manual,Indore,208000.0
+Volkswagen,Virtus,2011,91675.0,Petrol,Automatic,Bhopal,189000.0
+Toyota,Urban Cruiser,2016,122446.0,Diesel,Manual,Coimbatore,409000.0
+Hyundai,i20,2010,148936.0,Diesel,Manual,Kochi,78000.0
+Honda,Jazz,2018,170926.0,Petrol,Automatic,Hyderabad,295000.0
+Tata,Harrier,2008,146295.0,Electric,Automatic,Madurai,115000.0
+Kia,Carens,2020,88460.0,Diesel,Manual,Agra,466000.0
+Mahindra,Scorpio,2014,51073.0,Diesel,Manual,Madurai,266000.0
+Mahindra,TUV300,2022,178998.0,Petrol,Automatic,Indore,605000.0
+Hyundai,Aura,2011,166558.0,Petrol,Manual,Surat,75000.0
+Kia,EV6,2012,86526.0,Petrol,Automatic,Vadodara,196000.0
+Maruti Suzuki,Baleno,2023,26818.0,Petrol,Manual,Visakhapatnam,568000.0
+Nissan,Magnite,2022,113122.0,Diesel,Automatic,Hyderabad,556000.0
+Mahindra,BE 6,2013,30600.0,Petrol,Automatic,Chandigarh,281000.0
+Hyundai,Creta,2016,114813.0,Petrol,Manual,Bengaluru,205000.0
+Mahindra,XUV700,2014,103837.0,Petrol,Manual,Kochi,230000.0
+Hyundai,Alcazar,2009,57664.0,Petrol,Manual,Hyderabad,108000.0
+Maruti Suzuki,Celerio,2014,6299.0,Petrol,Automatic,Kochi,238000.0
+Kia,Carnival,2018,160581.0,Petrol,Automatic,Pune,350000.0
+Mercedes-Benz,S-Class,2022,77618.0,Petrol,Automatic,Kolkata,3700000.0
+Audi,A4,2018,35346.0,Diesel,Automatic,Nagpur,2221000.0
+Toyota,Innova Crysta,2013,154820.0,Diesel,Automatic,Indore,274000.0
+BMW,X3,2022,125950.0,Diesel,Automatic,Thiruvananthapuram,2827000.0
+Toyota,Fortuner,2018,81620.0,Diesel,Automatic,Bengaluru,657000.0
+Hyundai,Grand i10,2020,45118.0,Diesel,Automatic,Hyderabad,506000.0
+Mahindra,XUV300,2016,176742.0,Diesel,Manual,Visakhapatnam,263000.0
+Maruti Suzuki,Alto,2022,170913.0,Diesel,Automatic,Mysuru,431000.0
+Hyundai,Verna,2009,125918.0,Diesel,Automatic,Thiruvananthapuram,121000.0
+Nissan,Kicks,2012,118294.0,Petrol,Automatic,Kolkata,115000.0
+Maruti Suzuki,Dzire,2023,134692.0,Petrol,Manual,Jaipur,480000.0
+Maruti Suzuki,Dzire,2012,80503.0,Petrol,Automatic,Jaipur,136000.0
+Maruti Suzuki,Wagon R,2015,80138.0,Diesel,Manual,Vadodara,186000.0
+Tata,Zest,2009,22401.0,Petrol,Automatic,Kochi,146000.0
+Kia,EV6,2008,142719.0,Diesel,Manual,Chandigarh,75000.0
+MG,Astor,2008,82712.0,Electric,Automatic,Chennai,230000.0
+Maruti Suzuki,Celerio,2013,94432.0,Hybrid,Manual,Lucknow,153000.0
+Honda,City,2019,11123.0,CNG,Automatic,Mysuru,443000.0
+Tata,Punch,2022,90141.0,Diesel,Manual,Chennai,517000.0
+Tata,Tiago,2011,32946.0,Petrol,Manual,Coimbatore,139000.0
+Hyundai,Tucson,2016,128208.0,Hybrid,Manual,Lucknow,229000.0
+Maruti Suzuki,Wagon R,2015,,Diesel,Automatic,Surat,168000.0
+Maruti Suzuki,Celerio,2012,153640.0,Petrol,Manual,Visakhapatnam,75000.0
+Maruti Suzuki,S-Cross,2022,24763.0,Petrol,Automatic,Mumbai,555000.0
+Toyota,Camry,2013,92507.0,CNG,Automatic,Kolkata,320000.0
+Maruti Suzuki,Wagon R,2009,166919.0,Petrol,Automatic,Kolkata,75000.0
+Renault,Lodgy,2012,170625.0,Diesel,Automatic,Nagpur,78000.0
+Hyundai,i20,2011,130983.0,Diesel,Manual,Mysuru,116000.0
+Hyundai,Aura,2013,50819.0,Diesel,Manual,Agra,199000.0
+Maruti Suzuki,Celerio,2017,78947.0,Diesel,Manual,Chandigarh,254000.0
+Maruti Suzuki,Baleno,2010,61317.0,Petrol,Automatic,Madurai,107000.0
+Tata,Punch,2022,55317.0,CNG,Automatic,Pune,540000.0
+Maruti Suzuki,Dzire,2020,174451.0,Petrol,Automatic,Indore,254000.0
+Maruti Suzuki,Ignis,2016,140824.0,Petrol,Manual,Lucknow,117000.0
+Toyota,Fortuner,2016,152218.0,Diesel,Manual,Mumbai,430000.0
+BMW,X1,2018,67726.0,Diesel,Automatic,Kolkata,1883000.0
+Kia,Clavis,2015,70197.0,Petrol,Manual,Pune,233000.0
+Maruti Suzuki,Alto,2010,124414.0,Diesel,Automatic,Hyderabad,103000.0
+Nissan,GT-R,2009,56559.0,Petrol,Automatic,Chennai,113000.0
+Honda,WR-V,2011,88794.0,Petrol,Manual,,108000.0
+MG,Hector,2018,14218.0,Diesel,Manual,Mysuru,544000.0
+Maruti Suzuki,Wagon R,2021,177022.0,Petrol,Manual,,260000.0
+Maruti Suzuki,Wagon R,2012,,Diesel,Automatic,Indore,128000.0
+Renault,Triber,2013,16628.0,Petrol,Automatic,Patna,170000.0
+Hyundai,Venue,2008,146994.0,Petrol,Manual,Pune,75000.0
+Mahindra,XUV300,2017,36415.0,CNG,Manual,Mysuru,378000.0
+Mahindra,KUV100,2012,5615.0,Diesel,Manual,Surat,254000.0
+Maruti Suzuki,Alto,2014,66700.0,Hybrid,Manual,Nagpur,183000.0
+Maruti Suzuki,Ertiga,2023,11800.0,Diesel,Automatic,Nagpur,589000.0
+Volkswagen,Vento,2011,43469.0,Petrol,Manual,Bengaluru,183000.0
+Tata,Tiago,2010,84003.0,CNG,Automatic,Delhi,139000.0
+Kia,Seltos,2022,100698.0,Hybrid,Automatic,Jaipur,699000.0
+Mercedes-Benz,GLA,2012,160806.0,Diesel,Automatic,Kochi,1248000.0
+Toyota,Innova Crysta,2010,72690.0,Petrol,Automatic,Kolkata,238000.0
+Mahindra,Marazzo,2009,81693.0,Hybrid,Automatic,Vadodara,181000.0
+Ford,Freestyle,2020,82332.0,CNG,Manual,Delhi,407000.0
+Kia,Seltos,2017,15715.0,Diesel,Automatic,Coimbatore,464000.0
+Toyota,Fortuner,2009,61143.0,Diesel,Automatic,Bengaluru,283000.0
+Audi,A4,2017,71686.0,Petrol,Automatic,Lucknow,1686000.0
+Maruti Suzuki,Swift,2017,44222.0,Diesel,Manual,Kolkata,269000.0
+Nissan,Terrano,2022,104251.0,Petrol,Manual,Lucknow,455000.0
+Maruti Suzuki,Ignis,2019,92846.0,CNG,Automatic,Hyderabad,325000.0
+Toyota,Urban Cruiser,2016,47351.0,Petrol,Manual,Coimbatore,449000.0
+Hyundai,Verna,2018,,Diesel,Automatic,Indore,434000.0
+BMW,7 Series,2014,95155.0,Diesel,Manual,Visakhapatnam,1072000.0
+Tata,Nexon,2016,26677.0,Diesel,Manual,Nashik,292000.0
+Renault,Kiger,2012,156989.0,Petrol,Manual,Coimbatore,75000.0
+Toyota,Innova Crysta,2016,28653.0,Petrol,Manual,Coimbatore,443000.0
+Hyundai,Exter,2018,,Petrol,Manual,Bengaluru,335000.0
+Mahindra,Marazzo,2017,31190.0,Diesel,Automatic,Vadodara,461000.0
+Mahindra,XUV300,2015,108716.0,Diesel,Manual,Kochi,295000.0
+Honda,Elevate,2020,110958.0,Electric,Manual,Indore,500000.0
+Maruti Suzuki,Wagon R,2020,14605.0,Petrol,Manual,Mysuru,316000.0
+Renault,Triber,2010,57243.0,Petrol,Automatic,Nashik,100000.0
+BMW,X3,2009,112960.0,Diesel,Manual,Agra,695000.0
+Kia,Clavis,2021,99240.0,Electric,Manual,Visakhapatnam,503000.0
+Audi,A6,2023,62702.0,Petrol,Automatic,Bhopal,3865000.0
+Maruti Suzuki,S-Cross,2013,50167.0,Hybrid,Manual,Delhi,182000.0
+Honda,CR-V,2010,168331.0,Petrol,Manual,Surat,75000.0
+Audi,Q8,2022,48199.0,Diesel,Automatic,Hyderabad,3986000.0
+Toyota,Fortuner,2018,141789.0,Petrol,Automatic,Coimbatore,457000.0
+Toyota,Camry,2008,28461.0,Petrol,Manual,Pune,194000.0
+Kia,EV6,2009,179079.0,Diesel,Manual,Chennai,75000.0
+Tata,Nexon EV,2012,15686.0,Petrol,Automatic,Chennai,228000.0
+Kia,Sonet,2020,30063.0,Diesel,Manual,Delhi,578000.0
+Hyundai,Alcazar,2018,77468.0,Petrol,Manual,Jaipur,292000.0
+Renault,Kwid,2017,8476.0,Diesel,Manual,Kochi,273000.0
+Kia,Carens,2008,165631.0,CNG,Automatic,Agra,75000.0
+Hyundai,Creta,2009,88138.0,Electric,Manual,Ahmedabad,147000.0
+Mahindra,Thar,2009,89859.0,Diesel,Manual,Mysuru,134000.0
+Audi,Q3,2019,22580.0,Diesel,Automatic,Vadodara,2573000.0
+Maruti Suzuki,Alto,2009,148041.0,Petrol,Automatic,Visakhapatnam,75000.0
+Toyota,Rumion,2013,95480.0,Petrol,Manual,Chennai,256000.0
+Mahindra,BE 6,2020,25195.0,Petrol,Automatic,Jaipur,602000.0
+Mercedes-Benz,GLA,2017,66794.0,Electric,Automatic,Mumbai,2231000.0
+Maruti Suzuki,Baleno,2015,146078.0,Petrol,Automatic,Coimbatore,120000.0
+Honda,Amaze,2012,33896.0,Diesel,Manual,Mysuru,230000.0
+Hyundai,Exter,2014,,Petrol,Manual,Kolkata,143000.0
+Renault,Triber,2016,132574.0,Diesel,Manual,Bhopal,134000.0
+Maruti Suzuki,Vitara Brezza,2017,8569.0,Diesel,Manual,Lucknow,298000.0
+Renault,Kiger,2017,8824.0,CNG,Manual,Thiruvananthapuram,272000.0
+Maruti Suzuki,S-Cross,2020,71013.0,Diesel,Manual,Nashik,360000.0
+Hyundai,Exter,2013,159756.0,Petrol,Manual,Delhi,100000.0
+Maruti Suzuki,Vitara Brezza,2016,137848.0,Petrol,Manual,Ahmedabad,138000.0
+Hyundai,Verna,2019,60333.0,Hybrid,Automatic,Nagpur,428000.0
+Maruti Suzuki,Vitara Brezza,2008,5792.0,Hybrid,Manual,Bhopal,137000.0
+Hyundai,Alcazar,2020,88568.0,Diesel,Automatic,Visakhapatnam,454000.0
+BMW,X3,2013,23077.0,Petrol,Automatic,Madurai,1129000.0
+Maruti Suzuki,Ignis,2023,153617.0,Diesel,Manual,Kolkata,477000.0
+Mercedes-Benz,GLA,2008,16023.0,Hybrid,Automatic,Thiruvananthapuram,922000.0
+Mahindra,Thar,2008,16447.0,Petrol,Manual,Delhi,168000.0
+Honda,Amaze,2009,138661.0,Petrol,Manual,Jaipur,75000.0
+Hyundai,Grand i10,2009,85459.0,Petrol,Manual,Patna,75000.0
+Renault,Lodgy,2018,85821.0,Petrol,Manual,Bhopal,194000.0
+Tata,Altroz,2023,155250.0,Electric,Automatic,Indore,678000.0
+Maruti Suzuki,Baleno,2015,88422.0,Petrol,Manual,Visakhapatnam,129000.0
+Hyundai,Grand i10,2022,84618.0,Petrol,Automatic,Delhi,686000.0
+Ford,Aspire,2009,168543.0,Petrol,Manual,Jaipur,75000.0
+Mercedes-Benz,E-Class,2011,,Diesel,Automatic,Kolkata,1169000.0
+Hyundai,Exter,2023,150804.0,Diesel,Automatic,Vadodara,687000.0
+Mercedes-Benz,GLC,2023,144638.0,Diesel,Automatic,Nagpur,4802000.0
+Renault,Triber,2012,155025.0,Diesel,Automatic,Agra,97000.0
+Hyundai,Venue,2021,6987.0,Petrol,Manual,Bengaluru,488000.0
+Maruti Suzuki,Wagon R,2023,106460.0,Petrol,Manual,Bengaluru,519000.0
+Maruti Suzuki,Ignis,2020,172599.0,Petrol,Automatic,Agra,265000.0
+Tata,Zest,2010,123181.0,Petrol,Automatic,Delhi,91000.0
+Mahindra,Marazzo,2010,25967.0,CNG,Manual,Lucknow,202000.0
+Ford,Freestyle,2016,135145.0,Petrol,Manual,Madurai,202000.0
+Audi,Q3,2020,139162.0,Petrol,Automatic,Mumbai,2697000.0
+BMW,X5,2018,136642.0,Diesel,Manual,Thiruvananthapuram,1850000.0
+Maruti Suzuki,Ertiga,2009,,Petrol,Manual,Madurai,75000.0
+Tata,Harrier,2011,173515.0,CNG,Automatic,Surat,75000.0
+Toyota,Rumion,2020,155969.0,Diesel,Automatic,Bengaluru,762000.0
+Hyundai,i10,2008,73289.0,Diesel,Automatic,Kolkata,138000.0
+Maruti Suzuki,S-Cross,2017,133869.0,Petrol,Automatic,Coimbatore,201000.0
+Renault,Lodgy,2009,91366.0,Petrol,Automatic,Nashik,75000.0
+Renault,Kwid,2017,122136.0,Petrol,Automatic,Kochi,180000.0
+Hyundai,Grand i10,2011,152318.0,Petrol,Manual,Chennai,75000.0
+Nissan,GT-R,2010,131560.0,Diesel,Automatic,Thiruvananthapuram,106000.0
+Hyundai,Tucson,2009,130176.0,Diesel,Automatic,Thiruvananthapuram,113000.0
+Tata,Tigor,2009,74690.0,Electric,Manual,Kochi,159000.0
+Hyundai,i10,2017,,Electric,Manual,Agra,320000.0
+Hyundai,Exter,2009,,Petrol,Automatic,Jaipur,101000.0
+Tata,Nexon EV,2015,143086.0,Electric,Manual,Thiruvananthapuram,217000.0
+Toyota,Rumion,2019,143235.0,Diesel,Automatic,Pune,578000.0
+Renault,Kiger,2023,101487.0,Petrol,Automatic,Visakhapatnam,433000.0
+Maruti Suzuki,Wagon R,2022,33688.0,Diesel,Automatic,Kochi,507000.0
+Mahindra,TUV300,2014,160337.0,Diesel,Manual,Vadodara,226000.0
+Honda,Amaze,2010,137679.0,Hybrid,Automatic,Bhopal,142000.0
+Maruti Suzuki,Dzire,2013,101447.0,Electric,Manual,Chandigarh,178000.0
+Renault,Kwid,2011,131552.0,Electric,Manual,Patna,96000.0
+Renault,Triber,2015,144111.0,Diesel,Automatic,Bengaluru,172000.0
+Mercedes-Benz,GLE,2013,70958.0,Petrol,Automatic,Coimbatore,1226000.0
+Maruti Suzuki,Ertiga,2021,54249.0,Electric,Manual,Ahmedabad,425000.0
+Mahindra,Thar,2017,148973.0,CNG,Automatic,Bhopal,359000.0
+MG,Astor,2023,39171.0,Petrol,Automatic,Chandigarh,1073000.0
+Tata,Zest,2012,139950.0,Electric,Manual,Hyderabad,149000.0
+Hyundai,Aura,2016,20493.0,Petrol,Automatic,Kochi,336000.0
+Nissan,GT-R,2012,6071.0,Electric,Automatic,Nashik,263000.0
+Maruti Suzuki,Baleno,2008,58326.0,CNG,Manual,Mysuru,75000.0
+Volkswagen,Virtus,2019,92753.0,Diesel,Automatic,Visakhapatnam,477000.0
+Mahindra,Marazzo,2014,166680.0,Petrol,Manual,Kochi,184000.0
+Tata,Safari,2014,22970.0,CNG,Automatic,Madurai,252000.0
+Maruti Suzuki,Baleno,2019,115949.0,Diesel,Automatic,Bhopal,290000.0
+Skoda,Kodiaq,2009,118984.0,Electric,Manual,Visakhapatnam,156000.0
+Hyundai,Verna,2021,179877.0,Petrol,Manual,Nashik,377000.0
+Honda,CR-V,2018,70074.0,Diesel,Manual,Kolkata,419000.0
+Hyundai,i20,2022,26740.0,Diesel,Manual,Thiruvananthapuram,616000.0
+Kia,Carens,2010,93890.0,Petrol,Manual,Kochi,111000.0
+Maruti Suzuki,Swift,2012,107715.0,Petrol,Manual,Visakhapatnam,75000.0
+Ford,Endeavour,2014,118286.0,Diesel,Automatic,Ahmedabad,210000.0
+Nissan,GT-R,2013,148624.0,Petrol,Automatic,Delhi,116000.0
+Kia,Carens,2022,5527.0,Petrol,Manual,Lucknow,694000.0
+Maruti Suzuki,Vitara Brezza,2023,106390.0,Petrol,Manual,Madurai,467000.0
+Tata,Safari,2009,151509.0,Diesel,Manual,Vadodara,75000.0
+Kia,Seltos,2015,18155.0,Petrol,Manual,Vadodara,269000.0
+Maruti Suzuki,Ertiga,2008,44605.0,Petrol,Manual,Surat,75000.0
+Kia,Sonet,2014,41680.0,CNG,Manual,Hyderabad,247000.0
+Maruti Suzuki,Swift,2009,137267.0,Diesel,Manual,,75000.0
+Mahindra,BE 6,2009,108504.0,CNG,Manual,Mumbai,127000.0
+Maruti Suzuki,Celerio,2015,91940.0,Petrol,Automatic,Bhopal,167000.0
+Maruti Suzuki,S-Cross,2009,141890.0,CNG,Manual,Kolkata,75000.0
+Volkswagen,Taigun,2012,,Diesel,Manual,Madurai,180000.0
+Kia,Clavis,2016,55094.0,Electric,Manual,,411000.0
+Tata,Nano,2008,7106.0,Petrol,Manual,Kolkata,122000.0
+Nissan,GT-R,2017,160312.0,Petrol,Manual,Thiruvananthapuram,163000.0
+Mercedes-Benz,GLA,2012,59909.0,Petrol,Automatic,Nagpur,1127000.0
+Mercedes-Benz,GLC,2008,46965.0,Petrol,Automatic,Lucknow,832000.0
+Maruti Suzuki,Baleno,2018,137001.0,Petrol,Automatic,Nashik,219000.0
+Maruti Suzuki,S-Cross,2013,76347.0,Diesel,Automatic,Coimbatore,172000.0
+Maruti Suzuki,Baleno,2010,49261.0,Petrol,Manual,Chennai,98000.0
+Maruti Suzuki,Dzire,2023,41345.0,CNG,Automatic,Pune,682000.0
+Maruti Suzuki,Ignis,2015,166641.0,CNG,Manual,Kolkata,92000.0
+Renault,Lodgy,2020,85880.0,CNG,Manual,Bengaluru,287000.0
+Hyundai,i20,2015,69723.0,Petrol,Automatic,Chandigarh,241000.0
+Hyundai,Creta,2009,79710.0,Petrol,Automatic,Agra,115000.0
+Hyundai,i10,2011,163264.0,Petrol,Automatic,,85000.0
+Hyundai,Venue,2021,33273.0,Diesel,Automatic,Mumbai,548000.0
+Maruti Suzuki,Ignis,2017,30933.0,Diesel,Manual,Thiruvananthapuram,260000.0
+BMW,5 Series,2023,100826.0,Diesel,Automatic,Jaipur,3550000.0
+Mahindra,XUV700,2022,177959.0,Petrol,Automatic,Bengaluru,675000.0
+Honda,Amaze,2019,85570.0,Petrol,Automatic,Nagpur,355000.0
+MG,Gloster,2016,69557.0,Diesel,Manual,Patna,366000.0
+Volkswagen,Polo,2010,100547.0,Diesel,Manual,Coimbatore,143000.0
+Mahindra,XUV300,2017,,Petrol,Automatic,Thiruvananthapuram,421000.0
+Skoda,Superb,2017,100352.0,Diesel,Manual,Thiruvananthapuram,378000.0
+Hyundai,Creta,2021,12139.0,Petrol,Manual,Chandigarh,490000.0
+Nissan,Terrano,2015,153537.0,Petrol,Manual,Coimbatore,104000.0
+Kia,Clavis,2013,145596.0,Diesel,Manual,Visakhapatnam,170000.0
+Mercedes-Benz,GLE,2010,20915.0,Diesel,Automatic,Kolkata,1013000.0
+BMW,X3,2008,75053.0,Petrol,Automatic,Jaipur,662000.0
+MG,Astor,2016,82219.0,Electric,Manual,Mumbai,477000.0
+Hyundai,Creta,2022,130626.0,Diesel,Automatic,Kochi,598000.0
+Tata,Harrier,2016,59017.0,Electric,Automatic,Chandigarh,321000.0
+Maruti Suzuki,Swift,2010,147312.0,Diesel,Manual,Hyderabad,75000.0
+Mercedes-Benz,GLA,2023,93202.0,Petrol,Automatic,Mumbai,4944000.0
+Hyundai,Tucson,2019,118947.0,Petrol,Automatic,Kolkata,343000.0
+Renault,Kwid,2014,92905.0,Petrol,Automatic,Chandigarh,134000.0
+BMW,X5,2018,76908.0,Petrol,Automatic,Mumbai,1893000.0
+BMW,X7,2015,90553.0,Petrol,Automatic,Pune,1439000.0
+Maruti Suzuki,Swift,2012,34404.0,Diesel,Manual,Ahmedabad,168000.0
+Toyota,Fortuner,2015,,Diesel,Automatic,Madurai,414000.0
+Volkswagen,Polo,2017,113227.0,Electric,Automatic,Indore,426000.0
+Hyundai,Venue,2009,112966.0,Diesel,Automatic,,135000.0
+Honda,CR-V,2018,115078.0,Petrol,Manual,Lucknow,318000.0
+Kia,Seltos,2014,18394.0,Petrol,Manual,Pune,248000.0
+Maruti Suzuki,Vitara Brezza,2010,162795.0,CNG,Manual,Thiruvananthapuram,75000.0
+Kia,Sonet,2015,102547.0,Diesel,Manual,Mysuru,259000.0
+Hyundai,i20,2021,143878.0,Hybrid,Automatic,Mysuru,498000.0
+Audi,Q7,2022,158577.0,Diesel,Automatic,Chennai,3249000.0
+Honda,Jazz,2014,124454.0,Diesel,Automatic,Vadodara,236000.0
+Maruti Suzuki,Dzire,2010,76333.0,Diesel,Manual,Lucknow,94000.0
+Maruti Suzuki,Dzire,2012,167680.0,CNG,Manual,Chandigarh,75000.0
+Volkswagen,Virtus,2012,52930.0,Diesel,Manual,Nagpur,212000.0
+Maruti Suzuki,Ignis,2013,47362.0,Petrol,Manual,Jaipur,123000.0
+Hyundai,Alcazar,2012,56645.0,Diesel,Manual,Indore,195000.0
+Honda,HR-V,2013,50805.0,Diesel,Automatic,Indore,242000.0
+Ford,Endeavour,2009,7438.0,CNG,Manual,Ahmedabad,152000.0
+Mahindra,Scorpio,2013,56039.0,Petrol,Automatic,Ahmedabad,272000.0
+Maruti Suzuki,Swift,2022,57147.0,Petrol,Manual,Visakhapatnam,434000.0
+Mahindra,Scorpio,2015,50778.0,Petrol,Automatic,Lucknow,327000.0
+Maruti Suzuki,Swift,2012,150919.0,Diesel,Manual,Vadodara,75000.0
+Mahindra,Scorpio-N,2008,43664.0,Diesel,Automatic,Mumbai,207000.0
+Tata,Safari,2011,66829.0,Diesel,Manual,Nashik,152000.0
+Maruti Suzuki,Wagon R,2011,44191.0,Electric,Manual,Mysuru,188000.0
+Maruti Suzuki,Vitara Brezza,2009,96434.0,Diesel,Manual,Bhopal,75000.0
+Audi,A6,2016,45144.0,Diesel,Automatic,Indore,1517000.0
+Mahindra,Scorpio,2015,104937.0,Petrol,Manual,Surat,228000.0
+Renault,Duster,2010,140875.0,Diesel,Manual,,75000.0
+Kia,Carnival,2018,79676.0,Petrol,Manual,Indore,352000.0
+Nissan,GT-R,2017,114640.0,Diesel,Automatic,Nashik,279000.0
+Honda,Amaze,2022,151450.0,Petrol,Manual,Patna,523000.0
+Maruti Suzuki,Swift,2009,21192.0,Petrol,Manual,Madurai,86000.0
+Maruti Suzuki,Alto,2022,167358.0,CNG,Automatic,,442000.0
+Tata,Tigor,2015,96190.0,Diesel,Automatic,Visakhapatnam,228000.0
+Mahindra,Marazzo,2014,163371.0,Petrol,Automatic,Delhi,236000.0
+Maruti Suzuki,Ertiga,2008,19425.0,CNG,Manual,Bengaluru,103000.0
+Maruti Suzuki,Swift,2021,157748.0,Petrol,Manual,Surat,278000.0
+Audi,A6,2021,77843.0,Diesel,Automatic,Kochi,3147000.0
+Maruti Suzuki,Ertiga,2009,18162.0,CNG,Automatic,Kolkata,157000.0
+Maruti Suzuki,Dzire,2010,138523.0,CNG,Automatic,Agra,75000.0
+MG,Astor,2021,117314.0,Diesel,Manual,Pune,647000.0
+Maruti Suzuki,Vitara Brezza,2015,171804.0,Diesel,Manual,Jaipur,112000.0
+Volkswagen,Vento,2023,167057.0,CNG,Manual,Ahmedabad,768000.0
+Mercedes-Benz,S-Class,2019,34602.0,Petrol,Manual,Ahmedabad,2700000.0
+Mahindra,TUV300,2019,113281.0,CNG,Manual,Delhi,500000.0
+MG,Gloster,2011,153293.0,Petrol,Manual,Lucknow,132000.0
+MG,Astor,2017,13611.0,Electric,Manual,Patna,570000.0
+Maruti Suzuki,Dzire,2008,5415.0,Petrol,Automatic,Agra,134000.0
+Renault,Duster,2014,63765.0,Diesel,Automatic,Indore,198000.0
+Nissan,Terrano,2014,43912.0,Diesel,Manual,Jaipur,218000.0
+Maruti Suzuki,Swift,2020,138054.0,Petrol,Manual,Delhi,261000.0
+Hyundai,Verna,2023,165585.0,Petrol,Manual,Chennai,665000.0
+Maruti Suzuki,Vitara Brezza,2016,20701.0,Petrol,Manual,Kochi,229000.0
+Maruti Suzuki,Celerio,2013,175185.0,Petrol,Manual,Nashik,75000.0
+Toyota,Hilux,2023,150895.0,Diesel,Manual,Nashik,964000.0
+Nissan,GT-R,2020,107012.0,Petrol,Automatic,Visakhapatnam,331000.0
+Audi,Q8,2008,71735.0,Diesel,Automatic,,693000.0
+Maruti Suzuki,Wagon R,2019,177022.0,CNG,Automatic,Agra,239000.0
+Mahindra,Bolero,2013,38799.0,Petrol,Manual,Indore,216000.0
+Mercedes-Benz,C-Class,2011,74939.0,Diesel,Automatic,Kochi,1092000.0
+Maruti Suzuki,Ertiga,2022,121565.0,Petrol,Automatic,Madurai,388000.0
+Honda,WR-V,2012,28674.0,Hybrid,Automatic,Chandigarh,284000.0
+Ford,EcoSport,2010,113286.0,Diesel,Manual,Delhi,129000.0
+Mercedes-Benz,GLC,2015,115180.0,Electric,Automatic,Pune,1619000.0
+Skoda,Superb,2011,177580.0,Petrol,Automatic,Jaipur,134000.0
+Hyundai,Aura,2015,75831.0,Electric,Automatic,Jaipur,314000.0
+Volkswagen,Taigun,2011,101815.0,Petrol,Automatic,Pune,166000.0
+Maruti Suzuki,Celerio,2020,5051.0,Petrol,Automatic,Bhopal,361000.0
+Nissan,Kicks,2013,85875.0,Petrol,Manual,Madurai,115000.0
+Skoda,Kushaq,2016,144763.0,Diesel,Manual,Nashik,326000.0
+Maruti Suzuki,Wagon R,2013,102417.0,Hybrid,Manual,Pune,151000.0
+Maruti Suzuki,Wagon R,2014,138180.0,Diesel,Manual,Coimbatore,120000.0
+Maruti Suzuki,Baleno,2013,54574.0,Petrol,Automatic,,146000.0
+Maruti Suzuki,Dzire,2022,153202.0,Petrol,Automatic,Kochi,429000.0
+Hyundai,Aura,2020,77629.0,Hybrid,Automatic,Hyderabad,561000.0
+Maruti Suzuki,Swift,2012,146376.0,Petrol,Automatic,Kolkata,75000.0
+Mahindra,XUV300,2016,26395.0,Petrol,Automatic,Nagpur,364000.0
+Maruti Suzuki,Baleno,2018,62103.0,CNG,Automatic,Thiruvananthapuram,316000.0
+Maruti Suzuki,Ignis,2010,63786.0,Petrol,Automatic,Vadodara,106000.0
+Kia,Sonet,2009,81942.0,Petrol,Automatic,Thiruvananthapuram,116000.0
+Mahindra,Thar,2012,62450.0,Petrol,Automatic,Jaipur,215000.0
+Tata,Punch,2015,5018.0,Petrol,Automatic,Jaipur,299000.0
+Toyota,Hyryder,2023,107342.0,Electric,Manual,Kochi,1173000.0
+Maruti Suzuki,Celerio,2008,129221.0,Petrol,Automatic,Pune,75000.0
+Mercedes-Benz,GLC,2013,142661.0,Diesel,Automatic,Kochi,1254000.0
+Maruti Suzuki,Celerio,2012,56827.0,Diesel,Automatic,Thiruvananthapuram,195000.0
+Hyundai,Tucson,2020,101629.0,Petrol,Manual,Visakhapatnam,395000.0
+Mahindra,Bolero,2012,114446.0,Petrol,Manual,Patna,151000.0
+Maruti Suzuki,Baleno,2016,107476.0,Petrol,Automatic,Hyderabad,201000.0
+Hyundai,Venue,2009,5719.0,Diesel,Automatic,Chandigarh,221000.0
+Toyota,Urban Cruiser,2023,101256.0,Diesel,Automatic,Mumbai,1188000.0
+Mahindra,KUV100,2021,12087.0,Diesel,Manual,Nashik,675000.0
+Maruti Suzuki,S-Cross,2016,103231.0,Petrol,Automatic,Mumbai,194000.0
+Mahindra,Scorpio,2021,117079.0,Diesel,Automatic,Bhopal,567000.0
+Tata,Nexon EV,2022,45332.0,Petrol,Manual,Kochi,480000.0
+Toyota,Camry,2013,161131.0,Petrol,Manual,Patna,217000.0
+Maruti Suzuki,Ignis,2011,16628.0,CNG,Automatic,Ahmedabad,184000.0
+MG,ZS EV,2018,46876.0,Diesel,Automatic,Chennai,561000.0
+Hyundai,i10,2022,155928.0,Petrol,Automatic,Bhopal,517000.0
+Kia,Sonet,2021,26601.0,Diesel,Manual,Coimbatore,623000.0
+Hyundai,Exter,2023,56901.0,Petrol,Manual,Delhi,809000.0
+Mahindra,Scorpio,2015,5189.0,Petrol,Automatic,Jaipur,337000.0
+Nissan,GT-R,2022,62558.0,Diesel,Automatic,Vadodara,502000.0
+Hyundai,Creta,2021,108018.0,Diesel,Manual,Nagpur,433000.0
+Tata,Punch,2017,15101.0,Electric,Manual,Ahmedabad,386000.0
+Mahindra,XUV300,2023,24215.0,Petrol,Manual,Indore,936000.0
+Renault,Kiger,2011,146630.0,Diesel,Manual,Coimbatore,75000.0
+Audi,Q5,2020,83277.0,Diesel,Automatic,Lucknow,2557000.0
+Toyota,Rumion,2009,46745.0,CNG,Manual,Lucknow,216000.0
+Maruti Suzuki,S-Cross,2022,127561.0,Petrol,Automatic,Visakhapatnam,405000.0
+Maruti Suzuki,Swift,2018,19679.0,Diesel,Manual,Lucknow,300000.0
+Volkswagen,Taigun,2015,155401.0,CNG,Manual,Pune,254000.0
+Toyota,Rumion,2012,63951.0,Petrol,Manual,Nagpur,236000.0
+Toyota,Fortuner,2019,8582.0,Petrol,Manual,Nagpur,643000.0
+Tata,Tiago,2008,102994.0,Petrol,Manual,Coimbatore,75000.0
+Kia,Carens,2017,146985.0,Petrol,Automatic,Vadodara,312000.0
+Hyundai,Alcazar,2012,127046.0,Petrol,Manual,Bhopal,96000.0
+Hyundai,Grand i10,2021,,Petrol,Manual,Lucknow,444000.0
+Maruti Suzuki,Wagon R,2020,176457.0,Diesel,Manual,Agra,225000.0
+Nissan,Kicks,2013,143093.0,CNG,Automatic,Kochi,134000.0
+Mahindra,Scorpio-N,2022,109820.0,Hybrid,Automatic,Nashik,754000.0
+Mahindra,Scorpio-N,2008,167219.0,Petrol,Manual,Indore,75000.0
+Volkswagen,Tiguan,2014,134356.0,Diesel,Manual,Indore,229000.0
+Tata,Safari,2014,98005.0,Electric,Manual,Bhopal,200000.0
+Kia,Seltos,2017,67235.0,Hybrid,Automatic,Nagpur,407000.0
+Volkswagen,Virtus,2011,156628.0,Hybrid,Automatic,Kochi,177000.0
+Maruti Suzuki,Baleno,2008,105171.0,CNG,Manual,Mysuru,75000.0
+Tata,Nano,2020,142403.0,CNG,Manual,,329000.0
+Hyundai,Alcazar,2023,124318.0,Petrol,Manual,,649000.0
+Skoda,Kushaq,2009,118996.0,Petrol,Automatic,Chennai,144000.0
+Audi,Q5,2013,27797.0,Diesel,Automatic,Madurai,1267000.0
+Mahindra,Scorpio-N,2023,128441.0,Petrol,Manual,Chandigarh,871000.0
+MG,Comet EV,2013,21944.0,Petrol,Manual,Bengaluru,320000.0
+Nissan,Magnite,2012,169816.0,Diesel,Automatic,Patna,94000.0
+Mahindra,Bolero,2021,54738.0,Petrol,Manual,Delhi,592000.0
+Tata,Tiago,2014,93196.0,CNG,Automatic,Mumbai,207000.0
+Hyundai,i10,2010,63175.0,Petrol,Automatic,Kochi,147000.0
+Toyota,Camry,2021,50534.0,Petrol,Automatic,Patna,691000.0
+Renault,Triber,2010,46423.0,Diesel,Manual,Kochi,127000.0
+Maruti Suzuki,Swift,2012,131233.0,Petrol,Automatic,Agra,76000.0
+MG,Gloster,2022,41681.0,Petrol,Automatic,Coimbatore,827000.0
+Honda,City,2022,172415.0,Petrol,Automatic,Indore,511000.0
+Hyundai,i10,2021,94527.0,Diesel,Manual,Coimbatore,429000.0
+Kia,Sonet,2020,176100.0,Diesel,Manual,Vadodara,382000.0
+Maruti Suzuki,Ertiga,2015,117831.0,Petrol,Manual,Mumbai,122000.0
+Kia,Clavis,2011,65750.0,Diesel,Automatic,Pune,226000.0
+Maruti Suzuki,Wagon R,2008,75975.0,Diesel,Manual,Visakhapatnam,82000.0
+BMW,X5,2014,54671.0,Diesel,Automatic,Nashik,1344000.0
+Mahindra,KUV100,2020,130592.0,Petrol,Automatic,Nagpur,496000.0
+BMW,X3,2012,96956.0,Diesel,Automatic,Chandigarh,948000.0
+Mercedes-Benz,GLA,2023,176381.0,Hybrid,Manual,Visakhapatnam,4289000.0
+Mahindra,Bolero,2021,63616.0,Diesel,Manual,,667000.0
+Renault,Lodgy,2022,146906.0,Diesel,Manual,Kolkata,378000.0
+Volkswagen,Taigun,2019,143663.0,Petrol,Manual,Jaipur,423000.0
+Toyota,Fortuner,2012,147163.0,CNG,Automatic,Chennai,269000.0
+Tata,Harrier,2017,75540.0,Petrol,Automatic,Coimbatore,282000.0
+Hyundai,Tucson,2013,30757.0,Diesel,Automatic,Madurai,246000.0
+Tata,Nexon EV,2014,148431.0,Diesel,Manual,Chennai,147000.0
+Hyundai,i20,2013,24674.0,Petrol,Manual,Kolkata,213000.0
+Hyundai,Venue,2020,160663.0,Electric,Manual,Surat,435000.0
+Kia,Carnival,2010,42077.0,Hybrid,Automatic,Agra,224000.0
+Audi,Q8,2019,110614.0,Petrol,Automatic,Bengaluru,2556000.0
+Toyota,Innova Crysta,2016,172661.0,Petrol,Manual,Indore,352000.0
+Maruti Suzuki,Alto,2015,27766.0,Diesel,Manual,Lucknow,220000.0
+Toyota,Camry,2018,47850.0,Diesel,Automatic,Bengaluru,622000.0
+Maruti Suzuki,Ertiga,2008,161904.0,Hybrid,Manual,Madurai,75000.0
+Maruti Suzuki,Dzire,2013,23722.0,Petrol,Manual,Thiruvananthapuram,155000.0
+Volkswagen,Virtus,2010,111747.0,Petrol,Automatic,Thiruvananthapuram,131000.0
+Maruti Suzuki,Dzire,2014,54665.0,Petrol,Manual,Chennai,149000.0
+Honda,WR-V,2009,104159.0,Diesel,Manual,Surat,107000.0
+Tata,Altroz,2012,31093.0,Petrol,Manual,Nashik,140000.0
+BMW,3 Series,2012,24198.0,Diesel,Automatic,Agra,924000.0
+Hyundai,Creta,2011,20535.0,Petrol,Automatic,Bengaluru,203000.0
+Hyundai,Verna,2013,142845.0,Diesel,Manual,Thiruvananthapuram,139000.0
+Kia,Clavis,2018,56150.0,Petrol,Manual,Pune,411000.0
+Hyundai,Creta,2023,166947.0,Diesel,Manual,,674000.0
+Volkswagen,Taigun,2019,14133.0,Petrol,Automatic,Mumbai,595000.0
+Nissan,Magnite,2016,177413.0,Diesel,Manual,Thiruvananthapuram,149000.0
+Honda,HR-V,2008,127547.0,Hybrid,Manual,Mumbai,97000.0
+Volkswagen,Polo,2015,109365.0,Hybrid,Manual,,297000.0
+Toyota,Rumion,2023,84946.0,CNG,Automatic,Nagpur,1222000.0
+Renault,Kwid,2023,65506.0,Hybrid,Automatic,Ahmedabad,614000.0
+Mercedes-Benz,GLA,2012,,Electric,Automatic,Jaipur,1216000.0
+Kia,Clavis,2008,29336.0,Diesel,Automatic,Chennai,212000.0
+Tata,Harrier,2020,25497.0,Petrol,Manual,Delhi,393000.0
+Honda,Elevate,2010,64870.0,Diesel,Automatic,Bengaluru,218000.0
+BMW,5 Series,2023,76918.0,Petrol,Automatic,,3399000.0
+Skoda,Kushaq,2017,39536.0,Diesel,Manual,Patna,432000.0
+Hyundai,Verna,2022,163996.0,Petrol,Manual,Madurai,463000.0
+MG,Comet EV,2011,113871.0,Diesel,Manual,Mysuru,189000.0
+Mahindra,TUV300,2016,172030.0,Petrol,Manual,Thiruvananthapuram,212000.0
+Mercedes-Benz,GLE,2018,118204.0,Diesel,Automatic,Nagpur,2027000.0
+Hyundai,Aura,2011,179141.0,Hybrid,Automatic,Jaipur,109000.0
+Maruti Suzuki,Celerio,2021,126359.0,Diesel,Manual,Chandigarh,346000.0
+Tata,Nexon EV,2011,29583.0,Diesel,Automatic,Delhi,223000.0
+Maruti Suzuki,Dzire,2009,88744.0,Diesel,Manual,Indore,75000.0
+Skoda,Rapid,2018,120042.0,Diesel,Manual,Kolkata,463000.0
+Audi,A6,2018,103737.0,Diesel,Automatic,Jaipur,2076000.0
+Toyota,Camry,2017,66775.0,Petrol,Manual,Agra,459000.0
+Hyundai,Verna,2013,25905.0,Diesel,Manual,Visakhapatnam,245000.0
+Tata,Punch,2008,9574.0,Diesel,Automatic,Bengaluru,212000.0
+Ford,Figo,2018,157352.0,Diesel,Automatic,,339000.0
+Renault,Kwid,2015,114844.0,Petrol,Automatic,Mysuru,146000.0
+Hyundai,Grand i10,2020,41764.0,Petrol,Automatic,Indore,449000.0
+Hyundai,i20,2012,132976.0,Petrol,Automatic,Visakhapatnam,135000.0
+Ford,Endeavour,2023,55400.0,Petrol,Manual,Bhopal,645000.0
+Hyundai,Grand i10,2010,113877.0,Petrol,Manual,Vadodara,75000.0
+Tata,Tiago,2022,93304.0,Petrol,Manual,Kolkata,471000.0
+Hyundai,Creta,2016,31576.0,Diesel,Automatic,Thiruvananthapuram,348000.0
+MG,Astor,2023,34144.0,Diesel,Manual,Vadodara,1125000.0
+Tata,Altroz,2011,99138.0,Electric,Automatic,Lucknow,187000.0
+Honda,Jazz,2010,27593.0,Petrol,Manual,Indore,148000.0
+BMW,7 Series,2013,137192.0,Electric,Automatic,Coimbatore,1051000.0
+Nissan,GT-R,2011,146112.0,CNG,Manual,Chennai,75000.0
+Mahindra,Thar,2016,158191.0,Diesel,Automatic,Delhi,341000.0
+Maruti Suzuki,Ignis,2008,72986.0,Electric,Manual,Hyderabad,135000.0
+Renault,Kwid,2022,38743.0,Electric,Automatic,Jaipur,503000.0
+Hyundai,Exter,2023,21868.0,Petrol,Automatic,Thiruvananthapuram,718000.0
+Skoda,Kushaq,2020,130850.0,CNG,Manual,Lucknow,541000.0
+Toyota,Innova Crysta,2009,16850.0,Petrol,Automatic,Nagpur,228000.0
+Volkswagen,Vento,2018,161287.0,Petrol,Automatic,Kolkata,376000.0
+Nissan,Kicks,2021,163727.0,Diesel,Manual,Vadodara,328000.0
+Mahindra,XUV700,2023,134169.0,Diesel,Manual,Kolkata,899000.0
+Mercedes-Benz,E-Class,2018,108127.0,Electric,Automatic,Bengaluru,2517000.0
+Audi,Q7,2016,93340.0,Diesel,Automatic,Jaipur,1703000.0
+Mercedes-Benz,C-Class,2021,,Petrol,Automatic,Nagpur,3139000.0
+Mahindra,TUV300,2009,174914.0,Diesel,Manual,Delhi,84000.0
+Hyundai,i20,2017,71421.0,Petrol,Manual,Chennai,313000.0
+Maruti Suzuki,S-Cross,2020,120475.0,CNG,Manual,Ahmedabad,278000.0
+MG,ZS EV,2014,8825.0,Electric,Automatic,Chennai,439000.0
+Skoda,Kodiaq,2019,27601.0,Petrol,Automatic,Mysuru,534000.0
+Tata,Nano,2019,71097.0,Petrol,Automatic,Ahmedabad,371000.0
+Renault,Triber,2022,153616.0,Diesel,Automatic,Vadodara,399000.0
+Renault,Kwid,2011,116595.0,Diesel,Manual,Nashik,75000.0
+Toyota,Camry,2022,131800.0,Diesel,Manual,Indore,949000.0
+Toyota,Camry,2015,126739.0,Diesel,Automatic,Patna,403000.0
+Maruti Suzuki,Ertiga,2016,151696.0,Diesel,Manual,Coimbatore,138000.0
+Tata,Tiago,2020,95218.0,Electric,Automatic,Jaipur,411000.0
+BMW,3 Series,2011,95932.0,Diesel,Automatic,Kochi,907000.0
+Maruti Suzuki,Ignis,2011,102409.0,Petrol,Manual,Mysuru,75000.0
+Audi,A6,2021,,Petrol,Automatic,Nagpur,2928000.0
+Toyota,Innova Crysta,2013,21127.0,Petrol,Manual,Mumbai,346000.0
+Volkswagen,Polo,2017,46514.0,CNG,Automatic,Patna,438000.0
+Kia,Clavis,2009,56188.0,Petrol,Manual,Pune,115000.0
+Kia,Seltos,2014,45397.0,CNG,Automatic,Kolkata,321000.0
+Hyundai,Creta,2015,72008.0,Diesel,Automatic,Coimbatore,302000.0
+Volkswagen,Vento,2016,13645.0,Petrol,Automatic,Chennai,379000.0
+Hyundai,Tucson,2009,83647.0,Petrol,Manual,Bengaluru,86000.0
+Honda,City,2022,163337.0,Petrol,Manual,Chandigarh,565000.0
+Volkswagen,Vento,2017,7781.0,Hybrid,Automatic,,526000.0
+Hyundai,Exter,2015,126265.0,Diesel,Automatic,Surat,251000.0
+Volkswagen,Vento,2013,122296.0,Diesel,Automatic,Coimbatore,267000.0
+Mahindra,BE 6,2019,138001.0,Diesel,Automatic,Kochi,476000.0
+Renault,Triber,2020,88301.0,Petrol,Automatic,Vadodara,273000.0
+Mahindra,XUV300,2021,143078.0,Diesel,Manual,,577000.0
+Nissan,GT-R,2023,5424.0,Petrol,Manual,Kochi,634000.0
+Honda,Elevate,2010,177596.0,Petrol,Manual,Coimbatore,75000.0
+MG,Astor,2009,125045.0,Diesel,Automatic,Jaipur,175000.0
+Tata,Nexon,2010,69277.0,Electric,Manual,Ahmedabad,184000.0
+Kia,Sonet,2008,116113.0,Petrol,Automatic,Pune,94000.0
+Hyundai,i20,2016,62352.0,CNG,Manual,Hyderabad,293000.0
+BMW,X5,2015,93047.0,Petrol,Manual,Bhopal,1306000.0
+Volkswagen,Tiguan,2018,151498.0,Petrol,Automatic,Vadodara,372000.0
+Skoda,Octavia,2019,171359.0,Petrol,Automatic,Kolkata,472000.0
+Maruti Suzuki,Vitara Brezza,2014,161535.0,Diesel,Automatic,Jaipur,125000.0
+Mercedes-Benz,S-Class,2009,166431.0,Electric,Automatic,Chennai,898000.0
+Mercedes-Benz,GLE,2016,80348.0,Diesel,Automatic,Nagpur,1643000.0
+Toyota,Urban Cruiser,2023,55697.0,Diesel,Manual,Chandigarh,1268000.0
+Maruti Suzuki,Alto,2008,84149.0,Petrol,Manual,Ahmedabad,75000.0
+Tata,Zest,2016,46585.0,Diesel,Manual,Indore,278000.0
+Mercedes-Benz,GLA,2021,68305.0,Diesel,Automatic,Bengaluru,3430000.0
+Maruti Suzuki,Ignis,2011,105578.0,Petrol,Manual,Indore,75000.0
+Tata,Safari,2010,51696.0,Hybrid,Automatic,Delhi,198000.0
+Nissan,Terrano,2013,,Diesel,Manual,Lucknow,127000.0
+Hyundai,Tucson,2012,97799.0,Petrol,Automatic,Visakhapatnam,138000.0
+Renault,Kwid,2010,66049.0,Diesel,Manual,Bengaluru,121000.0
+Maruti Suzuki,Baleno,2017,62304.0,Diesel,Manual,Indore,259000.0
+Tata,Safari,2008,138206.0,Diesel,Manual,Ahmedabad,75000.0
+Renault,Lodgy,2010,83727.0,CNG,Manual,Mumbai,75000.0
+Kia,Sonet,2016,15133.0,Diesel,Manual,Kolkata,344000.0
+Maruti Suzuki,Ignis,2013,19426.0,Petrol,Manual,Vadodara,159000.0
+Renault,Kwid,2008,108870.0,Petrol,Automatic,Kochi,75000.0
+Hyundai,i10,2009,46815.0,CNG,Manual,Kolkata,139000.0
+MG,Gloster,2012,103156.0,Electric,Manual,Bengaluru,300000.0
+Maruti Suzuki,Wagon R,2010,156770.0,Diesel,Automatic,Patna,76000.0
+Honda,CR-V,2020,132422.0,Petrol,Manual,Coimbatore,382000.0
+Renault,Triber,2008,159672.0,Petrol,Automatic,Surat,75000.0
+BMW,X3,2009,92762.0,Petrol,Automatic,Hyderabad,697000.0
+Mercedes-Benz,GLC,2017,167509.0,Petrol,Automatic,Ahmedabad,1834000.0
+Skoda,Slavia,2017,79975.0,Electric,Automatic,Kolkata,507000.0
+Maruti Suzuki,Vitara Brezza,2017,70035.0,Petrol,Automatic,Ahmedabad,239000.0
+Toyota,Urban Cruiser,2008,47898.0,Petrol,Manual,Patna,149000.0
+Tata,Harrier,2018,41158.0,Petrol,Manual,Nagpur,295000.0
+Honda,HR-V,2012,32268.0,Petrol,Automatic,Thiruvananthapuram,232000.0
+Maruti Suzuki,Ignis,2018,173859.0,Petrol,Manual,Lucknow,141000.0
+Hyundai,i20,2023,109913.0,Petrol,Manual,Pune,745000.0
+Volkswagen,Virtus,2011,99200.0,Petrol,Manual,Kolkata,141000.0
+Maruti Suzuki,Alto,2008,87565.0,Petrol,Manual,Vadodara,75000.0
+Kia,Carens,2012,120052.0,CNG,Manual,Agra,135000.0
+Maruti Suzuki,Alto,2017,154058.0,Petrol,Manual,Patna,128000.0
+Maruti Suzuki,Ignis,2009,154874.0,Diesel,Manual,Bhopal,75000.0
+Hyundai,Creta,2013,156409.0,Diesel,Manual,Kolkata,147000.0
+Mercedes-Benz,GLA,2019,44732.0,Petrol,Automatic,Chennai,2428000.0
+Hyundai,Grand i10,2009,,Diesel,Automatic,Agra,80000.0
+Hyundai,Tucson,2019,169196.0,Diesel,Manual,Coimbatore,308000.0
+Renault,Triber,2023,110363.0,Petrol,Manual,,470000.0
+Hyundai,Tucson,2011,103453.0,Diesel,Automatic,Kolkata,170000.0
+Hyundai,i20,2020,166356.0,Hybrid,Manual,Mysuru,387000.0
+Kia,Carnival,2016,178553.0,Petrol,Automatic,Lucknow,228000.0
+Nissan,Terrano,2010,35384.0,Petrol,Manual,Delhi,103000.0
+Audi,Q7,2022,41417.0,Diesel,Automatic,Indore,3623000.0
+Honda,City,2017,86141.0,Petrol,Manual,Nagpur,297000.0
+Toyota,Camry,2022,141421.0,Petrol,Manual,Pune,898000.0
+Maruti Suzuki,Dzire,2009,155193.0,Diesel,Manual,Mysuru,75000.0
+Hyundai,Creta,2022,105079.0,Diesel,Automatic,Pune,670000.0
+MG,Gloster,2014,107769.0,Petrol,Automatic,Pune,287000.0
+Ford,EcoSport,2014,123414.0,Petrol,Automatic,Chandigarh,194000.0
+Volkswagen,Polo,2023,83033.0,Petrol,Automatic,Chennai,829000.0
+Maruti Suzuki,S-Cross,2009,21219.0,Petrol,Automatic,Patna,135000.0
+Mahindra,TUV300,2016,169993.0,Electric,Manual,Delhi,345000.0
+Tata,Safari,2019,111993.0,Electric,Automatic,Bhopal,355000.0
+Hyundai,Venue,2016,116466.0,Petrol,Automatic,Thiruvananthapuram,229000.0
+Hyundai,i20,2012,26071.0,Petrol,Manual,Hyderabad,195000.0
+Honda,WR-V,2017,128950.0,Diesel,Manual,Vadodara,302000.0
+Mahindra,Bolero,2010,67607.0,Diesel,Manual,Pune,192000.0
+Maruti Suzuki,Wagon R,2022,12197.0,CNG,Automatic,Ahmedabad,562000.0
+Renault,Triber,2014,79658.0,Diesel,Manual,Bengaluru,162000.0
+Tata,Tigor,2008,,Petrol,Automatic,Agra,81000.0
+Hyundai,Grand i10,2015,17227.0,CNG,Manual,Ahmedabad,309000.0
+Mahindra,BE 6,2014,80186.0,Electric,Manual,Patna,280000.0
+Mahindra,BE 6,2022,101742.0,Electric,Manual,Lucknow,734000.0
+Hyundai,Verna,2017,137046.0,Petrol,Automatic,Ahmedabad,294000.0
+Maruti Suzuki,Vitara Brezza,2009,12784.0,Diesel,Automatic,Kochi,172000.0
+Honda,Jazz,2018,30650.0,Petrol,Manual,Hyderabad,366000.0
+Kia,EV6,2014,86451.0,Petrol,Automatic,Indore,238000.0
+Hyundai,Venue,2017,21767.0,Diesel,Automatic,Thiruvananthapuram,422000.0
+Audi,Q8,2022,60919.0,Hybrid,Automatic,Bengaluru,3454000.0
+Mahindra,BE 6,2019,137597.0,CNG,Automatic,Kolkata,442000.0
+Maruti Suzuki,S-Cross,2022,102192.0,Diesel,Manual,Lucknow,469000.0
+Toyota,Urban Cruiser,2009,17402.0,Diesel,Manual,Chennai,269000.0
+Volkswagen,Tiguan,2023,138510.0,Petrol,Automatic,Mumbai,994000.0
+Maruti Suzuki,S-Cross,2010,30634.0,Petrol,Automatic,Visakhapatnam,133000.0
+Hyundai,Exter,2019,171857.0,Petrol,Automatic,Nashik,338000.0
+Skoda,Slavia,2015,80589.0,Petrol,Manual,Patna,257000.0
+Mercedes-Benz,E-Class,2017,90017.0,Electric,Automatic,Delhi,2046000.0
+Renault,Duster,2013,62544.0,Petrol,Automatic,Visakhapatnam,145000.0
+Nissan,Terrano,2017,90265.0,Petrol,Automatic,Indore,250000.0
+Audi,Q8,2011,94102.0,Electric,Automatic,Patna,994000.0
+Tata,Tigor,2017,112089.0,CNG,Manual,Patna,209000.0
+Tata,Nano,2010,118174.0,CNG,Automatic,Visakhapatnam,99000.0
+Tata,Tigor,2010,118316.0,Petrol,Automatic,Kolkata,93000.0
+Hyundai,Venue,2009,130305.0,Diesel,Automatic,Vadodara,116000.0
+Honda,HR-V,2019,127850.0,Diesel,Automatic,Thiruvananthapuram,415000.0
+Skoda,Octavia,2009,165074.0,Diesel,Manual,Bengaluru,115000.0
+Volkswagen,Virtus,2019,60020.0,Petrol,Manual,Patna,448000.0
+Toyota,Rumion,2010,145657.0,Petrol,Manual,Visakhapatnam,141000.0
+Hyundai,Aura,2023,50798.0,Diesel,Automatic,Nashik,821000.0
+Ford,Figo,2008,160092.0,Diesel,Automatic,Vadodara,75000.0
+Honda,WR-V,2017,147624.0,Petrol,Automatic,Bengaluru,282000.0
+Skoda,Superb,2011,96133.0,Diesel,Manual,Nagpur,188000.0
+Kia,EV6,2019,177420.0,Diesel,Manual,Jaipur,389000.0
+Volkswagen,Taigun,2008,179798.0,Diesel,Manual,Vadodara,75000.0
+Tata,Tiago,2011,47876.0,Petrol,Manual,Lucknow,125000.0
+Maruti Suzuki,Swift,2019,128229.0,Electric,Manual,Coimbatore,282000.0
+Maruti Suzuki,Vitara Brezza,2014,83267.0,Petrol,Manual,Patna,123000.0
+Mercedes-Benz,A-Class,2008,116841.0,Diesel,Automatic,Bhopal,763000.0
+Volkswagen,Vento,2008,28997.0,Petrol,Manual,Hyderabad,143000.0
+Kia,Carens,2022,67104.0,Diesel,Manual,Coimbatore,711000.0
+Hyundai,Grand i10,2018,20688.0,Petrol,Manual,Lucknow,338000.0
+Honda,City,2020,131484.0,Hybrid,Manual,Mysuru,455000.0
+Mahindra,KUV100,2021,58203.0,Diesel,Manual,Mysuru,650000.0
+Nissan,GT-R,2020,104345.0,Diesel,Automatic,Mysuru,353000.0
+Toyota,Fortuner,2009,112276.0,Diesel,Automatic,Chennai,240000.0
+Volkswagen,Polo,2022,122278.0,Diesel,Manual,Kolkata,654000.0
+Nissan,Kicks,2010,131682.0,CNG,Manual,Madurai,75000.0
+MG,Comet EV,2019,59476.0,Diesel,Automatic,Vadodara,651000.0
+BMW,X7,2022,79099.0,Petrol,Automatic,Pune,3318000.0
+Maruti Suzuki,Vitara Brezza,2011,154010.0,CNG,Manual,Madurai,75000.0
+Skoda,Superb,2017,137624.0,Diesel,Manual,Mumbai,380000.0
+Maruti Suzuki,Wagon R,2010,161007.0,Petrol,Manual,Hyderabad,75000.0
+Nissan,GT-R,2019,39062.0,CNG,Automatic,Chandigarh,367000.0
+Maruti Suzuki,Baleno,2015,43585.0,Petrol,Manual,Chandigarh,173000.0
+Mahindra,BE 6,2013,129011.0,Diesel,Manual,Chandigarh,189000.0
+Tata,Harrier,2021,19202.0,Petrol,Manual,Nashik,424000.0
+Tata,Nexon,2017,141123.0,CNG,Manual,Delhi,221000.0
+Tata,Punch,2011,29180.0,Petrol,Automatic,Nagpur,168000.0
+BMW,3 Series,2019,37934.0,Electric,Automatic,Coimbatore,2179000.0
+Kia,Carnival,2014,140630.0,Diesel,Manual,Indore,193000.0
+Maruti Suzuki,Celerio,2012,136692.0,Petrol,Manual,Madurai,75000.0
+Kia,Clavis,2021,98554.0,Hybrid,Automatic,Bhopal,569000.0
+Tata,Punch,2017,117882.0,Petrol,Automatic,Lucknow,235000.0
+Tata,Punch,2020,49280.0,Diesel,Automatic,Vadodara,444000.0
+Audi,A4,2014,,Petrol,Automatic,,1322000.0
+Maruti Suzuki,Wagon R,2014,58380.0,Petrol,Automatic,Indore,176000.0
+MG,ZS EV,2010,116547.0,Diesel,Automatic,Lucknow,228000.0
+Kia,Clavis,2010,61973.0,Hybrid,Automatic,Mumbai,253000.0
+Maruti Suzuki,Ignis,2014,117024.0,Petrol,Automatic,Mumbai,134000.0
+Kia,Clavis,2023,171974.0,Diesel,Automatic,Pune,778000.0
+Ford,Aspire,2018,56656.0,Petrol,Manual,Nashik,315000.0
+Skoda,Slavia,2018,73776.0,Diesel,Manual,Bhopal,507000.0
+Renault,Lodgy,2017,121128.0,Petrol,Manual,Nashik,136000.0
+Mahindra,BE 6,2018,85912.0,Hybrid,Manual,Pune,460000.0
+Tata,Nexon,2008,56128.0,Petrol,Automatic,Coimbatore,101000.0
+Hyundai,i10,2023,111649.0,Hybrid,Automatic,Madurai,766000.0
+Mahindra,Thar,2015,120117.0,Petrol,Automatic,,284000.0
+Hyundai,i10,2009,127082.0,Diesel,Automatic,Visakhapatnam,105000.0
+Tata,Nano,2023,98787.0,Diesel,Automatic,Thiruvananthapuram,659000.0
+Ford,Aspire,2019,70124.0,CNG,Automatic,Bhopal,405000.0
+Kia,Carens,2009,158223.0,Petrol,Automatic,Lucknow,75000.0
+Kia,Carnival,2010,73345.0,CNG,Automatic,Kochi,168000.0
+Maruti Suzuki,Baleno,2009,22801.0,Diesel,Automatic,Nashik,170000.0
+Renault,Kwid,2022,83027.0,Diesel,Automatic,Bhopal,424000.0
+Maruti Suzuki,Ertiga,2008,60619.0,Hybrid,Automatic,Madurai,123000.0
+Tata,Tiago,2018,49494.0,Diesel,Automatic,Nagpur,345000.0
+Skoda,Superb,2015,139295.0,CNG,Manual,Mumbai,283000.0
+Hyundai,Grand i10,2016,94218.0,Petrol,Automatic,Hyderabad,289000.0
+Tata,Zest,2009,,Petrol,Manual,Indore,128000.0
+Mercedes-Benz,E-Class,2010,45131.0,Diesel,Automatic,Kolkata,1119000.0
+Tata,Altroz,2022,126497.0,Electric,Manual,Hyderabad,590000.0
+Kia,Seltos,2019,111067.0,Petrol,Automatic,Coimbatore,430000.0
+BMW,X5,2020,18068.0,Electric,Automatic,Lucknow,2376000.0
+BMW,X1,2011,69046.0,Petrol,Automatic,Mysuru,909000.0
+Maruti Suzuki,Ignis,2018,91700.0,Petrol,Manual,Kolkata,234000.0
+Mahindra,Marazzo,2015,9708.0,CNG,Manual,Mumbai,375000.0
+Maruti Suzuki,Celerio,2015,87628.0,Petrol,Automatic,Patna,161000.0
+Skoda,Octavia,2008,144380.0,Petrol,Manual,Kochi,75000.0
+Maruti Suzuki,Baleno,2014,130934.0,Electric,Manual,Chandigarh,162000.0
+Tata,Altroz,2008,63694.0,Diesel,Manual,Madurai,104000.0
+Maruti Suzuki,Vitara Brezza,2010,16344.0,Diesel,Manual,Coimbatore,164000.0
+Renault,Lodgy,2014,152711.0,Petrol,Manual,Pune,75000.0
+Honda,City,2008,137963.0,Diesel,Manual,Bengaluru,77000.0
+Tata,Safari,2010,,CNG,Automatic,Visakhapatnam,137000.0
+Honda,City,2010,101939.0,CNG,Manual,Delhi,117000.0
+Hyundai,Creta,2015,27507.0,Petrol,Manual,Thiruvananthapuram,260000.0
+Maruti Suzuki,S-Cross,2022,150614.0,CNG,Automatic,Bengaluru,475000.0
+Hyundai,Verna,2014,100515.0,Petrol,Manual,Hyderabad,182000.0
+Maruti Suzuki,Wagon R,2017,138659.0,Diesel,Automatic,Indore,233000.0
+Toyota,Hilux,2008,107114.0,Petrol,Automatic,Chennai,173000.0
+Renault,Kwid,2010,5992.0,CNG,Manual,Patna,123000.0
+Tata,Harrier,2009,126559.0,Diesel,Automatic,Patna,88000.0
+Kia,EV6,2022,154710.0,Diesel,Automatic,Madurai,659000.0
+Maruti Suzuki,Swift,2022,29715.0,CNG,Automatic,Pune,544000.0
+Kia,Carens,2019,56069.0,Petrol,Automatic,Pune,474000.0
+Maruti Suzuki,Vitara Brezza,2008,94299.0,Diesel,Manual,Visakhapatnam,75000.0
+Mercedes-Benz,GLE,2020,92964.0,Diesel,Automatic,Ahmedabad,3164000.0
+Hyundai,Verna,2022,138140.0,Petrol,Automatic,Vadodara,557000.0
+Mercedes-Benz,GLC,2023,90977.0,Petrol,Automatic,Madurai,4625000.0
+Hyundai,Verna,2023,12882.0,CNG,Manual,Lucknow,801000.0
+Kia,Carnival,2017,20362.0,Petrol,Manual,Visakhapatnam,325000.0
+Hyundai,Venue,2022,166403.0,Petrol,Manual,Jaipur,523000.0
+Kia,Clavis,2011,107678.0,Petrol,Automatic,Coimbatore,149000.0
+MG,Hector,2020,89564.0,Hybrid,Manual,Nashik,653000.0
+Audi,A4,2009,131187.0,Petrol,Automatic,Delhi,854000.0
+Honda,HR-V,2022,13806.0,Diesel,Automatic,Delhi,797000.0
+Kia,Clavis,2019,73446.0,Hybrid,Manual,Chandigarh,423000.0
+Kia,Carens,2018,50819.0,Petrol,Automatic,Jaipur,378000.0
+Toyota,Fortuner,2011,79363.0,CNG,Manual,Mumbai,229000.0
+Hyundai,Alcazar,2020,52201.0,Hybrid,Manual,Indore,455000.0
+Kia,Carens,2008,9447.0,Diesel,Automatic,Coimbatore,202000.0
+Hyundai,Alcazar,2018,65977.0,CNG,Manual,Kolkata,377000.0
+Ford,Endeavour,2012,122537.0,Petrol,Automatic,Jaipur,134000.0
+Maruti Suzuki,Ertiga,2011,151342.0,Diesel,Automatic,Bhopal,87000.0
+Volkswagen,Virtus,2018,84317.0,Diesel,Manual,Patna,392000.0
+Maruti Suzuki,Baleno,2020,152636.0,Diesel,Manual,Bengaluru,298000.0
+MG,Hector,2019,75220.0,Petrol,Manual,Indore,530000.0
+Renault,Lodgy,2017,22401.0,Diesel,Manual,Hyderabad,291000.0
+Maruti Suzuki,Dzire,2020,129768.0,Electric,Manual,Chennai,324000.0
+Honda,Elevate,2021,178531.0,Diesel,Manual,Jaipur,446000.0
+Maruti Suzuki,S-Cross,2015,130670.0,Diesel,Manual,Vadodara,133000.0
+BMW,3 Series,2022,46994.0,Hybrid,Automatic,Agra,3199000.0
+Tata,Tiago,2014,110021.0,Electric,Automatic,Agra,227000.0
+MG,Astor,2011,94792.0,Petrol,Automatic,Bhopal,215000.0
+Volkswagen,Virtus,2020,113991.0,Petrol,Manual,Agra,480000.0
+Maruti Suzuki,Wagon R,2023,118298.0,Petrol,Automatic,Chandigarh,572000.0
+Volkswagen,Tiguan,2010,75185.0,Petrol,Manual,Mumbai,137000.0
+Hyundai,Grand i10,2014,30147.0,Petrol,Manual,Delhi,218000.0
+Tata,Zest,2010,132767.0,Diesel,Automatic,Madurai,114000.0
+Hyundai,Aura,2022,7594.0,Petrol,Manual,Delhi,614000.0
+Skoda,Kodiaq,2009,122618.0,Petrol,Manual,Pune,106000.0
+Skoda,Kodiaq,2021,131822.0,Petrol,Automatic,Agra,608000.0
+Maruti Suzuki,S-Cross,2020,159405.0,Diesel,Automatic,Ahmedabad,292000.0
+Hyundai,Verna,2008,129628.0,Petrol,Automatic,Kolkata,75000.0
+Tata,Safari,2009,34350.0,Petrol,Manual,Ahmedabad,108000.0
+Hyundai,i20,2017,,Petrol,Automatic,Visakhapatnam,320000.0
+Maruti Suzuki,Baleno,2013,88762.0,Petrol,Manual,Hyderabad,101000.0
+Maruti Suzuki,Vitara Brezza,2013,143572.0,Diesel,Manual,Bhopal,90000.0
+Volkswagen,Vento,2010,46541.0,Petrol,Manual,Visakhapatnam,169000.0
+Tata,Nano,2013,87865.0,Petrol,Manual,Patna,109000.0
+Maruti Suzuki,Alto,2014,20161.0,Petrol,Manual,Bhopal,155000.0
+Skoda,Octavia,2020,133379.0,Petrol,Manual,Kochi,474000.0
+Kia,Clavis,2012,105628.0,Diesel,Automatic,Chennai,232000.0
+Maruti Suzuki,Ertiga,2014,92542.0,Petrol,Automatic,Delhi,161000.0
+Hyundai,Alcazar,2019,81368.0,Electric,Automatic,Kolkata,521000.0
+Maruti Suzuki,Ertiga,2021,131026.0,Electric,Manual,Indore,387000.0
+Ford,EcoSport,2022,94074.0,Diesel,Manual,Bhopal,551000.0
+Skoda,Octavia,2017,127448.0,Petrol,Manual,Surat,341000.0
+Volkswagen,Taigun,2014,21472.0,Petrol,Manual,Mumbai,282000.0
+Tata,Punch,2009,61543.0,Petrol,Manual,Madurai,80000.0
+Tata,Nexon,2022,102155.0,Electric,Manual,Bengaluru,629000.0
+Maruti Suzuki,Ertiga,2014,34968.0,Petrol,Manual,Mysuru,158000.0
+Ford,EcoSport,2017,77321.0,Petrol,Manual,Pune,269000.0
+Audi,A4,2017,70896.0,Diesel,Automatic,Kolkata,2045000.0
+Tata,Punch,2021,29346.0,Petrol,Automatic,Visakhapatnam,459000.0
+Mahindra,BE 6,2009,116761.0,CNG,Automatic,Kochi,144000.0
+Nissan,GT-R,2017,91973.0,Petrol,Manual,Surat,205000.0
+Renault,Duster,2017,99764.0,Petrol,Automatic,Madurai,174000.0
+Hyundai,Tucson,2014,131283.0,Petrol,Automatic,Pune,185000.0
+Honda,HR-V,2010,106173.0,Petrol,Manual,Delhi,94000.0
+Maruti Suzuki,Baleno,2015,153455.0,Diesel,Manual,Nashik,135000.0
+Hyundai,Aura,2019,129403.0,Petrol,Automatic,Nashik,321000.0
+Audi,Q7,2008,168122.0,Petrol,Automatic,Lucknow,629000.0
+Renault,Kwid,2009,,Diesel,Automatic,Jaipur,173000.0
+Maruti Suzuki,Ertiga,2011,54956.0,Petrol,Manual,Visakhapatnam,91000.0
+Hyundai,i20,2012,151889.0,Diesel,Manual,Thiruvananthapuram,107000.0
+Maruti Suzuki,Baleno,2020,165036.0,Petrol,Manual,Lucknow,238000.0
+Maruti Suzuki,Baleno,2009,45213.0,Petrol,Manual,Bhopal,75000.0
+Hyundai,Exter,2013,167008.0,Petrol,Automatic,Lucknow,114000.0
+Skoda,Rapid,2010,30035.0,Diesel,Manual,Jaipur,231000.0
+Maruti Suzuki,Vitara Brezza,2008,73737.0,Diesel,Manual,Patna,85000.0
+Renault,Triber,2018,176361.0,Diesel,Automatic,Chandigarh,198000.0
+Mahindra,BE 6,2023,155279.0,Petrol,Manual,Hyderabad,837000.0
+Maruti Suzuki,Dzire,2023,69948.0,Hybrid,Manual,Nashik,580000.0
+Maruti Suzuki,Baleno,2019,92154.0,Petrol,Manual,Ahmedabad,237000.0
+Maruti Suzuki,Wagon R,2009,65178.0,Diesel,Manual,Pune,113000.0
+Audi,Q5,2011,145741.0,Diesel,Automatic,Ahmedabad,1063000.0
+Mahindra,Scorpio,2015,111615.0,Diesel,Manual,Kochi,277000.0
+Skoda,Kushaq,2014,57693.0,Diesel,Automatic,Pune,346000.0
+Kia,Sonet,2014,166108.0,Petrol,Manual,Agra,131000.0
+Maruti Suzuki,Ignis,2020,120784.0,Petrol,Automatic,Visakhapatnam,283000.0
+Audi,Q3,2021,176589.0,Diesel,Automatic,Vadodara,2703000.0
+Tata,Nexon EV,2019,157834.0,Electric,Automatic,Mumbai,360000.0
+Honda,City,2022,98779.0,Petrol,Automatic,Mysuru,569000.0
+Mahindra,KUV100,2008,61632.0,Petrol,Manual,Ahmedabad,105000.0
+Maruti Suzuki,Alto,2010,171926.0,CNG,Automatic,,75000.0
+Kia,Carens,2023,37784.0,CNG,Automatic,Kochi,809000.0
+Honda,Amaze,2015,82355.0,Petrol,Automatic,Coimbatore,234000.0
+Mahindra,XUV300,2012,20091.0,Electric,Automatic,Thiruvananthapuram,339000.0
+Mercedes-Benz,E-Class,2021,178613.0,Diesel,Automatic,Kochi,2912000.0
+Kia,Seltos,2018,126946.0,Electric,Automatic,Thiruvananthapuram,440000.0
+Hyundai,i20,2008,110149.0,Petrol,Manual,Bhopal,75000.0
+Mercedes-Benz,GLA,2016,113484.0,Diesel,Automatic,Bhopal,1797000.0
+Maruti Suzuki,Vitara Brezza,2017,94468.0,CNG,Manual,,191000.0
+Maruti Suzuki,Vitara Brezza,2009,98481.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Renault,Kiger,2011,99672.0,Diesel,Automatic,Bhopal,110000.0
+Renault,Duster,2016,113034.0,Diesel,Automatic,Nashik,216000.0
+Maruti Suzuki,Swift,2011,166778.0,Petrol,Manual,Delhi,75000.0
+Renault,Kwid,2021,17366.0,Petrol,Automatic,Ahmedabad,429000.0
+Volkswagen,Tiguan,2020,161723.0,Diesel,Manual,Pune,510000.0
+Hyundai,i10,2019,47380.0,Diesel,Automatic,Jaipur,411000.0
+Tata,Tigor,2013,118570.0,Electric,Manual,Agra,183000.0
+Hyundai,i10,2016,52266.0,Petrol,Automatic,Agra,275000.0
+Renault,Kiger,2020,98077.0,Diesel,Automatic,Kolkata,311000.0
+Maruti Suzuki,S-Cross,2013,6737.0,Hybrid,Manual,Hyderabad,226000.0
+Toyota,Hilux,2014,68545.0,Petrol,Manual,Hyderabad,352000.0
+Tata,Tigor,2014,117271.0,Diesel,Manual,Kochi,152000.0
+Ford,Figo,2013,95404.0,Petrol,Manual,Bhopal,129000.0
+Maruti Suzuki,Ertiga,2018,135388.0,Petrol,Automatic,Pune,242000.0
+Hyundai,Aura,2016,27413.0,Electric,Manual,,400000.0
+Kia,Clavis,2014,124104.0,Diesel,Manual,Kochi,217000.0
+Kia,Carens,2016,150299.0,Diesel,Automatic,Agra,286000.0
+Nissan,GT-R,2019,83996.0,Petrol,Manual,Delhi,327000.0
+Mahindra,XUV300,2009,33063.0,Diesel,Automatic,Indore,204000.0
+Ford,Freestyle,2015,75875.0,Petrol,Manual,Surat,230000.0
+Tata,Tiago,2013,51233.0,Hybrid,Automatic,Pune,249000.0
+Maruti Suzuki,S-Cross,2016,128811.0,Petrol,Automatic,Lucknow,160000.0
+Maruti Suzuki,Wagon R,2008,,Petrol,Automatic,Mysuru,75000.0
+MG,ZS EV,2021,179115.0,Electric,Automatic,Delhi,729000.0
+Maruti Suzuki,Ignis,2019,159161.0,Petrol,Manual,Pune,205000.0
+Ford,EcoSport,2020,36818.0,Petrol,Manual,Surat,397000.0
+Volkswagen,Polo,2021,31620.0,Diesel,Automatic,Nashik,674000.0
+Skoda,Kushaq,2013,32488.0,Diesel,Automatic,Kochi,338000.0
+Maruti Suzuki,Ertiga,2021,118307.0,Petrol,Manual,Patna,301000.0
+Hyundai,Tucson,2021,145229.0,Petrol,Manual,Pune,433000.0
+Honda,City,2018,150891.0,Diesel,Automatic,Mumbai,404000.0
+Honda,Jazz,2015,33037.0,Diesel,Manual,Bengaluru,341000.0
+Renault,Kwid,2020,65706.0,Petrol,Automatic,Lucknow,324000.0
+MG,Hector,2010,135865.0,Electric,Manual,Hyderabad,218000.0
+Mahindra,BE 6,2010,63676.0,Petrol,Manual,Visakhapatnam,146000.0
+Hyundai,Alcazar,2013,169500.0,Diesel,Automatic,Bengaluru,154000.0
+Mahindra,XUV300,2018,93545.0,Diesel,Automatic,Madurai,484000.0
+Hyundai,Creta,2017,135768.0,Diesel,Manual,Ahmedabad,256000.0
+Toyota,Hilux,2019,20327.0,Petrol,Manual,Patna,607000.0
+Maruti Suzuki,Swift,2008,81347.0,CNG,Manual,Nagpur,75000.0
+Hyundai,Grand i10,2009,150622.0,Diesel,Manual,Delhi,75000.0
+Mercedes-Benz,GLE,2012,100023.0,Diesel,Automatic,Ahmedabad,1121000.0
+BMW,X1,2013,21719.0,Diesel,Automatic,Nashik,1075000.0
+Kia,Carens,2009,45194.0,Petrol,Manual,Vadodara,120000.0
+Tata,Nexon EV,2023,90968.0,Hybrid,Automatic,Indore,651000.0
+Maruti Suzuki,Celerio,2021,168277.0,Petrol,Manual,Agra,275000.0
+Maruti Suzuki,Dzire,2018,95860.0,Diesel,Manual,Coimbatore,229000.0
+Hyundai,Verna,2017,111500.0,Petrol,Automatic,Coimbatore,303000.0
+Hyundai,Venue,2018,104490.0,Diesel,Manual,Lucknow,303000.0
+Skoda,Kodiaq,2015,80614.0,Petrol,Manual,Patna,273000.0
+BMW,X1,2017,110622.0,Diesel,Automatic,Jaipur,1822000.0
+Toyota,Innova Crysta,2022,95721.0,Petrol,Automatic,Mysuru,966000.0
+Honda,WR-V,2019,41189.0,Petrol,Manual,Vadodara,438000.0
+Tata,Punch,2017,38556.0,Diesel,Manual,,291000.0
+Honda,HR-V,2012,100379.0,Diesel,Manual,Coimbatore,167000.0
+BMW,X7,2016,13738.0,Diesel,Automatic,Patna,1436000.0
+Tata,Harrier,2014,44214.0,Electric,Automatic,Chennai,311000.0
+Honda,Jazz,2021,162938.0,Diesel,Automatic,Chennai,529000.0
+Volkswagen,Taigun,2023,135704.0,Diesel,Automatic,Lucknow,844000.0
+Tata,Nexon,2014,152162.0,Petrol,Automatic,Chennai,138000.0
+Maruti Suzuki,Alto,2016,29520.0,Petrol,Automatic,Patna,215000.0
+Tata,Zest,2020,98550.0,Petrol,Manual,Pune,346000.0
+Mahindra,Marazzo,2016,46704.0,Petrol,Manual,Thiruvananthapuram,304000.0
+Renault,Kiger,2012,157982.0,Diesel,Manual,Pune,75000.0
+Skoda,Octavia,2015,14874.0,Petrol,Manual,Pune,341000.0
+Maruti Suzuki,Wagon R,2019,67496.0,Petrol,Automatic,Chandigarh,300000.0
+Renault,Triber,2011,57164.0,Electric,Manual,Nashik,151000.0
+Honda,WR-V,2015,123247.0,Petrol,Automatic,Thiruvananthapuram,240000.0
+Tata,Zest,2020,31564.0,Petrol,Manual,Mysuru,374000.0
+Toyota,Hilux,2010,161764.0,Petrol,Manual,Thiruvananthapuram,115000.0
+Audi,Q5,2013,148626.0,Diesel,Automatic,Coimbatore,1104000.0
+Hyundai,Tucson,2018,160190.0,Electric,Automatic,Chandigarh,371000.0
+Toyota,Hilux,2019,18987.0,Diesel,Manual,Ahmedabad,729000.0
+Mercedes-Benz,S-Class,2014,79627.0,Diesel,Automatic,Vadodara,1514000.0
+Nissan,GT-R,2010,34055.0,CNG,Automatic,Hyderabad,182000.0
+Maruti Suzuki,Alto,2013,104772.0,CNG,Automatic,Thiruvananthapuram,146000.0
+Maruti Suzuki,Celerio,2020,17738.0,Petrol,Manual,Ahmedabad,323000.0
+Nissan,Terrano,2009,172927.0,Diesel,Manual,Coimbatore,75000.0
+Toyota,Innova Crysta,2008,133789.0,Petrol,Automatic,Indore,138000.0
+Maruti Suzuki,Alto,2008,57900.0,Petrol,Automatic,Mumbai,94000.0
+Mahindra,TUV300,2013,131075.0,Petrol,Automatic,Visakhapatnam,189000.0
+Volkswagen,Tiguan,2023,160343.0,Diesel,Manual,,784000.0
+Kia,Seltos,2012,156908.0,Petrol,Manual,Vadodara,87000.0
+Honda,HR-V,2011,167254.0,Petrol,Automatic,Surat,84000.0
+Tata,Safari,2014,160801.0,Diesel,Manual,Patna,111000.0
+Kia,Sonet,2009,163459.0,Petrol,Automatic,Kolkata,75000.0
+Maruti Suzuki,Celerio,2013,13360.0,Diesel,Manual,Coimbatore,185000.0
+Renault,Triber,2020,58651.0,Diesel,Manual,Hyderabad,339000.0
+Mahindra,Scorpio,2022,62300.0,Diesel,Automatic,Ahmedabad,860000.0
+Hyundai,Venue,2010,49867.0,Petrol,Manual,Hyderabad,124000.0
+Renault,Duster,2009,109082.0,Diesel,Automatic,Bhopal,86000.0
+Hyundai,Tucson,2015,109319.0,Petrol,Manual,Patna,185000.0
+Toyota,Camry,2020,97326.0,Diesel,Automatic,,823000.0
+Audi,Q7,2011,121871.0,Diesel,Automatic,Visakhapatnam,884000.0
+Maruti Suzuki,Vitara Brezza,2019,57195.0,Petrol,Automatic,Jaipur,303000.0
+Nissan,Kicks,2018,83847.0,Petrol,Manual,Indore,220000.0
+Maruti Suzuki,Dzire,2019,137987.0,Petrol,Manual,Pune,207000.0
+Volkswagen,Taigun,2021,31998.0,Petrol,Automatic,Surat,591000.0
+Maruti Suzuki,Dzire,2017,59757.0,Petrol,Manual,Hyderabad,240000.0
+Tata,Safari,2011,149336.0,Petrol,Manual,Thiruvananthapuram,75000.0
+Skoda,Rapid,2010,171988.0,Petrol,Manual,Agra,75000.0
+Maruti Suzuki,Dzire,2019,84211.0,Petrol,Manual,,261000.0
+Tata,Nano,2014,81964.0,Diesel,Automatic,Bhopal,211000.0
+Maruti Suzuki,Alto,2008,126227.0,Petrol,Automatic,Surat,75000.0
+Hyundai,Venue,2009,163624.0,Diesel,Manual,Kochi,75000.0
+Maruti Suzuki,Ignis,2019,129227.0,Diesel,Manual,Pune,289000.0
+Maruti Suzuki,S-Cross,2019,96295.0,Diesel,Automatic,Jaipur,354000.0
+Mahindra,XUV300,2013,161908.0,Diesel,Manual,Madurai,192000.0
+Ford,Endeavour,2012,132310.0,Diesel,Automatic,Kolkata,178000.0
+Toyota,Innova Crysta,2010,24565.0,Diesel,Automatic,Mumbai,315000.0
+Maruti Suzuki,Baleno,2013,162344.0,Petrol,Automatic,Delhi,84000.0
+Hyundai,i20,2012,25180.0,Petrol,Manual,Agra,182000.0
+Toyota,Rumion,2008,107267.0,Petrol,Automatic,Pune,163000.0
+Hyundai,Verna,2018,122253.0,Petrol,Automatic,Lucknow,306000.0
+Renault,Duster,2014,151273.0,Diesel,Manual,Pune,93000.0
+Mahindra,Scorpio-N,2008,13947.0,Diesel,Manual,Agra,190000.0
+Tata,Nexon,2015,14515.0,Petrol,Automatic,Mumbai,304000.0
+Kia,Seltos,2013,159103.0,Petrol,Automatic,Patna,152000.0
+Hyundai,Verna,2009,30525.0,Diesel,Automatic,Surat,190000.0
+Mercedes-Benz,C-Class,2020,119988.0,Diesel,Automatic,Agra,2635000.0
+Hyundai,Verna,2020,141876.0,Diesel,Automatic,Kolkata,472000.0
+Maruti Suzuki,Ignis,2020,,Diesel,Manual,Ahmedabad,338000.0
+Tata,Tigor,2021,76114.0,Electric,Manual,Agra,413000.0
+Honda,Amaze,2017,130811.0,Petrol,Automatic,Coimbatore,300000.0
+Honda,HR-V,2018,100204.0,Petrol,Manual,Pune,359000.0
+Kia,Carens,2017,67453.0,Petrol,Automatic,Bengaluru,395000.0
+Maruti Suzuki,Wagon R,2012,138915.0,Diesel,Manual,Bhopal,82000.0
+Tata,Tiago,2011,54577.0,Petrol,Automatic,Mumbai,165000.0
+Audi,Q5,2018,91962.0,Petrol,Automatic,Vadodara,2163000.0
+Tata,Tiago,2009,9163.0,Hybrid,Automatic,Agra,213000.0
+Hyundai,Venue,2019,177191.0,Diesel,Automatic,Kolkata,365000.0
+Nissan,GT-R,2022,45286.0,Diesel,Manual,Chandigarh,513000.0
+Maruti Suzuki,Baleno,2019,31209.0,Petrol,Automatic,Madurai,340000.0
+Maruti Suzuki,Ignis,2020,85000.0,Diesel,Manual,Kochi,312000.0
+Audi,Q5,2023,67323.0,Electric,Automatic,Madurai,3935000.0
+Nissan,Kicks,2013,20941.0,Diesel,Automatic,Coimbatore,250000.0
+Maruti Suzuki,Dzire,2014,150682.0,Diesel,Manual,Thiruvananthapuram,101000.0
+Skoda,Kushaq,2020,31055.0,Petrol,Automatic,Chandigarh,643000.0
+Maruti Suzuki,Ignis,2009,84944.0,Diesel,Automatic,Jaipur,119000.0
+Mahindra,XUV700,2014,63126.0,Diesel,Manual,Agra,282000.0
+Honda,Jazz,2014,150770.0,CNG,Automatic,Surat,196000.0
+Mahindra,XUV700,2012,58164.0,Diesel,Manual,Surat,255000.0
+Maruti Suzuki,Alto,2014,16829.0,CNG,Automatic,Lucknow,211000.0
+Maruti Suzuki,Celerio,2023,111334.0,Petrol,Automatic,Pune,538000.0
+Toyota,Innova Crysta,2008,64469.0,Petrol,Manual,,149000.0
+Mahindra,XUV700,2018,8139.0,Petrol,Automatic,Visakhapatnam,463000.0
+Hyundai,i10,2021,165480.0,Diesel,Automatic,Indore,474000.0
+MG,Astor,2022,110940.0,Diesel,Manual,Lucknow,754000.0
+Audi,A4,2022,161462.0,Electric,Automatic,Delhi,3923000.0
+MG,Astor,2015,24703.0,Petrol,Automatic,Nagpur,377000.0
+Kia,Seltos,2009,149571.0,Electric,Automatic,Patna,134000.0
+Maruti Suzuki,S-Cross,2014,104970.0,Diesel,Manual,Agra,136000.0
+BMW,X1,2011,27625.0,Diesel,Automatic,Agra,953000.0
+Toyota,Rumion,2011,70524.0,Petrol,Automatic,Visakhapatnam,262000.0
+Volkswagen,Vento,2014,48050.0,CNG,Automatic,,304000.0
+Maruti Suzuki,Wagon R,2016,163466.0,Diesel,Automatic,Agra,177000.0
+Ford,EcoSport,2014,131515.0,Petrol,Manual,Thiruvananthapuram,132000.0
+Tata,Tigor,2019,6634.0,Petrol,Automatic,Coimbatore,396000.0
+Tata,Nexon EV,2016,166468.0,Electric,Manual,,197000.0
+Tata,Harrier,2021,146677.0,Diesel,Manual,Bengaluru,399000.0
+Maruti Suzuki,Ertiga,2022,174808.0,Diesel,Automatic,Coimbatore,423000.0
+Hyundai,Tucson,2012,42039.0,Electric,Manual,Bengaluru,246000.0
+Honda,CR-V,2023,38117.0,Diesel,Manual,Pune,886000.0
+Skoda,Kodiaq,2021,112918.0,Electric,Manual,Lucknow,694000.0
+Renault,Triber,2010,155636.0,Diesel,Manual,Nagpur,75000.0
+MG,ZS EV,2016,122805.0,Diesel,Automatic,Ahmedabad,459000.0
+Maruti Suzuki,Celerio,2010,,CNG,Automatic,Pune,80000.0
+Renault,Kiger,2020,95894.0,Diesel,Automatic,Thiruvananthapuram,343000.0
+Honda,HR-V,2023,99786.0,Petrol,Manual,Visakhapatnam,702000.0
+Tata,Zest,2008,12965.0,Electric,Automatic,Delhi,255000.0
+Tata,Nexon,2018,154637.0,Hybrid,Automatic,Chandigarh,309000.0
+Skoda,Slavia,2008,176357.0,Diesel,Manual,Chandigarh,75000.0
+Maruti Suzuki,Alto,2011,90312.0,Petrol,Automatic,Nashik,104000.0
+Renault,Lodgy,2013,178677.0,Petrol,Automatic,Pune,75000.0
+Hyundai,Creta,2008,100552.0,Diesel,Automatic,Nagpur,122000.0
+Tata,Altroz,2019,126752.0,Petrol,Automatic,Jaipur,279000.0
+Maruti Suzuki,Wagon R,2015,32428.0,Diesel,Manual,Patna,193000.0
+Hyundai,Alcazar,2020,159558.0,Diesel,Automatic,Ahmedabad,444000.0
+Maruti Suzuki,Swift,2013,32048.0,Diesel,Manual,Chandigarh,170000.0
+BMW,X1,2009,66491.0,Diesel,Automatic,Patna,697000.0
+Hyundai,Alcazar,2012,,Diesel,Automatic,Mumbai,269000.0
+Tata,Nano,2010,90058.0,CNG,Manual,Hyderabad,89000.0
+Maruti Suzuki,Baleno,2010,19003.0,Diesel,Manual,Bengaluru,151000.0
+Hyundai,Verna,2016,92231.0,Diesel,Manual,Vadodara,258000.0
+Hyundai,Venue,2012,158916.0,Diesel,Manual,,100000.0
+Tata,Punch,2021,92972.0,Diesel,Manual,Bhopal,426000.0
+Hyundai,Exter,2012,10678.0,Diesel,Manual,Kochi,214000.0
+Volkswagen,Vento,2021,92983.0,Electric,Automatic,Ahmedabad,674000.0
+Honda,Jazz,2015,7704.0,Hybrid,Manual,Visakhapatnam,328000.0
+Renault,Triber,2020,113033.0,Hybrid,Manual,Coimbatore,307000.0
+Mahindra,Scorpio-N,2014,21515.0,Diesel,Manual,Pune,317000.0
+Maruti Suzuki,Wagon R,2012,134471.0,CNG,Manual,Bengaluru,75000.0
+Maruti Suzuki,Ignis,2017,50440.0,Diesel,Manual,Ahmedabad,250000.0
+Toyota,Hilux,2016,116129.0,CNG,Automatic,Patna,441000.0
+Kia,Carnival,2020,51360.0,Diesel,Automatic,Thiruvananthapuram,488000.0
+Tata,Altroz,2017,75030.0,Electric,Automatic,Ahmedabad,390000.0
+Honda,City,2008,,Diesel,Automatic,Chandigarh,78000.0
+Hyundai,Exter,2018,174894.0,Petrol,Automatic,Chennai,298000.0
+Maruti Suzuki,Dzire,2010,98923.0,Electric,Manual,Mumbai,124000.0
+Mahindra,XUV700,2013,118000.0,Petrol,Automatic,Bhopal,207000.0
+Maruti Suzuki,Celerio,2010,87151.0,Petrol,Manual,Kolkata,75000.0
+Mahindra,TUV300,2010,83753.0,Diesel,Automatic,Bhopal,186000.0
+Honda,HR-V,2021,169028.0,Petrol,Automatic,Kochi,418000.0
+Hyundai,Venue,2016,79681.0,Petrol,Manual,Mysuru,233000.0
+Kia,Seltos,2021,105131.0,Diesel,Manual,,567000.0
+Tata,Harrier,2022,102148.0,Petrol,Manual,Chennai,519000.0
+Skoda,Octavia,2013,61492.0,Diesel,Automatic,Pune,367000.0
+Toyota,Camry,2010,145978.0,Diesel,Manual,Surat,168000.0
+BMW,X7,2018,123792.0,Diesel,Automatic,Nagpur,1830000.0
+Volkswagen,Vento,2014,57290.0,Diesel,Manual,Jaipur,296000.0
+Tata,Harrier,2018,77944.0,Electric,Automatic,Pune,429000.0
+BMW,X1,2021,65661.0,Diesel,Manual,Agra,2436000.0
+BMW,3 Series,2011,74222.0,Diesel,Automatic,Bengaluru,917000.0
+Mahindra,KUV100,2009,35496.0,Diesel,Manual,Indore,198000.0
+Tata,Nexon EV,2018,26310.0,Petrol,Manual,Thiruvananthapuram,286000.0
+Maruti Suzuki,Alto,2012,139048.0,Diesel,Manual,,93000.0
+Hyundai,Venue,2015,119162.0,Petrol,Manual,Visakhapatnam,185000.0
+MG,ZS EV,2018,93484.0,CNG,Automatic,Bengaluru,514000.0
+Mahindra,Marazzo,2008,31823.0,Petrol,Automatic,Kochi,182000.0
+Renault,Lodgy,2022,94860.0,CNG,Manual,Visakhapatnam,384000.0
+Skoda,Slavia,2008,17410.0,Petrol,Automatic,Delhi,201000.0
+Tata,Altroz,2023,156898.0,Petrol,Automatic,Hyderabad,619000.0
+Hyundai,Creta,2021,83487.0,Diesel,Manual,Kochi,468000.0
+Maruti Suzuki,Wagon R,2011,94376.0,Electric,Manual,Nagpur,145000.0
+Hyundai,Grand i10,2012,39754.0,Petrol,Automatic,Agra,195000.0
+BMW,7 Series,2022,122159.0,Diesel,Automatic,Surat,3118000.0
+BMW,X5,2015,26545.0,Hybrid,Automatic,Hyderabad,1604000.0
+Honda,City,2021,124755.0,Hybrid,Automatic,Surat,476000.0
+Volkswagen,Tiguan,2018,,Hybrid,Manual,Kochi,481000.0
+Volkswagen,Taigun,2017,109262.0,Petrol,Automatic,Coimbatore,353000.0
+Maruti Suzuki,Alto,2021,119576.0,Petrol,Automatic,Mumbai,357000.0
+Renault,Kiger,2023,150344.0,Petrol,Automatic,Lucknow,440000.0
+Renault,Kiger,2023,128865.0,CNG,Automatic,Nagpur,490000.0
+Maruti Suzuki,Baleno,2021,36171.0,Petrol,Manual,Nashik,393000.0
+Hyundai,Tucson,2020,121659.0,Diesel,Automatic,Coimbatore,398000.0
+Toyota,Urban Cruiser,2009,168765.0,Diesel,Manual,Coimbatore,127000.0
+Hyundai,Creta,2020,154157.0,Petrol,Automatic,Coimbatore,386000.0
+Mahindra,Thar,2022,34044.0,Diesel,Automatic,Kochi,814000.0
+Maruti Suzuki,Alto,2010,88725.0,Petrol,Automatic,Nagpur,93000.0
+Honda,City,2011,123777.0,Hybrid,Manual,Pune,138000.0
+Toyota,Camry,2009,102764.0,Petrol,Automatic,Visakhapatnam,166000.0
+Maruti Suzuki,Ignis,2020,118765.0,Hybrid,Automatic,Bhopal,348000.0
+Kia,Sonet,2014,118056.0,Petrol,Automatic,,194000.0
+BMW,7 Series,2023,45185.0,Diesel,Automatic,Indore,3907000.0
+Hyundai,Creta,2015,68560.0,Diesel,Manual,,241000.0
+Maruti Suzuki,Ignis,2011,16683.0,Diesel,Automatic,Chandigarh,185000.0
+Skoda,Kodiaq,2014,179933.0,Diesel,Automatic,Bhopal,246000.0
+Tata,Altroz,2018,10456.0,Diesel,Automatic,Mysuru,408000.0
+Volkswagen,Tiguan,2022,165644.0,Diesel,Manual,Kolkata,687000.0
+Volkswagen,Tiguan,2022,81181.0,Hybrid,Manual,Hyderabad,753000.0
+Kia,EV6,2010,21494.0,Petrol,Automatic,Bengaluru,190000.0
+Mahindra,XUV300,2019,12590.0,Diesel,Automatic,Delhi,557000.0
+Volkswagen,Tiguan,2022,48525.0,Petrol,Automatic,Delhi,784000.0
+Toyota,Fortuner,2020,80864.0,Petrol,Automatic,Lucknow,712000.0
+Hyundai,Creta,2010,174091.0,Petrol,Automatic,Coimbatore,75000.0
+Hyundai,Creta,2011,161796.0,Diesel,Manual,Nashik,82000.0
+BMW,X1,2019,73498.0,Petrol,Automatic,Patna,1987000.0
+Audi,A6,2011,31859.0,Petrol,Automatic,Indore,998000.0
+Skoda,Kodiaq,2008,59524.0,Diesel,Automatic,,198000.0
+Maruti Suzuki,Dzire,2021,155856.0,Diesel,Automatic,Visakhapatnam,342000.0
+Renault,Kwid,2011,64317.0,Diesel,Automatic,Bengaluru,171000.0
+Kia,EV6,2013,107126.0,Petrol,Manual,Chandigarh,160000.0
+BMW,X5,2008,30839.0,Diesel,Automatic,Mumbai,832000.0
+Honda,WR-V,2008,89984.0,Diesel,Manual,Indore,111000.0
+Volkswagen,Tiguan,2016,158519.0,Petrol,Manual,Mumbai,276000.0
+Maruti Suzuki,Swift,2018,12288.0,Diesel,Manual,Chennai,329000.0
+Hyundai,Alcazar,2016,165373.0,CNG,Automatic,Bengaluru,261000.0
+Maruti Suzuki,Celerio,2012,13048.0,Petrol,Manual,Agra,150000.0
+Maruti Suzuki,S-Cross,2018,19975.0,Diesel,Manual,Vadodara,306000.0
+Maruti Suzuki,Ertiga,2008,80596.0,Diesel,Manual,Thiruvananthapuram,75000.0
+Maruti Suzuki,Ignis,2015,31863.0,Electric,Automatic,Visakhapatnam,321000.0
+Kia,Sonet,2008,37208.0,Diesel,Automatic,Delhi,216000.0
+Hyundai,Exter,2009,174271.0,Petrol,Automatic,Mumbai,75000.0
+MG,Hector,2012,49310.0,Petrol,Manual,Chennai,280000.0
+BMW,X5,2014,122183.0,Diesel,Automatic,Nashik,1094000.0
+Mahindra,Scorpio,2023,103808.0,Diesel,Manual,Coimbatore,774000.0
+Volkswagen,Virtus,2008,179335.0,Diesel,Manual,Chandigarh,75000.0
+Honda,City,2020,61485.0,Diesel,Automatic,Vadodara,459000.0
+Volkswagen,Virtus,2013,92464.0,Diesel,Manual,Lucknow,230000.0
+Nissan,Magnite,2015,110094.0,CNG,Automatic,Lucknow,173000.0
+Maruti Suzuki,Ignis,2009,104354.0,Diesel,Manual,,75000.0
+Renault,Kwid,2010,143333.0,CNG,Manual,Patna,75000.0
+Hyundai,Grand i10,2009,128297.0,Electric,Automatic,Madurai,167000.0
+Kia,EV6,2009,,Petrol,Automatic,Hyderabad,93000.0
+Skoda,Rapid,2013,90990.0,Diesel,Manual,Lucknow,283000.0
+Mercedes-Benz,GLA,2022,149670.0,Petrol,Automatic,Madurai,3861000.0
+Maruti Suzuki,Ertiga,2023,135171.0,Diesel,Automatic,Agra,509000.0
+Hyundai,Alcazar,2011,90930.0,Petrol,Automatic,Mumbai,151000.0
+Tata,Tigor,2022,63859.0,Petrol,Manual,Nashik,466000.0
+Maruti Suzuki,Celerio,2017,68705.0,Diesel,Manual,Chandigarh,268000.0
+Renault,Lodgy,2020,66913.0,Petrol,Manual,Surat,308000.0
+Maruti Suzuki,Alto,2022,114160.0,Petrol,Manual,Hyderabad,373000.0
+Hyundai,i10,2010,17657.0,Hybrid,Manual,Visakhapatnam,183000.0
+Audi,Q7,2019,12943.0,Electric,Automatic,Bhopal,2470000.0
+Tata,Tigor,2009,51809.0,Electric,Manual,Indore,168000.0
+Maruti Suzuki,S-Cross,2019,121558.0,Petrol,Manual,,246000.0
+Nissan,Terrano,2017,147184.0,Diesel,Manual,Mumbai,242000.0
+Honda,HR-V,2016,147223.0,CNG,Manual,Mysuru,204000.0
+Toyota,Glanza,2016,159837.0,Petrol,Manual,Indore,350000.0
+Volkswagen,Tiguan,2020,108726.0,Electric,Automatic,Madurai,610000.0
+Hyundai,Creta,2020,54214.0,Diesel,Manual,Bhopal,464000.0
+Hyundai,Verna,2017,58565.0,Petrol,Manual,Delhi,303000.0
+Maruti Suzuki,Ertiga,2017,176851.0,Diesel,Automatic,Pune,184000.0
+Nissan,Magnite,2015,110317.0,Diesel,Automatic,Surat,235000.0
+Mercedes-Benz,E-Class,2022,113720.0,Electric,Automatic,Mumbai,4101000.0
+Hyundai,Grand i10,2009,33022.0,Hybrid,Automatic,Lucknow,188000.0
+Renault,Triber,2011,8909.0,Diesel,Manual,Visakhapatnam,149000.0
+Maruti Suzuki,Ignis,2019,167135.0,Diesel,Automatic,,264000.0
+Maruti Suzuki,Celerio,2023,124443.0,Diesel,Automatic,Kolkata,596000.0
+Maruti Suzuki,Wagon R,2015,126918.0,Diesel,Automatic,Jaipur,184000.0
+Renault,Kiger,2018,175838.0,Diesel,Automatic,Coimbatore,221000.0
+Tata,Tiago,2011,144598.0,Petrol,Manual,Delhi,75000.0
+Tata,Nexon EV,2015,116248.0,Diesel,Manual,Hyderabad,211000.0
+Skoda,Rapid,2015,83405.0,Petrol,Manual,Vadodara,301000.0
+Mahindra,XUV300,2019,81303.0,Diesel,Manual,Thiruvananthapuram,437000.0
+BMW,X1,2019,144352.0,Diesel,Automatic,Madurai,2173000.0
+Nissan,GT-R,2009,83871.0,CNG,Manual,Hyderabad,79000.0
+BMW,X3,2009,154479.0,Petrol,Automatic,Mumbai,687000.0
+Renault,Lodgy,2019,93373.0,Petrol,Manual,Mysuru,229000.0
+Tata,Altroz,2017,115559.0,Electric,Automatic,Visakhapatnam,297000.0
+Honda,Elevate,2021,88489.0,Petrol,Automatic,Chandigarh,475000.0
+Hyundai,Exter,2016,146045.0,Diesel,Manual,Kolkata,253000.0
+Ford,EcoSport,2008,21550.0,Electric,Manual,,186000.0
+Mahindra,Thar,2022,137762.0,Petrol,Manual,Bengaluru,624000.0
+Mahindra,TUV300,2019,75938.0,Diesel,Manual,Surat,452000.0
+Honda,Elevate,2017,74830.0,Hybrid,Manual,Kolkata,346000.0
+Mahindra,Bolero,2021,12135.0,Petrol,Manual,Hyderabad,646000.0
+Maruti Suzuki,Alto,2019,101108.0,Petrol,Automatic,Bengaluru,320000.0
+Hyundai,Creta,2023,22428.0,Petrol,Automatic,Kolkata,753000.0
+Audi,Q3,2023,160789.0,Diesel,Automatic,Vadodara,4029000.0
+Kia,Clavis,2014,43636.0,Diesel,Manual,Bhopal,278000.0
+Renault,Kwid,2020,,Petrol,Manual,Indore,329000.0
+Maruti Suzuki,Baleno,2014,80593.0,CNG,Manual,Hyderabad,169000.0
+Tata,Harrier,2023,82229.0,Hybrid,Manual,Hyderabad,641000.0
+Kia,Carnival,2021,77372.0,CNG,Manual,,486000.0
+Tata,Punch,2014,171391.0,Petrol,Automatic,Thiruvananthapuram,110000.0
+Mahindra,TUV300,2015,125478.0,Petrol,Automatic,Mumbai,301000.0
